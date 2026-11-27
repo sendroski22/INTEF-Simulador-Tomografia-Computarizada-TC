@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recursos>
+	<externalresources></externalresources>
+	<config>
+		<actores_locucion>
+			<actor id="0">narrador</actor>
+			<actor id="1">enfermera</actor>
+		</actores_locucion>
+		<emociones>
+			<emocion id="0">normal</emocion>
+			<emocion id="1">alegre</emocion>
+			<emocion id="2">triste</emocion>
+		</emociones>
+	</config>
+	<textos>
+		
+		<texto id="titulo">
+			<![CDATA[Bienvenido al simulador de TAC]]>
+		</texto>
+		
+		<!-- HOMBRE -->
+		<texto id="texto0a">
+			<![CDATA[Éste es mi lugar de trabajo.]]>
+		</texto>
+		<texto id="texto1a">
+			<![CDATA[Tengo que demostrar que soy un buen profesional.]]>
+		</texto>
+		<texto id="texto2a">
+			<![CDATA[Me esforzaré al máximo para cumplir con mi trabajo, <br/>tratando siempre de modo correcto a los pacientes y al resto de profesionales.]]>
+		</texto>
+		<texto id="texto3a">
+			<![CDATA[Vayamos a la sala de descanso y empecemos.]]>
+		</texto>
+
+		<!-- MUJER -->
+		<texto id="texto0b">
+			<![CDATA[Éste es mi lugar de trabajo.]]>
+		</texto>
+		<texto id="texto1b">
+			<![CDATA[Tengo que demostrar que soy una buena profesional.]]>
+		</texto>
+		<texto id="texto2b">
+			<![CDATA[Me esforzaré al máximo para cumplir con mi trabajo, <br/>tratando siempre de modo correcto a los pacientes y al resto de profesionales.]]>
+		</texto>
+		<texto id="texto3b">
+			<![CDATA[Vayamos a la sala de descanso y empecemos.]]>
+		</texto>
+
+		<texto id="continuar">Continuar</texto>
+	</textos>
+	<audios>
+	</audios>
+	<peliculas></peliculas>
+	<videos></videos>
+	<imagenes></imagenes>
+</recursos>

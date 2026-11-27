@@ -1,0 +1,56 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Consiste en el acondicionamiento previo al estudio de la sala de exploración:</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Elección de materiales: selección del <FONT COLOR="#384858"><B>material preciso</B></FONT> y ordenación del mismo en un lugar accesible en función de las de las necesidades previstas: sueros, agujas, sacos de fijación, gasas, contraste, atropina, adrenalina, etc.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"> </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,47</pos>
+      <size>739,131</size>
+    </texto>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Preparación del equipo de TC</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,16</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Higiene:<FONT COLOR="#333333"> asegurar la <FONT COLOR="#384858"><B>limpieza y orden</B></FONT> de la sala.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"> </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>79,178</pos>
+      <size>705,45</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Control de calidad: <FONT COLOR="#333333">efectuar el <FONT COLOR="#384858"><B>control de calidad del equipo</B></FONT> de exploración.</FONT></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>79,311</pos>
+      <size>705,28</size>
+    </texto>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Preparado del escáner de TC:<FONT COLOR="#333333"><B> </B><FONT COLOR="#384858"><B>encendido y calibrado del escáner</B><FONT COLOR="#333333"> en forma reglada, según normas de la empresa fabricante, para asegurar una correcta formación de la imagen, sin artefactos.</FONT></FONT></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>79,223</pos>
+      <size>704,88</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,8</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>64,185</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c2">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>64,228</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c3">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>64,317</pos>
+      <size>8,11</size>
+    </imagen>
+  </imagenes>
+</text_layout>

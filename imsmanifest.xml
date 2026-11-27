@@ -1,0 +1,2689 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3" xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="pipwerksAS3_SCORM2004" version="1.0" xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd    http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd    http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd    http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd    http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd">
+	<metadata>
+		<schema>ADL SCORM</schema>
+		<schemaversion>2004 3rd Edition</schemaversion>
+		<lom xmlns="http://ltsc.ieee.org/xsd/LOM"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ltsc.ieee.org/xsd/LOM lomCustom.xsd">
+			<general uniqueElementName="general">
+				<identifier>
+					<catalog uniqueElementName="catalog">Catálogo unificado mec-red.es-ccaa de identificación de ODE</catalog>
+					<entry uniqueElementName="entry">es_2009111112_1116600</entry>
+				</identifier>
+				<title uniqueElementName="title">
+					<string language="es">Imágenes de tomografía computarizada para el diagnóstico</string>
+				</title>
+				<language>es</language>
+				<description>
+					<string language="es">Mediante un escenario virtual se busca conseguir que los alumnos se familiaricen con un tratamiento de tumores: La teleterapia por aceleradores de electrones. Que sean capaces de conocer y aplicar los protocolos establecidos en la realización de este tratamiento</string>
+				</description>
+				<keyword>
+					<string language="es">Material</string>
+				</keyword>
+				<keyword>
+					<string language="es">Equipos</string>
+				</keyword>
+				<keyword>
+					<string language="es">Contraste</string>
+				</keyword>
+				<keyword>
+					<string language="es">Accesorios</string>
+				</keyword>
+				<keyword>
+					<string language="es">Exploración</string>
+				</keyword>
+				<keyword>
+					<string language="es">Imágenes</string>
+				</keyword>
+				<keyword>
+					<string language="es">Resultados</string>
+				</keyword>
+				<keyword>
+					<string language="es">Registro</string>
+				</keyword>
+				<keyword>
+					<string language="es">Protocolo</string>
+				</keyword>
+				<keyword>
+					<string language="es">Paciente</string>
+				</keyword>
+				<coverage>
+					<string language="es">Universal</string>
+				</coverage>
+				<structure uniqueElementName="structure">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">networked</value>
+				</structure>
+				<aggregationLevel uniqueElementName="aggregationLevel">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">2</value>
+				</aggregationLevel>
+			</general>
+			<lifeCycle uniqueElementName="lifeCycle">
+				<version uniqueElementName="version">
+					<string language="es">V1.0</string>
+				</version>
+				<status uniqueElementName="status">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">final</value>
+				</status>
+				<contribute>
+					<role uniqueElementName="role">
+						<source uniqueElementName="source">LOM-ESv1.0</source>
+						<value uniqueElementName="value">content provider</value>
+					</role>
+					<entity>BEGIN:VCARD VERSION:3.0 FN: EMAIL;TYPE=INTERNET:oneclickdireccion@oneclick.es ORG:Oneclick Diseño y Software S.L END:VCARD</entity>
+					<date uniqueElementName="date">
+						<dateTime uniqueElementName="dateTime">2009-11-16</dateTime>
+						<description>
+							<string language="es">Fecha de creación</string>
+						</description>
+					</date>
+				</contribute>
+				<contribute>
+					<role uniqueElementName="role">
+						<source uniqueElementName="source">LOM-ESv1.0</source>
+						<value uniqueElementName="value">publisher</value>
+					</role>
+					<entity>BEGIN:VCARD VERSION:3.0 FN:Simulador educativo para la Formación Profesional creado, catalogado y financiado con fondos FEDER dentro del expediente 729/07-Lote1 EMAIL;TYPE=INTERNET:sugerencias@red.es ORG:RED.ES END:VCARD</entity>
+					<date uniqueElementName="date">
+						<dateTime uniqueElementName="dateTime">2009-11-16</dateTime>
+						<description>
+							<string language="es">Fecha de publicación en Agrega</string>
+						</description>
+					</date>
+				</contribute>
+			</lifeCycle>
+			<metaMetadata uniqueElementName="metaMetadata">
+				<identifier>
+					<catalog uniqueElementName="catalog">Catálogo unificado mec-red.es-ccaa-meta de identificación de instancias de metadatos de ODE</catalog>
+					<entry uniqueElementName="entry">es_2009111112_1116600-meta</entry>
+				</identifier>
+				<contribute>
+					<role uniqueElementName="role">
+						<source uniqueElementName="source">LOM-ESv1.0</source>
+						<value uniqueElementName="value">creator</value>
+					</role>
+					<entity>BEGIN:VCARD VERSION:3.0 FN: EMAIL;TYPE=INTERNET:oneclickdireccion@oneclick.es ORG:Oneclick Diseño y Software S.L END:VCARD</entity>
+					<date uniqueElementName="date">
+						<dateTime uniqueElementName="dateTime">2009-11-16</dateTime>
+						<description>
+							<string language="es">Fecha de Catalogación</string>
+						</description>
+					</date>
+				</contribute>
+				<contribute>
+					<role uniqueElementName="role">
+						<source uniqueElementName="source">LOM-ESv1.0</source>
+						<value uniqueElementName="value">validator</value>
+					</role>
+					<entity>BEGIN:VCARD VERSION:3.0 FN:Simulador educativo para la Formación Profesional creado, catalogado y financiado con fondos FEDER dentro del expediente 729/07-Lote1 EMAIL;TYPE=INTERNET:sugerencias@red.es ORG:RED.ES END:VCARD</entity>
+					<date uniqueElementName="date">
+						<dateTime uniqueElementName="dateTime">2009-11-16</dateTime>
+						<description>
+							<string language="es">Fecha de publicación en Agrega</string>
+						</description>
+					</date>
+				</contribute>
+				<metadataSchema>LOM-ESv1.0</metadataSchema>
+				<language>es</language>
+			</metaMetadata>
+			<technical uniqueElementName="technical">
+				<format>application/x-shockwave-flash</format>
+				<format>text/xml</format>
+				<format>audio/mpeg</format>
+				<format>image/gif</format>
+				<format>image/tiff</format>
+				<format>image/jpeg</format>
+				<format>video/x-fly</format>
+				<size uniqueElementName="size">83892419</size>
+				<requirement>
+					<orComposite>
+						<type uniqueElementName="type">
+							<source uniqueElementName="source">LOM-ESv1.0</source>
+							<value uniqueElementName="value">browser</value>
+						</type>
+						<name uniqueElementName="name">
+							<source uniqueElementName="source">LOM-ESv1.0</source>
+							<value uniqueElementName="value">any</value>
+						</name>
+					</orComposite>
+					<orComposite>
+						<type uniqueElementName="type">
+							<source uniqueElementName="source">LOM-ESv1.0</source>
+							<value uniqueElementName="value">operating system</value>
+						</type>
+						<name uniqueElementName="name">
+							<source uniqueElementName="source">LOM-ESv1.0</source>
+							<value uniqueElementName="value">multi-os</value>
+						</name>
+					</orComposite>
+				</requirement>
+				<installationRemarks uniqueElementName="installationRemarks">
+					<string language="es">No requiere instalación</string>
+				</installationRemarks>
+				<otherPlatformRequirements>
+					<string language="es">El sistema soporta visualización ONLINE (para lo que se requiere el ultimo plugin flash (flash 9 ) para el navegador, recomendado IE 6 o 7 o Firefox. Memoria RAM:512 MB o superior (recomendado 1 GB). Procesador: 1.5 GHz (XP), 2-GHz (Vista) 32-bit (x86) o superior (recomendado doble núcleo). Resolución: 1024 * 768 (se adapta a la resolución siempre y cuando la relación de aspecto sea 1:333, 800x600, 1024x768, 1280x960)</string>
+				</otherPlatformRequirements>
+			</technical>
+			<educational>
+				<interactivityType uniqueElementName="interactivityType">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">active</value>
+				</interactivityType>
+				<learningResourceType>
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">simulation</value>
+				</learningResourceType>
+				<interactivityLevel uniqueElementName="interactivityLevel">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">very high</value>
+				</interactivityLevel>
+				<semanticDensity uniqueElementName="semanticDensity">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">high</value>
+				</semanticDensity>
+				<intendedEndUserRole>
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">learner</value>
+				</intendedEndUserRole>
+				<intendedEndUserRole>
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">teacher</value>
+				</intendedEndUserRole>
+				<intendedEndUserRole>
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">general public</value>
+				</intendedEndUserRole>
+				<context>
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">mixed</value>
+				</context>
+				<context>
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">classroom</value>
+				</context>
+				<context>
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">independent</value>
+				</context>
+				<typicalAgeRange>
+					<string language="es">Edad mínima 16 años</string>
+				</typicalAgeRange>
+				<difficulty uniqueElementName="difficulty">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">difficult</value>
+				</difficulty>
+				<typicalLearningTime uniqueElementName="typicalLearningTime">
+					<duration uniqueElementName="duration">PT18H</duration>
+					<description>
+						<string language="es">El tiempo de aprendizaje es de 18 horas</string>
+					</description>
+				</typicalLearningTime>
+				<description>
+					<string language="es">OBJETIVOS DIDÁCTICOS:GENERALES: 1. Identificar la finalidad y las características de los diferentes componentes de los equipos de TC. 2. Determinar la planificación del estudio y conocer los valores de los parámetros de trabajo de cada protocolo de TC 3. Manejar los equipos de TC siguiendo los protocolos establecidos 4. Conocer, preparar y administrar los tipos de contraste radiológico (orales y endovenosos) y las pautas de actuación delante de posibles factores adversos que puede producir nuestro organismo 5. Obtener registros gráficos diversos mediante la realización de pruebas con equipos de TC para su posterior estudio clínico, cumpliendo las normas de seguridad y radioprotección vigentes en los aspectos relativos a personas, equipos e instalaciones 6. Procesar la imagen asegurando la calidad de los registros. ESPECÍFICOS CONCEPTUALES: Conocer los protocolos de adquisición de la imagen con equipos de TC: preparación previa del paciente, administración del contraste (si es necesario y bajo la aprobación del radiólogo), instrumentación/ accesorios de exploración, posición del paciente, tiempo de espera, adquisición de imágenes, procesados de las imágenes, visualización y presentación de las imágenes y archivo del estudio. ESPECÍFICOS PROCEDIMENTALES: 1.Preparar el material y equipos de TC 2.Preparar y administrar el contraste 3.Preparar al paciente para la exploración 4.Obtener las imágenes 5.Valorar el estudio 6.Realizar el procesado de imagen ( en el caso que el estudio lo requiera) 7.Registrar la exploración ESPECÍFICOS ACTITUDINALES: 1. Interesarse por el conocimiento de los instrumentos 2. Valorar la importancia que tienen los equipos en el momento de obtener una imagen médica correcta y la trascendencia de esto para el diagnostico 3. Mostrar responsabilidad al manejar los equipos de TC 4. Optimizar el trabajo, ser eficaces en la preparación de las instalaciones y los equipos así como en la realización de las técnicas siguiendo los procedimientos establecidos y las normas de radioprotección 5. Tomar consciencia de la importancia de seguir pautas que garanticen la calidad del procedimiento 6. Tener constancia en la comprobación de la calidad 7. Responsabilizarse en la corrección de los errores 8. Tener capacidad para solucionar problemas durante el proceso 9. Mostrar responsabilidad en el ámbito de tus competencias profesionales 10. Mostrar seguridad en la ejecución de tu actividad profesional.</string>
+				</description>
+				<language>es</language>
+				<cognitiveProcess uniqueElementName="cognitiveProcess">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">simulate</value>
+				</cognitiveProcess>
+				<cognitiveProcess uniqueElementName="cognitiveProcess">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">analyse</value>
+				</cognitiveProcess>
+				<cognitiveProcess uniqueElementName="cognitiveProcess">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">decide</value>
+				</cognitiveProcess>
+				<cognitiveProcess uniqueElementName="cognitiveProcess">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">self assessment</value>
+				</cognitiveProcess>
+				<cognitiveProcess uniqueElementName="cognitiveProcess">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">communicate</value>
+				</cognitiveProcess>
+				<cognitiveProcess uniqueElementName="cognitiveProcess">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">consider</value>
+				</cognitiveProcess>
+			</educational>
+			<rights uniqueElementName="rights">
+				<cost uniqueElementName="cost">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">no</value>
+				</cost>
+				<copyrightAndOtherRestrictions uniqueElementName="copyrightAndOtherRestrictions">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">creative commons: attribution - non commercial - share alike</value>
+				</copyrightAndOtherRestrictions>
+				<description>
+					<string language="es">La utilización de estos contenidos es universal, gratuita y abierta, siempre y cuando se trate de un uso educativo no comercial. Las acciones, productos y utilidades derivadas de su utilización no podrán, en consecuencia, generar ningún tipo de lucro. Asimismo, es obligada la referencia a la fuente.</string>
+				</description>
+				<access uniqueElementName="access">
+					<accessType uniqueElementName="accessType">
+						<source uniqueElementName="source">LOM-ESv1.0</source>
+						<value uniqueElementName="value">universal</value>
+					</accessType>
+					<description>
+						<string>MEC</string>
+					</description>
+				</access>
+			</rights>
+			<classification>
+				<purpose uniqueElementName="purpose">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">accessibility restrictions</value>
+				</purpose>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Accesibilidad LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">10</id>
+						<entry>
+							<string language="es">TIPO DE CONTADOR DE EJECUCIÓN</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">10.1</id>
+						<entry>
+							<string language="es">Hacia delante modificable</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Accesibilidad LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">9</id>
+						<entry>
+							<string language="es">TIENE CONTROL DEL TIEMPO DE EJECUCIÓN</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">9.1</id>
+						<entry>
+							<string language="es">Si</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Accesibilidad LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">8</id>
+						<entry>
+							<string language="es">DECLARACIÓN DE ADAPTABILIDAD</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">8.1</id>
+						<entry>
+							<string language="es">Tipo de adaptación</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Accesibilidad LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">6</id>
+						<entry>
+							<string language="es">PERMITE ADAPTAR LA VISUALIZACIÓN</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">6.1</id>
+						<entry>
+							<string language="es">Si</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Accesibilidad LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">5</id>
+						<entry>
+							<string language="es">PERMITE CAMBIO DE RESOLUCIÓN CON AJUSTE DE CONTENIDO</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1</id>
+						<entry>
+							<string language="es">Funciona con auto-ajuste</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Accesibilidad LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">4</id>
+						<entry>
+							<string language="es">RESOLUCIÓN DE PANTALLA NATIVA</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">4.2</id>
+						<entry>
+							<string language="es">1024x768</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Accesibilidad LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">3</id>
+						<entry>
+							<string language="es">TRABAJA A PANTALLA COMPLETA</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3.1</id>
+						<entry>
+							<string language="es">Si</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Accesibilidad LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">DECLARACIÓN DEL MODO DE INTERACCIÓN EN LA ACTIVIDAD DE APRENDIZAJE</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.1</id>
+						<entry>
+							<string language="es">Modo de presentación de la información dentro del objeto</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Accesibilidad LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">1</id>
+						<entry>
+							<string language="es">DECLARACIÓN DEL MODO DE ACCESO AL SIGUIENTE NIVEL</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1.2</id>
+						<entry>
+							<string language="es">Modo de interacción para el acceso</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<description>
+					<string language="es">El simulador: _DECLARA EL MODO DE ACCESO AL SIGUIENTE ESTADO. _DECLARA DEL MODO DE INTERACCIÓN EN LA ACTIVIDAD DE APRENDIZAJE Y EN LA PROPIA SIMULACIÓN. _TRABAJA A PANTALLA COMPLETA.. _LA RESOLUCIÓN DE PANTALLA NATIVA ES 1024X768. _PERMITE CAMBIO DE RESOLUCIÓN CON AJUSTE DE CONTENIDO. _PERMITE ADAPTAR LA VISUALIZACIÓN. _LA VISUALIZACIÓN ES ADAPTABLE. _DECLARA LA ADAPTABILIDAD. _TIENE CONTROL DEL TIEMPO DE EJECUCIÓN. _TIPO DE CONTADOR DE EJECUCIÓN ES HACIA DELANTE.</string>
+				</description>
+				<keyword>
+					<string language="es">Interacción</string>
+				</keyword>
+				<keyword>
+					<string language="es">Pantalla completa</string>
+				</keyword>
+				<keyword>
+					<string language="es">Resolución 1024x768</string>
+				</keyword>
+				<keyword>
+					<string language="es">Cambio de resolución</string>
+				</keyword>
+				<keyword>
+					<string language="es">Visualización adaptable</string>
+				</keyword>
+				<keyword>
+					<string language="es">Declaración de adaptabilidad</string>
+				</keyword>
+				<keyword>
+					<string language="es">Tiempo de ejecución</string>
+				</keyword>
+				<keyword>
+					<string language="es">Contador de ejecución</string>
+				</keyword>
+			</classification>
+			<classification>
+				<purpose uniqueElementName="purpose">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">discipline</value>
+				</purpose>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Árbol curricular LOE 2006</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">5</id>
+						<entry>
+							<string language="es">Formación Profesional Específica</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1</id>
+						<entry>
+							<string language="es">Ciclos Formativos de Grado Medio</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Árbol curricular LOE 2006</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">5</id>
+						<entry>
+							<string language="es">Formación Profesional Específica</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1</id>
+						<entry>
+							<string language="es">Ciclos Formativos de Grado Medio</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19</id>
+						<entry>
+							<string language="es">Sanidad</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Árbol curricular LOE 2006</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">5</id>
+						<entry>
+							<string language="es">Formación Profesional Específica</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1</id>
+						<entry>
+							<string language="es">Ciclos Formativos de Grado Medio</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19</id>
+						<entry>
+							<string language="es">Sanidad</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19.1</id>
+						<entry>
+							<string language="es">Cuidados Auxiliares de Enfermería</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19.1.3</id>
+						<entry>
+							<string language="es">Higiene del medio hospitalario y limpieza del material</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Árbol curricular LOE 2006</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">5</id>
+						<entry>
+							<string language="es">Formación Profesional Específica</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1</id>
+						<entry>
+							<string language="es">Ciclos Formativos de Grado Medio</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19</id>
+						<entry>
+							<string language="es">Sanidad</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19.1</id>
+						<entry>
+							<string language="es">Cuidados Auxiliares de Enfermería</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19.1.4</id>
+						<entry>
+							<string language="es">Promoción de la salud y apoyo psicológico al paciente</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Árbol curricular LOE 2006</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">5</id>
+						<entry>
+							<string language="es">Formación Profesional Específica</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1</id>
+						<entry>
+							<string language="es">Ciclos Formativos de Grado Medio</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19</id>
+						<entry>
+							<string language="es">Sanidad</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19.1</id>
+						<entry>
+							<string language="es">Cuidados Auxiliares de Enfermería</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19.1.6</id>
+						<entry>
+							<string language="es">Relaciones en el entorno del trabajo</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Árbol curricular LOE 2006</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">5</id>
+						<entry>
+							<string language="es">Formación Profesional Específica</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1</id>
+						<entry>
+							<string language="es">Ciclos Formativos de Grado Medio</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19</id>
+						<entry>
+							<string language="es">Sanidad</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19.2</id>
+						<entry>
+							<string language="es">Farmacia</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">5.1.19.2.4</id>
+						<entry>
+							<string language="es">Realización de análisis clínicos elementales bajo la supervisión del facultativo</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">ETB-LRE MEC-CCAA V.1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">M60</id>
+						<entry>
+							<string language="es">60 SISTEMA EDUCATIVO</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">386</id>
+						<entry>
+							<string language="es">educación</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1369</id>
+						<entry>
+							<string language="es">formación profesional</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">4158</id>
+						<entry>
+							<string language="es">familias profesionales</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">4210</id>
+						<entry>
+							<string language="es">sanidad</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">ETB-LRE MEC-CCAA V.1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">230</id>
+						<entry>
+							<string language="es">proceso cognitivo</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">959</id>
+						<entry>
+							<string language="es">percepción</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">4576</id>
+						<entry>
+							<string language="es">percepción social</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3933</id>
+						<entry>
+							<string language="es">persona</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">582</id>
+						<entry>
+							<string language="es">salud</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">629</id>
+						<entry>
+							<string language="es">enfermedad</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">4241</id>
+						<entry>
+							<string language="es">enfermedades raras</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">ETB-LRE MEC-CCAA V.1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">M120</id>
+						<entry>
+							<string language="es">120 SALUD/SEGURIDAD/DISCAPACIDAD</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">629</id>
+						<entry>
+							<string language="es">enfermedad</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">4241</id>
+						<entry>
+							<string language="es">enfermedades raras</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">ETB-LRE MEC-CCAA V.1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">M70</id>
+						<entry>
+							<string language="es">70 CONTENIDO DE LA EDUCACIÓN</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">M70.40</id>
+						<entry>
+							<string language="es">70.40 MATEMÁTICAS Y CIENCIAS DE LA NATURALEZA</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1143</id>
+						<entry>
+							<string language="es">ciencias</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">875</id>
+						<entry>
+							<string language="es">ciencias de la naturaleza</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">143</id>
+						<entry>
+							<string language="es">ciencias biológicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">144</id>
+						<entry>
+							<string language="es">biología</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3050</id>
+						<entry>
+							<string language="es">inmunología</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3046</id>
+						<entry>
+							<string language="es">enfermedad inmunológica</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">173</id>
+						<entry>
+							<string language="es">cáncer</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">ETB-LRE MEC-CCAA V.1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">M70</id>
+						<entry>
+							<string language="es">70 CONTENIDO DE LA EDUCACIÓN</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">M70.40</id>
+						<entry>
+							<string language="es">70.40 MATEMÁTICAS Y CIENCIAS DE LA NATURALEZA</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1143</id>
+						<entry>
+							<string language="es">ciencias</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">875</id>
+						<entry>
+							<string language="es">ciencias de la naturaleza</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">143</id>
+						<entry>
+							<string language="es">ciencias biológicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">144</id>
+						<entry>
+							<string language="es">biología</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">62</id>
+						<entry>
+							<string language="es">anatomía</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">ETB-LRE MEC-CCAA V.1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">M70</id>
+						<entry>
+							<string language="es">70 CONTENIDO DE LA EDUCACIÓN</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">M70.40</id>
+						<entry>
+							<string language="es">70.40 MATEMÁTICAS Y CIENCIAS DE LA NATURALEZA</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1143</id>
+						<entry>
+							<string language="es">ciencias</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">875</id>
+						<entry>
+							<string language="es">ciencias de la naturaleza</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">143</id>
+						<entry>
+							<string language="es">ciencias biológicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">144</id>
+						<entry>
+							<string language="es">biología</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">62</id>
+						<entry>
+							<string language="es">anatomía</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2050</id>
+						<entry>
+							<string language="es">organografía comparada</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">ETB-LRE MEC-CCAA V.1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">M70</id>
+						<entry>
+							<string language="es">70 CONTENIDO DE LA EDUCACIÓN</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">M70.40</id>
+						<entry>
+							<string language="es">70.40 MATEMÁTICAS Y CIENCIAS DE LA NATURALEZA</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1143</id>
+						<entry>
+							<string language="es">ciencias</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">875</id>
+						<entry>
+							<string language="es">ciencias de la naturaleza</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">143</id>
+						<entry>
+							<string language="es">ciencias biológicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">144</id>
+						<entry>
+							<string language="es">biología</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">62</id>
+						<entry>
+							<string language="es">anatomía</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2049</id>
+						<entry>
+							<string language="es">histología comparada</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<description>
+					<string language="es">Tomografía computerizada para el diagnóstico y aplicación de  los protocolos establecidos en la realización de este tratamiento</string>
+				</description>
+				<keyword>
+					<string language="es">Tomografía computerizada</string>
+				</keyword>
+				<keyword>
+					<string language="es">Diagnóstico</string>
+				</keyword>
+				<keyword>
+					<string language="es">Protocolos</string>
+				</keyword>
+				<keyword>
+					<string language="es">Tratamiento</string>
+				</keyword>
+			</classification>
+			<classification>
+				<purpose uniqueElementName="purpose">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">competency</value>
+				</purpose>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">3</id>
+						<entry>
+							<string language="es">Competencias Sociales y de Trabajo en Equipo</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3.2</id>
+						<entry>
+							<string language="es">Comprender y contribuir a la organización de los objetivos del grupo</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">3</id>
+						<entry>
+							<string language="es">Competencias Sociales y de Trabajo en Equipo</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3.3</id>
+						<entry>
+							<string language="es">Comprender y trabajar dentro de la cultura del grupo</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">3</id>
+						<entry>
+							<string language="es">Competencias Sociales y de Trabajo en Equipo</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3.5</id>
+						<entry>
+							<string language="es">Ejercitar la ayuda entre los miembros del grupo para alcanzar los resultados</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">3</id>
+						<entry>
+							<string language="es">Competencias Sociales y de Trabajo en Equipo</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3.6</id>
+						<entry>
+							<string language="es">Persuadir</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">3</id>
+						<entry>
+							<string language="es">Competencias Sociales y de Trabajo en Equipo</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3.9</id>
+						<entry>
+							<string language="es">Trabajar y/o aprender con otros</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">3</id>
+						<entry>
+							<string language="es">Competencias Sociales y de Trabajo en Equipo</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">3.8</id>
+						<entry>
+							<string language="es">Tomar decisiones y planificar en grupo</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.2</id>
+						<entry>
+							<string language="es">Análisis de datos</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.3</id>
+						<entry>
+							<string language="es">Aprender a aprender</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.4</id>
+						<entry>
+							<string language="es">Comprender correctamente en el lenguaje de su disciplina</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.5</id>
+						<entry>
+							<string language="es">Conocimiento de los métodos científicos</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.8</id>
+						<entry>
+							<string language="es">Evaluar situaciones</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.11</id>
+						<entry>
+							<string language="es">Operaciones básicas de lecto-escritura</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.12</id>
+						<entry>
+							<string language="es">Operaciones básicas lógico-matemáticas</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.13</id>
+						<entry>
+							<string language="es">Pensar críticamente</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.17</id>
+						<entry>
+							<string language="es">Resolver problemas complejos</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">2</id>
+						<entry>
+							<string language="es">Competencias Académicas</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">2.19</id>
+						<entry>
+							<string language="es">Tomar decisiones</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">1</id>
+						<entry>
+							<string language="es">Competencias Generales y Personales</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1.5</id>
+						<entry>
+							<string language="es">Autorreflexión y autoevaluación</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">1</id>
+						<entry>
+							<string language="es">Competencias Generales y Personales</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1.7</id>
+						<entry>
+							<string language="es">Búsqueda de información relevante</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">1</id>
+						<entry>
+							<string language="es">Competencias Generales y Personales</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1.15</id>
+						<entry>
+							<string language="es">Honestidad y ética personal</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">1</id>
+						<entry>
+							<string language="es">Competencias Generales y Personales</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1.20</id>
+						<entry>
+							<string language="es">Pensamiento crítico</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">1</id>
+						<entry>
+							<string language="es">Competencias Generales y Personales</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1.22</id>
+						<entry>
+							<string language="es">Planificación y gestión de recursos propios</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">1</id>
+						<entry>
+							<string language="es">Competencias Generales y Personales</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1.27</id>
+						<entry>
+							<string language="es">Responsabilidad</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">1</id>
+						<entry>
+							<string language="es">Competencias Generales y Personales</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1.28</id>
+						<entry>
+							<string language="es">Solución de problemas</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Competencia LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">1</id>
+						<entry>
+							<string language="es">Competencias Generales y Personales</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">1.29</id>
+						<entry>
+							<string language="es">Uso eficiente de la información</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<description>
+					<string language="es">El simulador a nivel de competencias sociales y de trabajo favorece: Comprender y contribuir a la organización de los objetivos del grupo Ejercitar la ayuda entre los miembros del grupo para alcanzar los resultados Persuadir Tomar decisiones y planificar en grupo Trabajar y/o aprender con otros El simulador a nivel académico favorece: Análisis de datos Aprender a aprender Comprender correctamente en el lenguaje de su disciplina Conocimiento de los métodos científicos Escuchar para entender y aprender Evaluar situaciones Interpretar y utilizar diferentes materiales escritos (gráficos, esquemas, cuadros, ...) Operaciones básicas de lecto-escritura Operaciones básicas lógico-matemáticas Pensar críticamente Resolver problemas complejos (cerrados y abiertos) Tomar decisiones El simulador a nivel personal favorece: Autorreflexión y autoevaluación Búsqueda de información relevante Honestidad y ética personal Pensamiento crítico Planificación y gestión de recursos propios Responsabilidad Solución de problemas Uso eficiente de la información</string>
+				</description>
+				<keyword>
+					<string language="es">Ayuda entre compañeros</string>
+				</keyword>
+				<keyword>
+					<string language="es">Cumplir objetivos del grupo</string>
+				</keyword>
+				<keyword>
+					<string language="es">Tomar decisiones y planificar en grupo</string>
+				</keyword>
+				<keyword>
+					<string language="es">Trabajar y aprender con otros</string>
+				</keyword>
+				<keyword>
+					<string language="es">Persuadir</string>
+				</keyword>
+				<keyword>
+					<string language="es">Aprender</string>
+				</keyword>
+				<keyword>
+					<string language="es">Análisis de datos</string>
+				</keyword>
+				<keyword>
+					<string language="es">Método científico</string>
+				</keyword>
+				<keyword>
+					<string language="es">Comprender lenguaje de la disciplina</string>
+				</keyword>
+				<keyword>
+					<string language="es">Evaluar situaciones</string>
+				</keyword>
+				<keyword>
+					<string language="es">Comprender materiales gráficos y esquemas</string>
+				</keyword>
+				<keyword>
+					<string language="es">Toma de decisiones</string>
+				</keyword>
+				<keyword>
+					<string language="es">Operaciones lecto escritura</string>
+				</keyword>
+				<keyword>
+					<string language="es">Operaciones lógico matemáticas</string>
+				</keyword>
+				<keyword>
+					<string language="es">Pensamiento crítico</string>
+				</keyword>
+				<keyword>
+					<string language="es">Resolución de problemas complejos</string>
+				</keyword>
+				<keyword>
+					<string language="es">Autoreflexión</string>
+				</keyword>
+				<keyword>
+					<string language="es">Autoevaluación</string>
+				</keyword>
+				<keyword>
+					<string language="es">Información relevante</string>
+				</keyword>
+				<keyword>
+					<string language="es">Ética personal y profesional</string>
+				</keyword>
+				<keyword>
+					<string language="es">Honestidad</string>
+				</keyword>
+				<keyword>
+					<string language="es">Gestión del tiempo</string>
+				</keyword>
+				<keyword>
+					<string language="es">Gestión de recursos</string>
+				</keyword>
+				<keyword>
+					<string language="es">Responsabilidad</string>
+				</keyword>
+				<keyword>
+					<string language="es">Solución de problemas</string>
+				</keyword>
+				<keyword>
+					<string language="es">Uso eficiente de la información</string>
+				</keyword>
+			</classification>
+			<classification>
+				<purpose uniqueElementName="purpose">
+					<source uniqueElementName="source">LOM-ESv1.0</source>
+					<value uniqueElementName="value">educational level</value>
+				</purpose>
+				<taxonPath>
+					<source uniqueElementName="source">
+						<string language="es">Nivel educativo LOM-ESv1.0</string>
+					</source>
+					<taxon>
+						<id uniqueElementName="id">8</id>
+						<entry>
+							<string language="es">Formación Profesional</string>
+						</entry>
+					</taxon>
+					<taxon>
+						<id uniqueElementName="id">8.2</id>
+						<entry>
+							<string language="es">Ciclo formativo grado superior</string>
+						</entry>
+					</taxon>
+				</taxonPath>
+				<description>
+					<string language="es">Familia de Sanidad: Ciclo Formativo de grado superior Imagen para el Diagnostico. Segundo curso Formación continuada: Cursos de actualización de conocimiento</string>
+				</description>
+				<keyword>
+					<string language="es">Ciclo formativo grado superior</string>
+				</keyword>
+				<keyword>
+					<string language="es">Sanidad</string>
+				</keyword>
+				<keyword>
+					<string language="es">Imagen para el diagnóstico</string>
+				</keyword>
+				<keyword>
+					<string language="es">Familia de sanidad</string>
+				</keyword>
+			</classification>
+		</lom>
+
+	</metadata>
+	<organizations default="org_pipwerks">
+		<organization identifier="org_pipwerks">
+			<title>:: Simuladores ::</title>
+			<item identifier="pipwerksAS3SCORM2004_item01" identifierref="RES-271B2BDCC010C652F798F9770BF8C19D">
+				<title>Simuladores: Tomografía computarizada</title>
+			</item>
+			<imsss:sequencing>
+				<imsss:controlMode choiceExit="true" flow="true" />
+				<imsss:deliveryControls completionSetByContent="true" objectiveSetByContent="true" />
+			</imsss:sequencing>
+		</organization>
+	</organizations>
+	<resources>
+		<resource identifier="RES-271B2BDCC010C652F798F9770BF8C19D" adlcp:scormType="sco" type="webcontent" href="sim.html">
+			<file href="ruffle/LICENSE_APACHE" />
+			<file href="ruffle/LICENSE_MIT" />
+			<file href="ruffle/ruffle.js" />
+			<file href="ruffle/ruffle_web-wasm_mvp_bg.CFHO6RHZ.wasm" />
+			<file href="ruffle/ruffle_web_bg.FV6CI6QL.wasm" />
+			<file href="index.html" />
+			<file href="README.md" />
+			<file href="LICENSE" />
+			<file href="docs/manual-ayuda-profesor-TC.pdf" />
+			<file href="sim.html" />
+			<file href="SCORM_API_wrapper.js" />
+			<file href="swfobject.js" />
+			<file href="teoria/accesibilidad/img/01_accesibilidad.png" />
+			<file href="teoria/accesibilidad/img/02_accesibilidad.png" />
+			<file href="teoria/accesibilidad/img/03_accesibilidad.png" />
+			<file href="teoria/accesibilidad/img/cabecera_mc.swf" />
+			<file href="teoria/accesibilidad/p1.xml" />
+			<file href="teoria/area_docentes/img/01_area_docentes.png" />
+			<file href="teoria/area_docentes/img/02_area_docentes.png" />
+			<file href="teoria/area_docentes/img/03_area_docentes.png" />
+			<file href="teoria/area_docentes/img/04_area_docentes.png" />
+			<file href="teoria/area_docentes/img/05_area_docentes.png" />
+			<file href="teoria/area_docentes/img/06_area_docentes.png" />
+			<file href="teoria/area_docentes/img/07_area_docentes.png" />
+			<file href="teoria/area_docentes/img/08_area_docentes.png" />
+			<file href="teoria/area_docentes/img/09_area_docentes.png" />
+			<file href="teoria/area_docentes/img/10_area_docentes.png" />
+			<file href="teoria/area_docentes/img/11_area_docentes.png" />
+			<file href="teoria/area_docentes/img/11_imagen.swf" />
+			<file href="teoria/area_docentes/img/12_area_docentes.png" />
+			<file href="teoria/area_docentes/img/12_imagen.swf" />
+			<file href="teoria/area_docentes/img/13_area_docentes.png" />
+			<file href="teoria/area_docentes/img/14_area_docentes.png" />
+			<file href="teoria/area_docentes/img/15_area_docentes.png" />
+			<file href="teoria/area_docentes/img/16_area_docentes.png" />
+			<file href="teoria/area_docentes/img/17_area_docentes.png" />
+			<file href="teoria/area_docentes/img/18_area_docentes.png" />
+			<file href="teoria/area_docentes/img/19_area_docentes.png" />
+			<file href="teoria/area_docentes/img/1_anima.swf" />
+			<file href="teoria/area_docentes/img/20_area_docentes.png" />
+			<file href="teoria/area_docentes/img/21_area_docentes.png" />
+			<file href="teoria/area_docentes/img/22_area_docentes.png" />
+			<file href="teoria/area_docentes/img/3presentacionapartado.swf" />
+			<file href="teoria/area_docentes/img/3_imagen.swf" />
+			<file href="teoria/area_docentes/img/4_anim_01.swf" />
+			<file href="teoria/area_docentes/img/4_anim_02.swf" />
+			<file href="teoria/area_docentes/img/4_anim_03.swf" />
+			<file href="teoria/area_docentes/img/5_imagen.swf" />
+			<file href="teoria/area_docentes/img/8_imagen.swf" />
+			<file href="teoria/area_docentes/img/anim_01.swf" />
+			<file href="teoria/area_docentes/img/anim_02.swf" />
+			<file href="teoria/area_docentes/p1.xml" />
+			<file href="teoria/area_docentes/p10.xml" />
+			<file href="teoria/area_docentes/p11.xml" />
+			<file href="teoria/area_docentes/p12.xml" />
+			<file href="teoria/area_docentes/p13.xml" />
+			<file href="teoria/area_docentes/p14.xml" />
+			<file href="teoria/area_docentes/p15.xml" />
+			<file href="teoria/area_docentes/p16.xml" />
+			<file href="teoria/area_docentes/p17.xml" />
+			<file href="teoria/area_docentes/p2.xml" />
+			<file href="teoria/area_docentes/p3.xml" />
+			<file href="teoria/area_docentes/p8.xml" />
+			<file href="teoria/area_docentes/p9.xml" />
+			<file href="teoria/area_docentes/_p11.xml" />
+			<file href="teoria/area_docentes/_p12.xml" />
+			<file href="teoria/area_docentes/_p13.xml" />
+			<file href="teoria/area_docentes/_p14.xml" />
+			<file href="teoria/ayuda_funcional/img/01_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/02_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/02_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/03_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/03_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/04_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/04_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/05_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/05_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/06_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/06_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/07a_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/07b_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/07_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/07_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/08_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/08_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/09_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/09_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/10_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/10_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/10_imagen.swf" />
+			<file href="teoria/ayuda_funcional/img/11a_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/11b_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/11_ayuda_funcional.jpg" />
+			<file href="teoria/ayuda_funcional/img/11_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/12_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/13_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/14_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/15_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/16_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/17_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/18_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/19_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/20_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/21_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/22_ayuda_funcional.png" />
+			<file href="teoria/ayuda_funcional/img/3_imagen.swf" />
+			<file href="teoria/ayuda_funcional/img/5_imagen.swf" />
+			<file href="teoria/ayuda_funcional/img/6_imagen.swf" />
+			<file href="teoria/ayuda_funcional/img/7_imagen.swf" />
+			<file href="teoria/ayuda_funcional/img/8_imagen.swf" />
+			<file href="teoria/ayuda_funcional/p1.xml" />
+			<file href="teoria/ayuda_funcional/p10.xml" />
+			<file href="teoria/ayuda_funcional/p2.xml" />
+			<file href="teoria/ayuda_funcional/p3.xml" />
+			<file href="teoria/ayuda_funcional/p4.xml" />
+			<file href="teoria/ayuda_funcional/p5.xml" />
+			<file href="teoria/ayuda_funcional/p6.xml" />
+			<file href="teoria/ayuda_funcional/p7.xml" />
+			<file href="teoria/ayuda_funcional/p8.xml" />
+			<file href="teoria/ayuda_funcional/p9.xml" />
+			<file href="teoria/img/cuad_allo.swf" />
+			<file href="teoria/img/flechita_lista.swf" />
+			<file href="teoria/img/flechita_subapartado.swf" />
+			<file href="teoria/teoria_guiada/img/01_teoria_guiada.png" />
+			<file href="teoria/teoria_guiada/img/02_teoria_guiada.png" />
+			<file href="teoria/teoria_guiada/img/03_camilla.png" />
+			<file href="teoria/teoria_guiada/img/03_teoria_guiada.png" />
+			<file href="teoria/teoria_guiada/img/04_ordenador_a.png" />
+			<file href="teoria/teoria_guiada/img/04_ordenador_anim.swf" />
+			<file href="teoria/teoria_guiada/img/04_ordenador_b.png" />
+			<file href="teoria/teoria_guiada/img/05_tubo_rayos.png" />
+			<file href="teoria/teoria_guiada/img/clip_portadilla.swf" />
+			<file href="teoria/teoria_guiada/img/detalle_lista.gif" />
+			<file href="teoria/teoria_guiada/img/detalle_lista2.gif" />
+			<file href="teoria/teoria_guiada/img/maq2_01.png" />
+			<file href="teoria/teoria_guiada/img/maq2_02.png" />
+			<file href="teoria/teoria_guiada/img/maq2_03.png" />
+			<file href="teoria/teoria_guiada/img/maq2_04.png" />
+			<file href="teoria/teoria_guiada/img/maq2_05.png" />
+			<file href="teoria/teoria_guiada/img/maq2_06.png" />
+			<file href="teoria/teoria_guiada/img/maq2_07.png" />
+			<file href="teoria/teoria_guiada/img/maq2_08.png" />
+			<file href="teoria/teoria_guiada/img/maq2_09.png" />
+			<file href="teoria/teoria_guiada/img/maq2_10.png" />
+			<file href="teoria/teoria_guiada/img/maq2_11.png" />
+			<file href="teoria/teoria_guiada/img/maq2_11b.png" />
+			<file href="teoria/teoria_guiada/img/maq2_12.png" />
+			<file href="teoria/teoria_guiada/img/portada.swf" />
+			<file href="teoria/teoria_guiada/img/portada_ap2.swf" />
+			<file href="teoria/teoria_guiada/bibliografia.xml" />
+			<file href="teoria/teoria_guiada/p1.xml" />
+			<file href="teoria/teoria_guiada/p2.xml" />
+			<file href="teoria/teoria_guiada/p2_1.xml" />
+			<file href="teoria/teoria_guiada/p2_10.xml" />
+			<file href="teoria/teoria_guiada/p2_11.xml" />
+			<file href="teoria/teoria_guiada/p2_2.xml" />
+			<file href="teoria/teoria_guiada/p2_3.xml" />
+			<file href="teoria/teoria_guiada/p2_4.xml" />
+			<file href="teoria/teoria_guiada/p2_5.xml" />
+			<file href="teoria/teoria_guiada/p2_6.xml" />
+			<file href="teoria/teoria_guiada/p2_7.xml" />
+			<file href="teoria/teoria_guiada/p2_8.xml" />
+			<file href="teoria/teoria_guiada/p2_9.xml" />
+			<file href="teoria/teoria_guiada/_p2.xml" />
+			<file href="tutorial.swf" />
+			<file href="juego_maquina_contraste.swf" />
+			<file href="juego_colocacion_paciente.swf" />
+			<file href="pelicula.swf" />
+			<file href="portada.swf" />
+			<file href="menu.swf" />
+			<file href="ayuda_funcional.swf" />
+			<file href="soft_tc.swf" />
+			<file href="final_software.swf" />
+			<file href="creditos.swf" />
+			<file href="demo.swf" />
+			<file href="demo_.swf" />
+			<file href="area_docente.swf" />
+			<file href="intro.swf" />
+			<file href="final.swf" />
+			<file href="imgs/img_bottom.gif" />
+			<file href="imgs/img_left.gif" />
+			<file href="imgs/img_right.gif" />
+			<file href="imgs/img_top.gif" />
+			<file href="juego_revisar_volante.swf" />
+			<file href="ayuda.swf" />
+			<file href="assets/animaciones/01_bata.swf" />
+			<file href="assets/animaciones/04_libro.swf" />
+			<file href="assets/animaciones/05_configuracion.swf" />
+			<file href="assets/animaciones/06_maquinacontraste.swf" />
+			<file href="assets/animaciones/06_maquinacontraste_juego.swf" />
+			<file href="assets/animaciones/08_revisartac.swf" />
+			<file href="assets/animaciones/08_revisartac_juego.swf" />
+			<file href="assets/animaciones/09_traepaciente.swf" />
+			<file href="assets/animaciones/10_enfermeraentra.swf" />
+			<file href="assets/animaciones/11_llevapaciente.swf" />
+			<file href="assets/animaciones/12_revisarmetal.fla.swf" />
+			<file href="assets/animaciones/12_revisarmetal.swf" />
+			<file href="assets/animaciones/13_pedirconsentimiento.swf" />
+			<file href="assets/animaciones/14_entraluisa.swf" />
+			<file href="assets/animaciones/15_colocacion_paciente.swf" />
+			<file href="assets/animaciones/18_revisarpc.swf" />
+			<file href="assets/animaciones/anim_bata_plomada.swf" />
+			<file href="assets/animaciones/colocar_contraste.swf" />
+			<file href="assets/animaciones/escena1_cafe.swf" />
+			<file href="assets/animaciones/escena1_configuracion.swf" />
+			<file href="assets/animaciones/escena1_puerta.flv" />
+			<file href="assets/animaciones/escena2_aplicar_contraste.swf" />
+			<file href="assets/animaciones/escena2_bombas.swf" />
+			<file href="assets/animaciones/escena2_puerta_sala_descanso.flv" />
+			<file href="assets/animaciones/escena2_puerta_sala_soft.flv" />
+			<file href="assets/animaciones/escena2_tac.swf" />
+			<file href="assets/animaciones/escena3_puerta.flv" />
+			<file href="assets/animaciones/escena3_revisarpc.swf" />
+			<file href="assets/animaciones/interlocutor.swf" />
+			<file href="assets/animaciones/prueba.flv" />
+			<file href="assets/audios/genericos/click.mp3" />
+			<file href="assets/audios/genericos/clicksoft.mp3" />
+			<file href="assets/audios/menu/audio1.mp3" />
+			<file href="assets/audios/soft_tc/ruido.mp3" />
+			<file href="assets/audios/audio1.mp3" />
+			<file href="assets/audios/celador_habla.mp3" />
+			<file href="assets/audios/enfermera_habla.mp3" />
+			<file href="assets/biblioteca/background.swf" />
+			<file href="assets/biblioteca/biblioteca.swf" />
+			<file href="assets/biblioteca/loader.swf" />
+			<file href="assets/imagenes/glosario/abdomen.swf" />
+			<file href="assets/imagenes/glosario/absceso.png" />
+			<file href="assets/imagenes/glosario/acelerador.jpg" />
+			<file href="assets/imagenes/glosario/alergia.swf" />
+			<file href="assets/imagenes/glosario/amniocentesis.swf" />
+			<file href="assets/imagenes/glosario/anemia.jpg" />
+			<file href="assets/imagenes/glosario/anemia.swf" />
+			<file href="assets/imagenes/glosario/anestesia.swf" />
+			<file href="assets/imagenes/glosario/anillos.swf" />
+			<file href="assets/imagenes/glosario/aorta.swf" />
+			<file href="assets/imagenes/glosario/apendicitis.swf" />
+			<file href="assets/imagenes/glosario/artefacto.png" />
+			<file href="assets/imagenes/glosario/arteriovenosa.swf" />
+			<file href="assets/imagenes/glosario/artritis.swf" />
+			<file href="assets/imagenes/glosario/atrofia.swf" />
+			<file href="assets/imagenes/glosario/bazo.swf" />
+			<file href="assets/imagenes/glosario/benigno.swf" />
+			<file href="assets/imagenes/glosario/bilis.swf" />
+			<file href="assets/imagenes/glosario/biopsia.swf" />
+			<file href="assets/imagenes/glosario/biopsia_ganglio.swf" />
+			<file href="assets/imagenes/glosario/bocio.swf" />
+			<file href="assets/imagenes/glosario/broncoscopia.swf" />
+			<file href="assets/imagenes/glosario/bronquiectasia.swf" />
+			<file href="assets/imagenes/glosario/bronquitis.swf" />
+			<file href="assets/imagenes/glosario/cancer_colorrectal.swf" />
+			<file href="assets/imagenes/glosario/cancer_mama.swf" />
+			<file href="assets/imagenes/glosario/cateter.swf" />
+			<file href="assets/imagenes/glosario/cervical.swf" />
+			<file href="assets/imagenes/glosario/cervix.swf" />
+			<file href="assets/imagenes/glosario/coagulo.swf" />
+			<file href="assets/imagenes/glosario/colectomia.swf" />
+			<file href="assets/imagenes/glosario/colonoscopia.swf" />
+			<file href="assets/imagenes/glosario/conductos.swf" />
+			<file href="assets/imagenes/glosario/contraste.png" />
+			<file href="assets/imagenes/glosario/derrame.swf" />
+			<file href="assets/imagenes/glosario/diafragma.swf" />
+			<file href="assets/imagenes/glosario/dialisis.swf" />
+			<file href="assets/imagenes/glosario/diverticulitis.swf" />
+			<file href="assets/imagenes/glosario/diverticulo.swf" />
+			<file href="assets/imagenes/glosario/efisema.swf" />
+			<file href="assets/imagenes/glosario/embolia.swf" />
+			<file href="assets/imagenes/glosario/enema.swf" />
+			<file href="assets/imagenes/glosario/equipo.swf" />
+			<file href="assets/imagenes/glosario/escoliosis.swf" />
+			<file href="assets/imagenes/glosario/esofago.swf" />
+			<file href="assets/imagenes/glosario/esternon.swf" />
+			<file href="assets/imagenes/glosario/examen_final.swf" />
+			<file href="assets/imagenes/glosario/fistula.swf" />
+			<file href="assets/imagenes/glosario/flebitis.swf" />
+			<file href="assets/imagenes/glosario/ganglios.swf" />
+			<file href="assets/imagenes/glosario/glandula_paratiroides.swf" />
+			<file href="assets/imagenes/glosario/glandula_pituitaria.swf" />
+			<file href="assets/imagenes/glosario/glandula_tiroides.swf" />
+			<file href="assets/imagenes/glosario/hemangiomas.swf" />
+			<file href="assets/imagenes/glosario/hernia.swf" />
+			<file href="assets/imagenes/glosario/higado.swf" />
+			<file href="assets/imagenes/glosario/hipertiroidismo.jpg" />
+			<file href="assets/imagenes/glosario/hipertiroidismo.swf" />
+			<file href="assets/imagenes/glosario/histerectomia.swf" />
+			<file href="assets/imagenes/glosario/infarto.swf" />
+			<file href="assets/imagenes/glosario/insuficiencia.swf" />
+			<file href="assets/imagenes/glosario/intestino.swf" />
+			<file href="assets/imagenes/glosario/laparascopia.swf" />
+			<file href="assets/imagenes/glosario/laparoscopio.swf" />
+			<file href="assets/imagenes/glosario/leucocitos.swf" />
+			<file href="assets/imagenes/glosario/linfocitos.swf" />
+			<file href="assets/imagenes/glosario/lumbar.swf" />
+			<file href="assets/imagenes/glosario/matastasis.png" />
+			<file href="assets/imagenes/glosario/matriz.swf" />
+			<file href="assets/imagenes/glosario/medula.swf" />
+			<file href="assets/imagenes/glosario/melanoma.swf" />
+			<file href="assets/imagenes/glosario/necrosis.swf" />
+			<file href="assets/imagenes/glosario/neumotorax.swf" />
+			<file href="assets/imagenes/glosario/osteoartritis.swf" />
+			<file href="assets/imagenes/glosario/osteoporosis.swf" />
+			<file href="assets/imagenes/glosario/ovario.swf" />
+			<file href="assets/imagenes/glosario/pancreas.swf" />
+			<file href="assets/imagenes/glosario/percutaneo.swf" />
+			<file href="assets/imagenes/glosario/peritoneo.swf" />
+			<file href="assets/imagenes/glosario/plaquetas.swf" />
+			<file href="assets/imagenes/glosario/prostata.swf" />
+			<file href="assets/imagenes/glosario/pulmon.swf" />
+			<file href="assets/imagenes/glosario/quiste.swf" />
+			<file href="assets/imagenes/glosario/radiologo.swf" />
+			<file href="assets/imagenes/glosario/rayosx.swf" />
+			<file href="assets/imagenes/glosario/rinon.swf" />
+			<file href="assets/imagenes/glosario/senal.swf" />
+			<file href="assets/imagenes/glosario/senos.swf" />
+			<file href="assets/imagenes/glosario/stent.swf" />
+			<file href="assets/imagenes/glosario/tac.png" />
+			<file href="assets/imagenes/glosario/tomando_decisiones.swf" />
+			<file href="assets/imagenes/glosario/torax.png" />
+			<file href="assets/imagenes/glosario/tubo_rayosx.swf" />
+			<file href="assets/imagenes/glosario/tumor.swf" />
+			<file href="assets/imagenes/glosario/ureter.swf" />
+			<file href="assets/imagenes/glosario/varices.swf" />
+			<file href="assets/imagenes/glosario/vena.swf" />
+			<file href="assets/imagenes/glosario/vertebra.swf" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img24.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img25.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img26.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img27.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img28.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img29.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img30.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img31.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img32.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img33.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img34.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img35.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img36.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img37.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img38.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img39.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img40.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img41.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img42.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img43.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img44.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img45.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img46.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img47.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img48.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img49.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img50.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img51.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img52.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img53.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img54.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img24.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img25.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img26.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img27.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img28.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img29.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img30.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img31.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img32.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img33.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img34.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img35.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img36.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img37.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img38.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img39.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img40.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img41.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img42.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img43.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img44.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img45.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img46.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img47.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img48.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img49.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img50.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img51.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img52.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img53.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img54.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img55.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img56.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img57.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img58.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img59.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img60.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img61.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img62.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img63.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img64.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img65.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img66.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img67.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img24.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img25.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img26.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img27.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img28.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img29.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img30.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img31.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img32.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img33.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img34.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img35.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img36.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img37.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img38.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img39.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img40.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img41.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img42.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img43.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img44.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img45.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img46.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img47.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img48.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img49.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img50.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img51.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img52.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img53.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img54.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img55.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img56.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img57.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img58.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img59.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img60.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img61.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img62.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img63.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img64.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img65.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img66.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img67.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img24.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img25.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img26.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img27.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img28.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img29.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img30.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img31.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img32.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img33.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img34.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img35.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img36.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img37.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img38.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img39.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img40.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img41.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img42.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img43.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img44.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img45.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img46.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img47.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img48.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img49.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img50.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img51.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img52.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img53.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img54.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img55.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img56.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img57.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img58.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img59.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img60.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img61.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img62.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img63.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img64.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img65.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img66.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img67.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img68.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img69.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img70.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img71.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img72.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img73.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img74.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img75.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img76.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img77.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img78.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img79.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img80.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img81.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img82.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/001.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/002.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/003.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/004.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/005.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/006.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/007.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/008.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/009.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/010.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/011.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/012.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/013.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/014.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/015.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/016.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/017.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/018.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/019.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/020.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/crossref1.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/crossref2.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img24.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img25.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img26.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img27.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img28.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img24.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img25.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img26.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img27.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img28.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img30.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img31.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img32.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img33.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img34.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img35.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img36.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img37.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img38.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img39.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img40.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img41.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img42.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img43.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img44.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img45.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img46.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img47.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img48.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img49.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img50.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img51.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img52.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img53.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img54.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img55.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img56.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img57.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img24.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img25.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img26.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img27.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img28.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img29.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img30.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img31.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img32.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img33.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img34.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img24.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img25.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img26.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img27.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img28.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img29.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/renal/renal_axial_h1/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img24.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img25.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img26.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img27.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img28.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img29.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img30.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img31.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img32.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img33.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img34.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img35.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img36.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img37.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img38.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/tep/tc_tep_axial_h2/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/img9.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img1.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img10.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img11.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img12.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img13.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img14.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img15.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img16.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img17.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img18.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img19.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img2.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img20.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img21.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img22.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img23.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img3.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img4.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img5.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img6.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img7.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img8.jpg" />
+			<file href="assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/img9.jpg" />
+			<file href="assets/imagenes/teoria_guiada/img1.jpg" />
+			<file href="assets/imagenes/teoria_guiada/img2.jpg" />
+			<file href="assets/imagenes/teoria_guiada/img3.jpg" />
+			<file href="assets/imagenes/01_teoria_guiada.jpg" />
+			<file href="assets/imagenes/02_teoria_guiada.jpg" />
+			<file href="assets/imagenes/03_teoria_guiada.jpg" />
+			<file href="assets/imagenes/04_teoria_guiada.jpg" />
+			<file href="assets/imagenes/05_teoria_guiada.jpg" />
+			<file href="assets/imagenes/06_teoria_guiada.jpg" />
+			<file href="assets/imagenes/07_teoria_guiada.jpg" />
+			<file href="assets/imagenes/08_teoria_guiada.jpg" />
+			<file href="assets/imagenes/09_teoria_guiada.jpg" />
+			<file href="assets/imagenes/10_teoria_guiada.jpg" />
+			<file href="assets/imagenes/11_teoria_guiada.jpg" />
+			<file href="assets/imagenes/12_teoria_guiada.jpg" />
+			<file href="assets/imagenes/13_teoria_guiada.jpg" />
+			<file href="assets/imagenes/14_teoria_guiada.jpg" />
+			<file href="assets/imagenes/15_area_decentes.jpg" />
+			<file href="assets/imagenes/16_area_decentes.jpg" />
+			<file href="assets/imagenes/17_area_decentes.jpg" />
+			<file href="assets/imagenes/18_area_decentes.jpg" />
+			<file href="assets/imagenes/19_area_decentes.jpg" />
+			<file href="assets/imagenes/20_area_decentes.jpg" />
+			<file href="assets/imagenes/21_area_decentes.jpg" />
+			<file href="assets/imagenes/22_area_decentes.jpg" />
+			<file href="assets/imagenes/23_area_decentes.jpg" />
+			<file href="assets/imagenes/24_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/25_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/26_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/27_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/28_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/29_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/30_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/31_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/32_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/33_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/34_ayuda_funcional.jpg" />
+			<file href="assets/imagenes/35_glosario.jpg" />
+			<file href="assets/imagenes/36_glosario.jpg" />
+			<file href="assets/imagenes/37_glosario.jpg" />
+			<file href="assets/imagenes/38_glosario.jpg" />
+			<file href="assets/imagenes/39_glosario.jpg" />
+			<file href="assets/imagenes/40_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/41_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/42_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/43_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/44_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/45_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/46_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/47_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/48_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/49_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/50_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/51_mapa_conceptual.jpg" />
+			<file href="assets/imagenes/conceptos_auxiliares_es.pdf" />
+			<file href="assets/videos/video.flv" />
+			<file href="preview.swf" />
+			<file href="version.swf" />
+			<file href="html/accesibilidad/imagenes/01_accesibilidad.jpg" />
+			<file href="html/accesibilidad/imagenes/02_accesibilidad.jpg" />
+			<file href="html/accesibilidad/imagenes/03_accesibilidad.jpg" />
+			<file href="html/accesibilidad/imagenes/detalle_lista.gif" />
+			<file href="html/accesibilidad/imagenes/detalle_lista2.gif" />
+			<file href="html/accesibilidad/imagenes/detalle_lista3.gif" />
+			<file href="html/accesibilidad/img/cabecera1_mc.swf" />
+			<file href="html/accesibilidad/img/detalle_lista.gif" />
+			<file href="html/accesibilidad/img/detalle_lista2.gif" />
+			<file href="html/accesibilidad/img/detalle_lista3.gif" />
+			<file href="html/accesibilidad/img/detalle_subitem.png" />
+			<file href="html/accesibilidad/img/p1_1.jpg" />
+			<file href="html/accesibilidad/img/p1_2.jpg" />
+			<file href="html/accesibilidad/img/p1_3.jpg" />
+			<file href="html/accesibilidad/01_accesibilidad_simulador.html" />
+			<file href="html/accesibilidad/02_accesibilidad_auditivos.html" />
+			<file href="html/accesibilidad/03_accesibilidad_minusvalidos.html" />
+			<file href="html/accesibilidad/index.html" />
+			<file href="html/accesibilidad/p1.xml" />
+			<file href="html/area_docentes/imagenes/01_area_docentes.jpg" />
+			<file href="html/area_docentes/imagenes/02_area_docentes.jpg" />
+			<file href="html/area_docentes/imagenes/03_area_docentes.jpg" />
+			<file href="html/area_docentes/imagenes/04_area_docentes.jpg" />
+			<file href="html/area_docentes/imagenes/05_area_docentes.jpg" />
+			<file href="html/area_docentes/imagenes/06_area_docentes.jpg" />
+			<file href="html/area_docentes/imagenes/07_area_docentes.jpg" />
+			<file href="html/area_docentes/imagenes/08_area_docentes.jpg" />
+			<file href="html/area_docentes/imagenes/09_area_docentes.jpg" />
+			<file href="html/area_docentes/imagenes/detalle_lista.gif" />
+			<file href="html/area_docentes/imagenes/detalle_lista2.gif" />
+			<file href="html/area_docentes/imagenes/detalle_lista3.gif" />
+			<file href="html/area_docentes/01_como_empiezo.html" />
+			<file href="html/area_docentes/02_tus_alumnos.html" />
+			<file href="html/area_docentes/03_siguientes_sesiones.html" />
+			<file href="html/area_docentes/04_aprendiendo_protocolos.html" />
+			<file href="html/area_docentes/05_tomando_decisiones.html" />
+			<file href="html/area_docentes/06_mas_dificil.html" />
+			<file href="html/area_docentes/07_no_esperan.html" />
+			<file href="html/area_docentes/08_examen_final.html" />
+			<file href="html/area_docentes/09_puedo_configurar.html" />
+			<file href="html/area_docentes/10_donde_configurar.html" />
+			<file href="html/area_docentes/11_controlar_volantes.html" />
+			<file href="html/area_docentes/12_grado_dificultad.html" />
+			<file href="html/area_docentes/13_personalizar_pacientes.html" />
+			<file href="html/area_docentes/14_sesiones_usuario.html" />
+			<file href="html/area_docentes/15_maximo_provecho.html" />
+			<file href="html/area_docentes/index.html" />
+			<file href="html/ayuda_funcional/imagenes/01_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/02_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/03_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/04_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/05_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/06_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/07_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/08_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/09_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/10_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/11a_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/11b_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/11_ayuda_funcional.jpg" />
+			<file href="html/ayuda_funcional/imagenes/detalle_lista.gif" />
+			<file href="html/ayuda_funcional/imagenes/detalle_lista2.gif" />
+			<file href="html/ayuda_funcional/imagenes/detalle_lista3.gif" />
+			<file href="html/ayuda_funcional/01_vida_simulada.html" />
+			<file href="html/ayuda_funcional/02_elementos_interactivos.html" />
+			<file href="html/ayuda_funcional/03_yo_virtual.html" />
+			<file href="html/ayuda_funcional/04_estados_yo_virtual.html" />
+			<file href="html/ayuda_funcional/05_saber_mas.html" />
+			<file href="html/ayuda_funcional/06_recordando_tu_vida.html" />
+			<file href="html/ayuda_funcional/07_guardando_recuerdos.html" />
+			<file href="html/ayuda_funcional/08_final_inesperado.html" />
+			<file href="html/ayuda_funcional/09_puntuacion.html" />
+			<file href="html/ayuda_funcional/10_estado_crisis.html" />
+			<file href="html/ayuda_funcional/index.html" />
+			<file href="html/teoria_guiada/imagenes/01_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/02_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/03_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/04_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/05_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/06_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/07_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/08_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/09_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/10_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/11_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/12_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/13_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/14_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/15_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/16_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/17_teoria_guiada.jpg" />
+			<file href="html/teoria_guiada/imagenes/detalle_lista.gif" />
+			<file href="html/teoria_guiada/imagenes/detalle_lista2.gif" />
+			<file href="html/teoria_guiada/imagenes/detalle_lista3.gif" />
+			<file href="html/teoria_guiada/01_equipo_tc.html" />
+			<file href="html/teoria_guiada/02_gantry.html" />
+			<file href="html/teoria_guiada/03_tubo_rayos.html" />
+			<file href="html/teoria_guiada/04_camilla.html" />
+			<file href="html/teoria_guiada/05_generador.html" />
+			<file href="html/teoria_guiada/06_colimador.html" />
+			<file href="html/teoria_guiada/07_sistema_informatico.html" />
+			<file href="html/teoria_guiada/08_terminal_trabajo.html" />
+			<file href="html/teoria_guiada/09_preparacion_equipo.html" />
+			<file href="html/teoria_guiada/10_preparacion_contraste.html" />
+			<file href="html/teoria_guiada/11_preparacion_paciente.html" />
+			<file href="html/teoria_guiada/12_obtencion_imagenes.html" />
+			<file href="html/teoria_guiada/13_valoracion_estudio.html" />
+			<file href="html/teoria_guiada/14_procesado_imagenes.html" />
+			<file href="html/teoria_guiada/15_bases_anatomofisiologicas.html" />
+			<file href="html/teoria_guiada/15_registro_exploracion.html" />
+			<file href="html/teoria_guiada/16_bases_anatomofisiologicas.html" />
+			<file href="html/teoria_guiada/16_bases_tecnologicas.html" />
+			<file href="html/teoria_guiada/17_bases_tecnologicas.html" />
+			<file href="html/teoria_guiada/17_tomografia_computarizada.html" />
+			<file href="html/teoria_guiada/18_control_calidad.html" />
+			<file href="html/teoria_guiada/18_tomografia_computarizada.html" />
+			<file href="html/teoria_guiada/19_control_calidad.html" />
+			<file href="html/teoria_guiada/index.html" />
+			<file href="html/style.css" />
+			<file href="AC_OETags.js" />
+			<file href="mapa_conceptual.swf" />
+			<file href="accesibilidad.swf" />
+			<file href="panelInformes.swf" />
+			<file href="glosario.swf" />
+			<file href="Simulador.swf" />
+			<file href="software.swf" />
+			<file href="as3_html_test.swf" />
+			<file href="juego_revisar_tac.swf" />
+			<file href="teoria_guiada.swf" />
+			<file href="panelcargarsesion.swf" />
+			<file href="xml/accesibilidad.xml" />
+			<file href="xml/area_docente.xml" />
+			<file href="xml/ayuda_funcional.xml" />
+			<file href="xml/casos.xml" />
+			<file href="xml/config_navtab.xml" />
+			<file href="xml/creditos.xml" />
+			<file href="xml/datos.xml" />
+			<file href="xml/demo.xml" />
+			<file href="xml/final.xml" />
+			<file href="xml/final_software.xml" />
+			<file href="xml/fusion.xml" />
+			<file href="xml/glosario.xml" />
+			<file href="xml/images.xml" />
+			<file href="xml/indice.xml" />
+			<file href="xml/informes2.xml" />
+			<file href="xml/intro.xml" />
+			<file href="xml/juego_colocar_paciente.xml" />
+			<file href="xml/juego_maquina_contraste.xml" />
+			<file href="xml/juego_revisar_tac.xml" />
+			<file href="xml/juego_revisar_volante.xml" />
+			<file href="xml/mapa_conceptual.xml" />
+			<file href="xml/menu.xml" />
+			<file href="xml/multiple.xml" />
+			<file href="xml/panelcargarsesion2.xml" />
+			<file href="xml/portada.xml" />
+			<file href="xml/recursos.xml" />
+			<file href="xml/simulador.xml" />
+			<file href="xml/soft_tc.xml" />
+			<file href="xml/teoria_guiada.xml" />
+			<file href="xml/tutorial.xml" />
+			<file href="xml/version.xml" />
+		</resource>
+	</resources>
+</manifest>
+

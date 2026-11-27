@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recursos>
+  <textos>
+    <texto id="imprimir">Imprimir</texto>
+    <glosario>
+      <letras>A,B,C,D,E,F,G,H,I,J,K,L,M,N,Ñ,O,P,Q,R,S,T,U,V,W,X,Y,Z</letras>
+      <titulo>Glosario</titulo>
+      <volver>Volver</volver>
+      <salir>Volver</salir>
+      <definiciones>
+        <definicion_A>
+          <definicion titulo="Abdomen" id="Abdomen"><![CDATA[Cavidad anatómica limitada superiormente por el diafragma e inferiormente por la cavidad pélvica.]]></definicion>
+          <definicion titulo="Ablación" id="Ablación"><![CDATA[Extirpación quirúrgica o por otros medios de un órgano o estructura del organismo.]]></definicion>
+          <definicion titulo="Absceso " id="Absceso"><![CDATA[Inflamación y acumulación de pus en un tejido producida por una etiología infecciosa generalmente.]]></definicion>
+          <definicion titulo="Absorción" id="Absorción"><![CDATA[Proceso por el cual se incorporan diversas sustancias a los tejidos del organismo. Se aplica también a la cantidad de energía depositada al medio por la irradiación.]]></definicion>
+          <definicion titulo="Acelerador lineal (LINAC)" id="Acelerador lineal (LINAC)"><![CDATA[Máquina de tratamiento que produce radiación al acelerar un haz de electrones, al que se puede hacer impactar en un metal pesado para producir rayos X de alta energía.]]></definicion>
+          <definicion titulo="Ajuste de la ventana" id="Ajuste de la ventana"><![CDATA[Consiste en el control del contraste de la imagen para potenciar la visualización de unos tejidos frente a otros mediante la regulación de la escala de grises.]]></definicion>
+          <definicion titulo="Alergia o reacción de hipersensibilidad" id="Alergia o reacción de hipersensibilidad"><![CDATA[Reacción anormal del sistema inmune frente a una sustancia o agente denominado alérgeno, que produce unos síntomas característicos.]]></definicion>
+          <definicion titulo="Amniocentesis" id="Amniocentesis"><![CDATA[Extracción de líquido amniótico mediante punción del saco gestacional.]]></definicion>
+          <definicion titulo="Anatomía" id="Anatomía"><![CDATA[Materia que se dedica al estudio de la morfología, situación y relaciones de las estructuras del organismo del ser humano o animal.]]></definicion>
+          <definicion titulo="Anemia" id="Anemia"><![CDATA[Disminución del número de hematíes o glóbulos rojos.]]></definicion>
+          <definicion titulo="Anestesia" id="Anestesia"><![CDATA[Disminución de la sensibilidad de una parte o todo el organismo, acompañada o no de disminución del nivel de conciencia, producida por enfermedades o artificialmente mediante fármacos para la realización de procedimientos quirúrgicos.]]></definicion>
+          <definicion titulo="Aneurisma" id="Aneurisma"><![CDATA[Ensanchamiento de un vaso sanguíneo, producido por una enfermedad o debilidad de la pared arterial. Existe riesgo de ruptura y sangrado, que según la intensidad y localización puede ser muy grave.]]></definicion>
+          <definicion titulo="Angiografía" id="Angiografía"><![CDATA[Técnica que permite la visualización anatómica de los vasos sanguíneos o el corazón, mediante la introducción de un contraste radio-opaco intravascular.]]></definicion>
+          <definicion titulo="Anillos giratorios" id="Anillos giratorios"><![CDATA[Dispositivo mediante el cual se produce una rotación del tubo de rayos X en el TC.]]></definicion>
+          <definicion titulo="Anticoagulante" id="Anticoagulante"><![CDATA[Sustancia que retrasa o impide la coagulación de la sangre, utilizada para la prevención o tratamiento de la trombosis vascular.]]></definicion>
+          <definicion titulo="Antihistamínicos" id="Antihistamínicos"><![CDATA[Fármacos empleados para inhibir la liberación de histamina, mediador de la inflamación y respuesta inmunitaria en las reacciones alérgicas ante agentes denominados alérgenos.]]></definicion>
+          <definicion titulo="Antiplaquetarios" id="Antiplaquetarios"><![CDATA[Conjunto de fármacos que actúan inhibiendo la agregación de las plaquetas y el desencadenamiento de la cascada de la coagulación asociado.]]></definicion>
+          <definicion titulo="Aorta" id="Aorta"><![CDATA[Arteria principal del organismo, procedente de la aurícula izquierda y que distribuye la sangre oxigenada en el pulmón desde el corazón hasta el resto del organismo, mediante sus ramificaciones.  ]]></definicion>
+          <definicion titulo="Apendicitis" id="Apendicitis"><![CDATA[Proceso de inflamación del apéndice, una estructura en forma de gusano que sobresale del tramo inicial del intestino grueso. ]]></definicion>
+          <definicion titulo="Aracnoides" id="Aracnoides"><![CDATA[Una de las tres partes constituyentes de las meninges, elementos que recubren el cerebro dentro de la cavidad intracraneal, colocada entre la piamadre y la duramadre.]]></definicion>
+          <definicion titulo="Artefacto" id="Artefacto"><![CDATA[Se denomina así a toda alteración en la imagen obtenida durante la fase de adquisición, que no se corresponde con una estructura anatómica real y que se produce por interferencias en la fase de adquisición de la imagen por interposición de gas, metales, movimiento del paciente, etc.]]></definicion>
+          <definicion titulo="Arteria" id="Arteria"><![CDATA[Componente del sistema vascular a través del cual se transporta la sangre oxigenada.]]></definicion>
+          <definicion titulo="Arteriosclerosis" id="Arteriosclerosis"><![CDATA[Depósito de grasa, fibrosis y colesterol (placas de ateroma) en el interior del lumen arterial como consecuencia del proceso de envejecimiento, agravado por la presencia de trastornos metabólicos ( diabetes, hipercolesterolemia),con la consecuente obstrucción progresiva de la luz y pérdida de elasticidad.]]></definicion>
+          <definicion titulo="Arteriovenosa, malformación" id="Arteriovenosa, malformación"><![CDATA[Anomalía vascular mediante la cual se produce una comunicación incorrecta entre arterias y venas  en la cual las arterias desembocan directamente en las venas sin interposición de un lecho capilar normal.]]></definicion>
+          <definicion titulo="Artritis" id="Artritis"><![CDATA[Iinflamación aguda o crónica de las articulaciones producida por traumatismos, enfermedades sistémicas, infecciones o trastornos inflamatorios sistémicos.]]></definicion>
+          <definicion titulo="Atenuación" id="Atenuación"><![CDATA[Consiste en la disminución de la energía de  radiación ionizante como consecuencia de la absorción y dispersión al atravesar los tejidos.]]></definicion>
+          <definicion titulo="Atrofia" id="Atrofia"><![CDATA[Disminución del tamaño y volumen de un órgano o tejido como consecuencia de un daño o de manera congénita.]]></definicion>
+        </definicion_A>
+        <definicion_B>
+          <definicion titulo="Bario (Ba)" id="Bario (Ba)"><![CDATA[Elemento metálico, alcalinotérreo, bivalente empleado como material de contraste.]]></definicion>
+          <definicion titulo="Bazo" id="Bazo"><![CDATA[Órgano de consistencia blanda, muy vascularizado situado entre e estómago y el diafragma en el hipocondrio izquierdo. Forma parte del sistema linfático por tanto tiene función inmunológica,  además de la función hematopoyética.]]></definicion>
+          <definicion titulo="Benigno" id="Benigno"><![CDATA[Referido a un tumor, aquel que está formado por células semejantes a las normales, sin presentar metástasis a distancia.]]></definicion>
+          <definicion titulo="Bequerelio (Bq)" id="Bequerelio (Bq)"><![CDATA[Nombre especial de la unidad de actividad. Un bequerelio es igual a una transformación por segundo. 1 Bq = 1 s-1.]]></definicion>
+          <definicion titulo="Bilis" id="Bilis"><![CDATA[Líquido de color amarilloverdoso,  secretado por el hígado, almacenado en vesícula biliar y excretado en el duodeno;  contiene entre otros componentes, colesterol, y pigmentos biliares, sales biliares responsables de emulsionar  las grasas, ayudando al proceso de la digestión.]]></definicion>
+          <definicion titulo="Biopsia de ganglio linfático" id="Biopsia de ganglio linfático"><![CDATA[Extirpación parcial o total de un ganglio linfático para estudio anatomopatológico.]]></definicion>
+          <definicion titulo="Biopsia estereotáctica" id="Biopsia estereotáctica"><![CDATA[Toma de biopsia guiada mediante estudio radiográfico tridimensional muy empleada en el estudio de neoplasias del sistema nervioso central.]]></definicion>
+          <definicion titulo="Biopsia" id="Biopsia"><![CDATA[Extracción de un fragmento tisular de un cuerpo vivo para el análisis anatomopatológico.]]></definicion>
+          <definicion titulo="Bocio" id="Bocio"><![CDATA[Aumento de tamaño, difuso o nodular, de uno o ambos lóbulos tiroideos.]]></definicion>
+          <definicion titulo="Braquiterapia" id="Braquiterapia"><![CDATA[Tratamiento en el que se utilizan isótopos radiactivos que se colocan cerca del tumor, en cavidades naturales (braquiterapia endocavitaria); dentro del tejido, mediante agujas u otros dispositivos (braquiterapia intersticial) o superficial (braquiterapia de contacto).]]></definicion>
+          <definicion titulo="Broncoscopía" id="Broncoscopía"><![CDATA[Visualización directa de los bronquios y sus ramificaciones mediante un dispositivo endoscópico conectado a una cámara. ]]></definicion>
+          <definicion titulo="Broncoscopio" id="Broncoscopio"><![CDATA[Instrumento empleado para la realización de broncoscopía.]]></definicion>
+          <definicion titulo="Bronquiectasia " id="Bronquiectasia"><![CDATA[Dilatación anómala de los bronquios.]]></definicion>
+          <definicion titulo="Bronquios" id="Bronquios"><![CDATA[Elemento constituyente de las vías aéreas que se subdivide en segmentos de diámetro inferior progresivamente para conducir el aire desde la traquea hasta los alvéolos pulmonares.]]></definicion>
+          <definicion titulo="Bronquitis" id="Bronquitis"><![CDATA[Inflamación aguda o crónica de la mucosa bronquial.]]></definicion>
+        </definicion_B>
+        <definicion_C>
+          <definicion titulo="Calcificación" id="Calcificación"><![CDATA[Depósito de material cálcico de forma natural o anómala en una estructura del organismo.]]></definicion>
+          <definicion titulo="Cáncer colorrectal" id="Cáncer colorrectal"><![CDATA[Tumoración maligna del tracto gastrointestinal localizada en el colon o recto.]]></definicion>
+          <definicion titulo="Cáncer de próstata" id="Cáncer de próstata"><![CDATA[Neoplasia maligna originada en la próstata en el varón. 
+
+]]></definicion>
+          <definicion titulo="Cáncer de mama" id="Cáncer de mama"><![CDATA[Neoplasia de la glándula mamaria.]]></definicion>
+          <definicion titulo="Cáncer" id="Cáncer"><![CDATA[Denominación general de cualquier tumor maligno.]]></definicion>
+          <definicion titulo="Carcinoma hepatocelular" id="Carcinoma hepatocelular"><![CDATA[Tumoración maligna originada primariamente en el hígado.]]></definicion>
+          <definicion titulo="Catártico" id="Catártico"><![CDATA[Fármacos purgantes  empleados para la limpieza del tracto gastrointestinal.]]></definicion>
+          <definicion titulo="Catéter de infusión" id="Catéter de infusión"><![CDATA[Instrumentación tubular hueca conectada a una aguja, introducida a través de una arteria o vena, generalmente periférica, para la administración de contraste, suero, fármacos.]]></definicion>
+          <definicion titulo="Cateterismo cardíaco" id="Cateterismo cardíaco"><![CDATA[Método de exploración del sistema vascular coronario y las cavidades cardíacas mediante la introducción de contraste, empleado en el diagnóstico y tratamiento de la cardiopatía isquémica.]]></definicion>
+          <definicion titulo="Cauterización" id="Cauterización"><![CDATA[Aplicación de sustancia caústica o  corriente eléctrica con el fin de cicatrizar o destruir tejidos aberrantes.]]></definicion>
+          <definicion titulo="Cemento ortopédico" id="Cemento ortopédico"><![CDATA[Material empleado como elemento adhesivo o de relleno en la reparación de fracturas óseas.]]></definicion>
+          <definicion titulo="Cervical" id="Cervical"><![CDATA[Área anatómica comprendida entre las vértebras cervicales.]]></definicion>
+          <definicion titulo="Cérvix o cuello uterino" id="Cérvix o cuello uterino"><![CDATA[Porción inferior del útero que protruye en la vagina a través del cual se comunica con la misma.]]></definicion>
+          <definicion titulo="Cirugía de bypass coronario" id="Cirugía de bypass coronario"><![CDATA[Cirugía de revascularización de arterias coronarias. ]]></definicion>
+          <definicion titulo="Cistografía" id="Cistografía"><![CDATA[Estudio radiográfico mediante la repleción de la vejiga con contraste para el estudio de patología genitourinaria]]></definicion>
+          <definicion titulo="Claustrofobia" id="Claustrofobia"><![CDATA[Fobia a los espacios cerrados.]]></definicion>
+          <definicion titulo="Coagulación sanguínea" id="Coagulación sanguínea"><![CDATA[Mecanismo fisiológico mediante el cual se agrupan las plaquetas y liberan sustancias sanguíneas con el fin de elaborar el trombo o coágulo plaquetario ante una lesión en las paredes vasculares.]]></definicion>
+          <definicion titulo="Coágulo de sangre o trombo" id="Coágulo de sangre o trombo"><![CDATA[Masa sólida estructurada compuesta por elementos de la sangre, que se forma en el aparato cardio vascular.]]></definicion>
+          <definicion titulo="Coeficiente de atenuación" id="Coeficiente de atenuación"><![CDATA[Fracción de partículas de irradiación que sufren interacción con la materia al recorrer una distancia determinada.]]></definicion>
+          <definicion titulo="Colangiopancreatografía" id="Colangiopancreatografía"><![CDATA[Estudio radiográfico de la vía biliar.]]></definicion>
+          <definicion titulo="Colectomía parcial" id="Colectomía parcial"><![CDATA[Cirugía mediante la cual se procede a la extirpación de una porción del colon (llamada hemicolectomía en el caso de extirpación de la parte derecha o izquierda del mismo).]]></definicion>
+          <definicion titulo="Colitis ulcerosa" id="Colitis ulcerosa"><![CDATA[Trastorno del tracto digestivo de etiología idiopática caracterizado por la inflamación y ulceración de la mucosa colónica con la consecuente aparición de diarrea, rectorragia, dolor abdominal y en casos severos anemia y perforación colónica.]]></definicion>
+          <definicion titulo="Colonoscopía" id="Colonoscopía"><![CDATA[Procedimiento en el cual se utiliza un instrumento tubular conectado a una cámara, denominado colonoscopio, para visualizar la mucosa del colon y recto.]]></definicion>
+          <definicion titulo="Colostomía" id="Colostomía"><![CDATA[Técnica quirúrgica mediante la cual se aboca el colon a la pared abdominal, utilizada en el tratamiento de obstrucción intestinal, neoplasias de colon, etc.]]></definicion>
+          <definicion titulo="Conducto raquídeo o vertebral" id="Conducto raquídeo o vertebral"><![CDATA[Canal ovoideo longitudinal, formado por los cuerpos vertebrales y los arcos vertebrales superpuestos a lo largo de la columna,  que contiene líquido cefalorraquídeo y la médula espinal con sus raíces nerviosas.]]></definicion>
+          <definicion titulo="Conductos biliares" id="Conductos biliares"><![CDATA[Túbulos procedentes del hígado encargados del transporte de las secreciones biliares hacia la vesícula.]]></definicion>
+          <definicion titulo="Congénito" id="Congénito"><![CDATA[Connatal, existente prenatalmente.]]></definicion>
+          <definicion titulo="Contraste" id="Contraste"><![CDATA[Sustancia empleada en radiodiagnóstico para resaltar las características de un tejido frente a los adyacentes aprovechando su opacidad frente a las radiaciones.]]></definicion>
+          <definicion titulo="Corte" id="Corte"><![CDATA[Cada una de las porciones de área anatómica que se muestra en la adquisición de imágenes.]]></definicion>
+          <definicion titulo="Criocirugía" id="Criocirugía"><![CDATA[Procedimiento que utiliza el frío para destruir las células anormales de un tejido, mediante nitrógeno líquido o dióxido de carbono.]]></definicion>
+          <definicion titulo="Criptorquidia" id="Criptorquidia"><![CDATA[Ausencia de uno o ambos testículos en la bolsa escrotal debida a su detención en abdomen o conducto inguinal por defecto de su migración natural.]]></definicion>
+          <definicion titulo="Curio (C, c, Ci)" id="Curio (C, c, Ci)"><![CDATA[Elemento de medida de radiactividad,  que equivale a 3.70 × 1010 desintegraciones por segundo; se ha sustituido en la actualidad por el bequerelio.]]></definicion>
+        </definicion_C>
+        <definicion_D>
+          <definicion titulo="Deferentografía" id="Deferentografía"><![CDATA[Estudio radiográfico del conducto deferente mediante el empleo de contraste.]]></definicion>
+          <definicion titulo="Densidad" id="Densidad"><![CDATA[Relación entre la masa y el volumen de un cuerpo.]]></definicion>
+          <definicion titulo="Densitometría ósea" id="Densitometría ósea"><![CDATA[Estudio de la  densidad ósea, mediante un isótopo marcado radioactivamente.]]></definicion>
+          <definicion titulo="Dermatitis por radiación" id="Dermatitis por radiación"><![CDATA[Efecto secundario de la irradiación consistente en inflamación de la piel y caracterizada por enrojecimiento, descamación y picor.]]></definicion>
+          <definicion titulo="Derrame pericárdico" id="Derrame pericárdico"><![CDATA[Acumulo de líquido seroso, purulento o hemático entre las dos capas del pericardio.]]></definicion>
+          <definicion titulo="Desintegración radioactiva" id="Desintegración radioactiva"><![CDATA[Se define como la reducción en la masa de un material radioactivo en función del tiempo como consecuencia de la emisión de radiación espontánea desde el núcleo atómico.]]></definicion>
+          <definicion titulo="Detector electrónico" id="Detector electrónico"><![CDATA[componente del sistema de digitalización de imágenes que recibe los Rayos X y los transforma en señales electrónicas.]]></definicion>
+          <definicion titulo="Diafragma" id="Diafragma"><![CDATA[Músculo separador entre tórax y abdomen que participa mediante s contracción en los movimientos respiratorios.]]></definicion>
+          <definicion titulo="Diálisis" id="Diálisis"><![CDATA[Técnica mediante la cual se depura la sangre de desechos y toxinas y se ajusta el balance electrolítico de manera artificial en pacientes con insuficiencia renal, la cual puede hacerse extrayendo la sangre de una arteria (hemodiálisis) o por vía peritoneal.]]></definicion>
+          <definicion titulo="Disco intervertebral" id="Disco intervertebral"><![CDATA[Elemento redondeado a modo de cojinete situado entre los cuerpos vertebrales que ayuda al sostén y reduce la fricción entre las estructuras óseas.]]></definicion>
+          <definicion titulo="Diverticulitis" id="Diverticulitis"><![CDATA[Inflamación o infección de un divertículo del colon.]]></definicion>
+          <definicion titulo="Divertículo" id="Divertículo"><![CDATA[Protrusión anormal hacia el exterior en forma de saco desde un órgano hueco, siendo más frecuente en intestino y vejiga.]]></definicion>
+          <definicion titulo="Dosimetría ósea" id="Dosimetría ósea"><![CDATA[Estudio de la  densidad mineral ósea, mediante un isótopo marcado radioactivamente, o Rayos X.]]></definicion>
+          <definicion titulo="Drepanocitosis" id="Drepanocitosis"><![CDATA[Enfermedad hematológica caracterizada por una alteración morfológica de los hematíes, producida por una alteración de la hemoglobina, caracterizada por anemia, obstrucción de los vasos sanguíneos y falta de oxigenación de los tejidos.]]></definicion>
+        </definicion_D>
+        <definicion_E>
+          <definicion titulo="Edema" id="Edema"><![CDATA[Inflamación de una parte del cuerpo debida a acúmulo de líquido en el espacio intersticial.]]></definicion>
+          <definicion titulo="Embolia pulmonar" id="Embolia pulmonar"><![CDATA[Obstrucción de una arteria pulmonar o sus ramas, producida por un trombo u otro material, que origina un cuadro respiratorio agudo que puede ser muy grave.]]></definicion>
+          <definicion titulo="Embolismo" id="Embolismo"><![CDATA[Transporte de un trombo o coágulo a través del sistema vascular de un área a otra con impactación del mismo provocando una obstrucción a la circulación de la sangre.]]></definicion>
+          <definicion titulo="Endoscopía" id="Endoscopía"><![CDATA[Método de estudio de cavidades naturales mediante el empleo de cámaras conectadas al extremo distal de un instrumento rígido o flexible.]]></definicion>
+          <definicion titulo="Enema" id="Enema"><![CDATA[Sustancia introducida vía rectal, empleada para la limpieza intestinal.]]></definicion>
+          <definicion titulo="Enfermedad de Crohn (enteritis regional)" id="Enfermedad de Crohn (enteritis regional)"><![CDATA[Enfermedad del tracto gastrointestinal caracterizada por la inflamación y ulceración del intestino delgado y colon, manifestándose en forma de diarreas, dolor abdominal y fiebre.]]></definicion>
+          <definicion titulo="Enfermedad de Graves" id="Enfermedad de Graves"><![CDATA[Enfermedad autoinmune del tiroides, caracterizada por hipertiroidismo y protrusión de los globos oculares o exoftalmos.]]></definicion>
+          <definicion titulo="Enfermedad pulmonar intersticial" id="Enfermedad pulmonar intersticial"><![CDATA[Conjunto de enfermedades caracterizada por inflamación y cicatrización de los sacos alveolares y el intersticio producidas por diversos agentes (infecciosos, traumatismo, inmunológico) manifestándose como disnea o dificultad respiratoria.]]></definicion>
+          <definicion titulo="Enfermedad vascular periférica" id="Enfermedad vascular periférica"><![CDATA[Arteriosclerosis arterial de predominio en territorio distal.]]></definicion>
+          <definicion titulo="Enfisema" id="Enfisema"><![CDATA[Situación caracterizada por el atrapamiento de aire en el espacio intersticial o subcutáneo; que en el pulmón se manifiesta con distensión y ruptura de los alveolos, produciendo pérdida de la elasticidad pulmonar y un cuadro clínico de enfermedad pulmonar crónica.]]></definicion>
+          <definicion titulo="Epididimitis" id="Epididimitis"><![CDATA[Inflamación del epidídimo.]]></definicion>
+          <definicion titulo="Epidídimo" id="Epidídimo"><![CDATA[Componente del testículo de estructura tubular que transporta los espermatozoides desde el teste al conducto deferente.]]></definicion>
+          <definicion titulo="Escanograma" id="Escanograma"><![CDATA[Topograma o localizador. Es la  imagen básica que se obtiene antes de la realización de un estudio de TC y a partir de la cual de planifican las áreas de interés o ROIS.]]></definicion>
+          <definicion titulo="Escleroterapia" id="Escleroterapia"><![CDATA[Inyección de sustancias irritantes dentro de las vasos varicosos para provocar obliteración de los mismos.]]></definicion>
+          <definicion titulo="Escoliosis" id="Escoliosis"><![CDATA[Desviación patológica de la columna espinal lateralmente hacia derecha o izquierda.]]></definicion>
+          <definicion titulo="Escroto" id="Escroto"><![CDATA[Porción de piel sacular que protege  los testículos. ]]></definicion>
+          <definicion titulo="Esofagitis" id="Esofagitis"><![CDATA[Afectación inflamatoria del esófago.]]></definicion>
+          <definicion titulo="Esófago" id="Esófago"><![CDATA[Porción tubular del tracto gastrointestinal situada entre la faringe y el estómago.]]></definicion>
+          <definicion titulo="Esplenoportografía" id="Esplenoportografía"><![CDATA[Estudio de las estructuras vasculares del eje esplenoportal  mediante el empleo de material de contraste.]]></definicion>
+          <definicion titulo="Estación de trabajo" id="Estación de trabajo"><![CDATA[Puesto de trabajo compuesto por un monitor  y un terminal de ordenador para la revisión del estudio realizado y  procesado de las imágenes obtenidas.]]></definicion>
+          <definicion titulo="Estenosis" id="Estenosis"><![CDATA[Estrechamiento de estructura tubular hueca]]></definicion>
+          <definicion titulo="Esternón" id="Esternón"><![CDATA[Hueso plano que conforma parte de la pared anterior torácica.
+
+]]></definicion>
+        </definicion_E>
+        <definicion_F>
+          <definicion titulo="Ferromagnético" id="Ferromagnético"><![CDATA[Material que, como el hierro, tiene alta permeabilidad magnética y se imanta.]]></definicion>
+          <definicion titulo="Fibroadenoma" id="Fibroadenoma"><![CDATA[Tumoración benigna, derivada del tejido glandular, compuesta por un adenoma con alta cantidad de tejido fibroso.]]></definicion>
+          <definicion titulo="Fístula arteriovenosa" id="Fístula arteriovenosa"><![CDATA[Comunicación patológica o artificial entre territorio arterial y venosos.]]></definicion>
+          <definicion titulo="Fístula" id="Fístula"><![CDATA[Define cualquier comunicación anómala entre dos cavidades del organismo.]]></definicion>
+          <definicion titulo="Flebitis" id="Flebitis"><![CDATA[Inflamación de una vena.]]></definicion>
+          <definicion titulo="Flebografía" id="Flebografía"><![CDATA[Estudio radiológico del sistema venoso.]]></definicion>
+          <definicion titulo="Fluoroscopía" id="Fluoroscopía"><![CDATA[Estudio radiológico mediante fluoroscopio. ]]></definicion>
+          <definicion titulo="Fluoroscopio" id="Fluoroscopio"><![CDATA[Instrumento que proyecta una imagen radiográfica en una pantalla fluorescente para su visualización.]]></definicion>
+        </definicion_F>
+        <definicion_G>
+          <definicion titulo="Gadolinio" id="Gadolinio"><![CDATA[Sustancia empleada como contraste en los estudios de  resonancia magnética.]]></definicion>
+          <definicion titulo="Gammagrafía" id="Gammagrafía"><![CDATA[Técnica de estudio de un órgano mediante el registro de la radiactividad en función de la afinidad por un radionucleido de los diversos tejidos.]]></definicion>
+          <definicion titulo="Ganglios linfáticos" id="Ganglios linfáticos"><![CDATA[Elementos del sistema linfático en forma de nódulos interconectados entre sí mediante los vasos linfáticos, encargados de la respuesta inmune ante las infecciones o inflamación.]]></definicion>
+          <definicion titulo="Gantry" id="Gantry"><![CDATA[Estructura en forma de anillo portador del tubo de rayos X, aparato detector y colimadores, rotador, bajo el cual se sitúa al paciente.]]></definicion>
+          <definicion titulo="Gastrostomía" id="Gastrostomía"><![CDATA[Comunicación artificial entre el estómago y la pared abdominal.]]></definicion>
+          <definicion titulo="Glándula pituitaria" id="Glándula pituitaria"><![CDATA[Glándula alojada en la silla turca del hueso esfenoides que produce diversas hormonas, también llamada hipófisis.]]></definicion>
+          <definicion titulo="Glándula tiroides" id="Glándula tiroides"><![CDATA[Glándula situada por debajo y a los lados de la tráquea  con función endocrina.]]></definicion>
+          <definicion titulo="Glándulas paratiroides" id="Glándulas paratiroides"><![CDATA[Estructuras glandulares adyacentes al tiroides implicadas en el control del metabolismo fosfocálcico.]]></definicion>
+        </definicion_G>
+        <definicion_H>
+          <definicion titulo="Hemangiomas" id="Hemangiomas"><![CDATA[Neoplasias generalmente benignas constituidas de un vasos sanguíneos.]]></definicion>
+          <definicion titulo="Hemodiálisis" id="Hemodiálisis"><![CDATA[Método de extracción de sangre de una arteria y depuración mediante el filtrado de la misma, retornándola de nuevo a una vena, utilizado en pacientes con insuficiencia renal.]]></definicion>
+          <definicion titulo="Heparina" id="Heparina"><![CDATA[Sustancia ácida que se encuentra en distintos tejidos impidiendo la coagulación de la sangre y se usa como fármaco en la prevención y tratamiento de la trombosis.]]></definicion>
+          <definicion titulo="Hernia de disco" id="Hernia de disco"><![CDATA[Abombamiento de parte de un disco intervertebral ocupando una porción o la totalidad del canal medular.]]></definicion>
+          <definicion titulo="Hernia encefálica" id="Hernia encefálica"><![CDATA[Desplazamiento del cerebro y sus estructuras fuera del lugar que habitualmente ocupan.]]></definicion>
+          <definicion titulo="Hidrocefalia" id="Hidrocefalia"><![CDATA[Trastorno producido como consecuencia del acumulo de líquido cefalo-raquídeo dentro de la cavidad craneal acompañado de expansión de los ventrículos.]]></definicion>
+          <definicion titulo="Hígado" id="Hígado"><![CDATA[Órgano abdominal situado en hipocondrio derecho encargado de secreción de bilis, degradación de tóxicos  y metabolismo de los hidratos de carbono, grasas, proteínas, minerales y vitaminas.]]></definicion>
+          <definicion titulo="Hiperparatiroidismo" id="Hiperparatiroidismo"><![CDATA[Trastorno hormonal caracterizado por la hiperactividad de las glándulas paratiorides que cursa con alteración del calcio.]]></definicion>
+          <definicion titulo="Hiperplasia prostática benigna (HPB)" id="Hiperplasia prostática benigna (HPB)"><![CDATA[Aumento de tamaño de la glándula prostática de características benignas.]]></definicion>
+          <definicion titulo="Hipertensión portal" id="Hipertensión portal"><![CDATA[Aumento de presión anormal en vasos portales por obstrucción venosa u oclusión, asociado a cirrosis hepática o trombosis vascular.]]></definicion>
+          <definicion titulo="Hipertensión pulmonar" id="Hipertensión pulmonar"><![CDATA[Aumento de presión anormal en arterias pulmonares de múltiples etiologías.]]></definicion>
+          <definicion titulo="Hipertensión renal" id="Hipertensión renal"><![CDATA[Elevación de la presión arterial sistémica cuya causa suele estar originada a nivel vascular renal.]]></definicion>
+          <definicion titulo="Hipertiroidismo" id="Hipertiroidismo"><![CDATA[Elevación de la secreción de hormonal por parte de la glándula tiroides de causa multifactorial.]]></definicion>
+          <definicion titulo="Hipotiroidismo" id="Hipotiroidismo"><![CDATA[Disminución de la secreción de hormonas tiroideas por parte de la glándula tiroides, sita en región cervical.]]></definicion>
+          <definicion titulo="Histerectomía" id="Histerectomía"><![CDATA[Técnica quirúrgica mediante la cual se procede a la exéresis del útero.]]></definicion>
+          <definicion titulo="Histerosalpingografía" id="Histerosalpingografía"><![CDATA[Técnica radiográfica consistente en la introducción de contraste en la luz uterina y trompas para el estudio de la infertilidad de origen femenino.]]></definicion>
+          <definicion titulo="Histerosonografía" id="Histerosonografía"><![CDATA[Estudio ecográfico del útero y anejos.]]></definicion>
+          <definicion titulo="Hormonas" id="Hormonas"><![CDATA[Se define así al conjunto de productos secretados por glándulas con acción endocrina, que ejercen su acción a distancia llevadas por los fluidos corporales, como la sangre.]]></definicion>
+        </definicion_H>
+        <definicion_I>
+          <definicion titulo="Incontinencia urinaria" id="Incontinencia urinaria"><![CDATA[Escape involuntario de orina por la uretra.]]></definicion>
+          <definicion titulo="Infarto del miocardio" id="Infarto del miocardio"><![CDATA[Necrosis del músculo cardiaco como consecuencia aporte inadecuado de flujo sanguíneo.]]></definicion>
+          <definicion titulo="Inflamación" id="Inflamación"><![CDATA[Alteración de una parte del organismo caracterizada por aumento de calor, enrojecimiento, hinchazón y dolor.]]></definicion>
+          <definicion titulo="Injerto" id="Injerto"><![CDATA[Define cualquier material tisular vivo que se introduce en el organismo para suplir la función de otros tejidos.]]></definicion>
+          <definicion titulo="Insuficiencia cardiaca congestiva" id="Insuficiencia cardiaca congestiva"><![CDATA[Descompensación cardiaca ante múltiples agentes caracterizada por la reducción del gasto cardiaco manifestándose como edemas en miembros inferiores y disnea.]]></definicion>
+          <definicion titulo="Insuficiencia venosa" id="Insuficiencia venosa"><![CDATA[Alteración funcional venosa caracterizada por la presencia de varices.]]></definicion>
+          <definicion titulo="Intestino" id="Intestino"><![CDATA[Porción del tracto digestivo entre estómago y ano.]]></definicion>
+        </definicion_I>
+        <definicion_J />
+        <definicion_K />
+        <definicion_L>
+          <definicion titulo="Laparoscopía" id="Laparoscopía"><![CDATA[Técnica quirúrgica mínimamente invasiva caracterizada por el empleo de trocares y cámaras para la visualización del abdomen o tórax.]]></definicion>
+          <definicion titulo="Laparoscopio" id="Laparoscopio"><![CDATA[Instrumento usado para laparoscopia.]]></definicion>
+          <definicion titulo="Laxante" id="Laxante"><![CDATA[Fármacos para acelerar el tránsito intestinal o aumentar el volumen de las heces.]]></definicion>
+          <definicion titulo="Legrado" id="Legrado"><![CDATA[Raspado y extracción de tejido del  endometrio.]]></definicion>
+          <definicion titulo="Leiomioma" id="Leiomioma"><![CDATA[Neoplasia del músculo liso de características benignas.]]></definicion>
+          <definicion titulo="Leucocitos (glóbulos blancos)" id="Leucocitos (glóbulos blancos)"><![CDATA[Elementos formes de la sangre encargados de función defensiva y respuesta inmune ante microorganismos.]]></definicion>
+          <definicion titulo="Linfa o líquido linfático" id="Linfa o líquido linfático"><![CDATA[Fluido circulante por los vasos linfáticos compuesto de proteínas fundamentalmente y linfocitos.]]></definicion>
+          <definicion titulo="Linfangiografía" id="Linfangiografía"><![CDATA[Estudio radiológico del sistema linfático.]]></definicion>
+          <definicion titulo="Linfedema" id="Linfedema"><![CDATA[Patología Edema producido por el fracaso del sistema linfático de drenaje.]]></definicion>
+          <definicion titulo="Linfocitos" id="Linfocitos"><![CDATA[Sección de los leucocitos que se encuentran en la sangre y en los tejidos linfáticos que participan de la respuesta inmunitaria, destrucción de células tumorales y defensa ante microorganismos, especialmente virus.]]></definicion>
+          <definicion titulo="Líquido cefalorraquídeo (LCR)" id="Líquido cefalorraquídeo (LCR)"><![CDATA[Material fluido que rodea al sistema nervioso central con función protectora y aislante.]]></definicion>
+          <definicion titulo="Litotricia" id="Litotricia"><![CDATA[Tratamiento mediante  ondas de choque por vía percutánea de las litiasis urinarias.]]></definicion>
+          <definicion titulo="Lumbar" id="Lumbar"><![CDATA[Región corporal entre 1ª vértebra lumbar y la 5ª. ]]></definicion>
+        </definicion_L>
+        <definicion_M>
+          <definicion titulo="Malformación arteriovenosa" id="Malformación arteriovenosa"><![CDATA[Anomalía congénita consistente en una conexión anormal entre venas y arterias cerebrales.]]></definicion>
+          <definicion titulo="Mamografía" id="Mamografía"><![CDATA[Estudio radiológico mediante radiología convencional de las mamas.]]></definicion>
+          <definicion titulo="Matriz" id="Matriz"><![CDATA[Se denomina a la totalidad de las filas y columnas  o píxel que constituyen una imagen digital.]]></definicion>
+          <definicion titulo="Mediastino" id="Mediastino"><![CDATA[Región anatómica situada en la parte central del tórax, entre los pulmones,  ocupada por el corazón y los grandes vasos fundamentalmente.]]></definicion>
+          <definicion titulo="Medio de contraste" id="Medio de contraste"><![CDATA[Ver contraste.]]></definicion>
+          <definicion titulo="Médula espinal" id="Médula espinal"><![CDATA[Estructura larga y cilíndrica que se aloja en el canal vertebral y constituye uno de los componentes fundamentales del sistema nervioso central. Es una prolongación del tronco del encéfalo y termina caudalmente a nivel lumbar.]]></definicion>
+          <definicion titulo="Melanoma" id="Melanoma"><![CDATA[Neoplasia maligna que afecta a las células denominadas melanocitos y que asienta preferentemente en piel.]]></definicion>
+          <definicion titulo="Mesenterio" id="Mesenterio"><![CDATA[Tejido conectivo de sostén del intestino en el cual van embebidos los vasos sanguíneos que lo perfunden.]]></definicion>
+          <definicion titulo="Metástasis" id="Metástasis"><![CDATA[Proceso por el que se extienden las neoplasias malignas a partir de su localización inicial. Se produce por invasión local y diseminación linfática, vascular y o transcelómica.]]></definicion>
+        </definicion_M>
+        <definicion_N>
+          <definicion titulo="Necrosis" id="Necrosis"><![CDATA[Muerte de una porción de tejido debido a una agresión local como disminución del aporte sanguíneo, corrosión, quemadura u otras.]]></definicion>
+          <definicion titulo="Neoplasia" id="Neoplasia"><![CDATA[Crecimiento anormal e incontrolado de las células, que puede ser benigna o maligna, produciendo en este último caso infiltración local, afectación ganglionar y metástasis.]]></definicion>
+          <definicion titulo="Neumonía" id="Neumonía"><![CDATA[Enfermedad pulmonar caracterizada por inflamación y consolidación de los alvéolos,  producida generalmente por gérmenes patógenos.]]></definicion>
+          <definicion titulo="Neumonitis por radiación" id="Neumonitis por radiación"><![CDATA[Inflamación subaguda del tejido pulmonar producida por la irradiación, caracterizada por dificultad respiratoria e infiltrados pulmonares.]]></definicion>
+          <definicion titulo="Neumotórax" id="Neumotórax"><![CDATA[Paso del aire a la cavidad pleural con colapso pulmonar secundario y disnea súbita severa.]]></definicion>
+          <definicion titulo="Neurorradiología" id="Neurorradiología"><![CDATA[Estudio radiológico del sistema nervioso central y periférico.]]></definicion>
+          <definicion titulo="Nivel de ventana" id="Nivel de ventana"><![CDATA[Nivel de contraste de los elementos de la imagen para potenciar la visualización de un determinado elemento. Identifica el tipo de tejido del que se obtendrá la imagen.]]></definicion>
+          <definicion titulo="Número de TC" id="Número de TC"><![CDATA[Hounsfield (UH) o valor de CT. Unidad de absorción en una escala de atenuaciones que toma como referencia el agua, para la reconstrucción de imágenes.]]></definicion>
+        </definicion_N>
+        <definicion_Ñ />
+        <definicion_O>
+          <definicion titulo="Oncología" id="Oncología"><![CDATA[Parte de la medicina encargada del estudio de las neoplasias.]]></definicion>
+          <definicion titulo="Orbita" id="Orbita"><![CDATA[Área anatómica alrededor del globo ocular.]]></definicion>
+          <definicion titulo="Osteoartritis" id="Osteoartritis"><![CDATA[Enfermedad caracterizada por degeneración y, a veces, cambios hipertróficos de los huesos y cartílagos de una o más articulaciones.]]></definicion>
+          <definicion titulo="Osteomielitis" id="Osteomielitis"><![CDATA[Infección aguda o crónica de hueso y médula ósea, generalmente de origen bacteriano.]]></definicion>
+          <definicion titulo="Osteopenia" id="Osteopenia"><![CDATA[Disminución de la masa ósea o densidad mineral ósea por debajo de los valores normales.]]></definicion>
+          <definicion titulo="Osteoporosis" id="Osteoporosis"><![CDATA[Es la enfermedad metabólica más frecuente del hueso que cursa con una disminución generalizada de la masa ósea y mayor riesgo de fracturas.]]></definicion>
+          <definicion titulo="Ovario" id="Ovario"><![CDATA[Una de las dos gónadas femeninas, situados a ambos lados de la cavidad pélvica, a cada lado del útero y por debajo y detrás de las trompas de Falopio.]]></definicion>
+          <definicion titulo="Ovulación" id="Ovulación"><![CDATA[Proceso por el cual el óvulo formado en el ovario es expulsado en la trompa  de Falopio tras su maduración.]]></definicion>
+        </definicion_O>
+        <definicion_P>
+          <definicion titulo="Páncreas" id="Páncreas"><![CDATA[Órgano alargado y plano situado detrás del estómago, se extiende transversalmente desde duodeno hasta el bazo. Posee componentes tanto endocrinos como exocrinos,  considerándose desde el punto de vista funcional el prototipo de glándula de secreción mixta.]]></definicion>
+          <definicion titulo="Percutáneo" id="Percutáneo"><![CDATA[A través de la piel.]]></definicion>
+          <definicion titulo="Periné" id="Periné"><![CDATA[Región anatómica que cierra inferiormente el abdomen y contiene la musculatura de sostén del suelo pélvico.]]></definicion>
+          <definicion titulo="Peritoneo" id="Peritoneo"><![CDATA[Membrana serosa que reviste la pared abdominal  y recubre  en parte o en su totalidad las vísceras abdominales.]]></definicion>
+          <definicion titulo="Pielografía intravenosa (PIV)" id="Pielografía intravenosa (PIV)"><![CDATA[Estudio radiológico con contraste de la vía urinaria superior.]]></definicion>
+          <definicion titulo="Plaquetas" id="Plaquetas"><![CDATA[Elementos formas de la sangre encargados de la formación del coágulo ante la lesión vascular.]]></definicion>
+          <definicion titulo="Pleuritis" id="Pleuritis"><![CDATA[Inflamación de la pleura de origen multifactorial.]]></definicion>
+          <definicion titulo="Portografía" id="Portografía"><![CDATA[Estudio radiológico de la vía portal.]]></definicion>
+          <definicion titulo="Próstata" id="Próstata"><![CDATA[Órgano glandular sólido situada debajo vejiga, que rodea la parte inicial de la uretra y está atravesada por los conductos eyaculadores. Secretan un liquido viscoso que forma parte del líquido seminal.]]></definicion>
+          <definicion titulo="Prostatitis" id="Prostatitis"><![CDATA[Afección de tipo infeccioso o inflamatorio de la glándula prostática.]]></definicion>
+          <definicion titulo="Protocolo" id="Protocolo"><![CDATA[Conjunto de parámetros predeterminados empleados en el estudio mediante Tomografía computarizada  de un órgano, relacionados con una patología concreta.]]></definicion>
+          <definicion titulo="Pulmón" id="Pulmón"><![CDATA[Órgano en número par situado en la cavidad torácica encargado del intercambio gaseoso y oxigenación de la sangre.]]></definicion>
+        </definicion_P>
+        <definicion_Q>
+          <definicion titulo="Quimioterapia" id="Quimioterapia"><![CDATA[Tratamiento del cáncer con fármacos citotóxicos.]]></definicion>
+          <definicion titulo="Quiste" id="Quiste"><![CDATA[Cavidad, generalmente rodeada por una cápsula, que contiene un material semisólido o líquido.]]></definicion>
+        </definicion_Q>
+        <definicion_R>
+          <definicion titulo="Rad" id="Rad"><![CDATA[Unidad de medida de la  dosis de radiación ionizante absorbida.]]></definicion>
+          <definicion titulo="Radiología" id="Radiología"><![CDATA[Parte de la medicina encargada del estudio del organismo mediante métodos de imagen.]]></definicion>
+          <definicion titulo="Radiología intervencionista" id="Radiología intervencionista"><![CDATA[Disciplina de la radiología con fines terapéuticos o diagnósticos que emplea métodos invasivos.]]></definicion>
+          <definicion titulo="Radiólogo/a" id="Radiólogo/a"><![CDATA[Licenciado en medicina con especialización en la radiología.]]></definicion>
+          <definicion titulo="Radiopaco" id="Radiopaco"><![CDATA[Aquellos tejidos no atravesables por la radiación ionizante y provocan dispersión de todos los rayos incidentes.]]></definicion>
+          <definicion titulo="Radioterapia" id="Radioterapia"><![CDATA[Disciplina de la medicina encargada del tratamiento mediante radiaciones ionizantes de lesiones neoplásicas.]]></definicion>
+          <definicion titulo="Rayos X" id="Rayos X"><![CDATA[Se define así a toda radiación ionizante que se forma como consecuencia de la excitación de electrones orbitales derivada  del choque electrones formados en un cátodo contra un ánodo de destino.]]></definicion>
+          <definicion titulo="Reacción adversa" id="Reacción adversa"><![CDATA[Respuesta del organismo, perjudicial y no deseada, frente a un agente terapéutico.]]></definicion>
+          <definicion titulo="Reconstrucción multiplana (MPR)" id="Reconstrucción multiplana (MPR)"><![CDATA[Reconstrucción de la imagen basal obtenida en los ejes axial, sagital o coronal. Se crea una imagen tridimensional, tomando múltiples mediciones con Tomografía computarizada  desde diferentes ángulos y utilizar una computadora que permita reconstruirla a partir de cientos de "planos" superpuestos y entrecruzados.]]></definicion>
+          <definicion titulo="Recto" id="Recto"><![CDATA[distal del tracto digestivo, situado entre el sigma y el ano.]]></definicion>
+          <definicion titulo="Reflujo vesicoureteral" id="Reflujo vesicoureteral"><![CDATA[Flujo hacia atrás, desde la vejiga a los uréteres, producido por enfermedades congénitas, inflamatorias o tumorales.]]></definicion>
+          <definicion titulo="Riñón" id="Riñón"><![CDATA[Órgano en número par situados en el abdomen con función hormonal, regulador del equilibrio acido base, hidreoelectrolítico y depurador de sustancias tóxicas de la sangre.]]></definicion>
+          <definicion titulo="Roentgen (R, r)" id="Roentgen (R, r)"><![CDATA[Unidad  de medida de la dosis de exposición a radiación según el sistema internacional.]]></definicion>
+        </definicion_R>
+        <definicion_S>
+          <definicion titulo="Sarcoma" id="Sarcoma"><![CDATA[Tumor maligno originado en los tejidos de origen mesodérmico, como tejido conectivo, hueso, cartílago o músculo estriado.]]></definicion>
+          <definicion titulo="Senos paranasales" id="Senos paranasales"><![CDATA[Cavidades en los huesos del cráneo, comunicados con la cavidad nasal.]]></definicion>
+          <definicion titulo="Síndrome de intestino irritable" id="Síndrome de intestino irritable"><![CDATA[Enfermedad de naturaleza benigna caracterizada por las crisis de diarrea  y dolor del abdomen en relación con estrés.]]></definicion>
+          <definicion titulo="Sinusitis" id="Sinusitis"><![CDATA[Trastorno caracterizado por la afectación inflamatoria de los senos paranasales.]]></definicion>
+          <definicion titulo="Stent" id="Stent"><![CDATA[Elemento terapéutico de múltiples componentes que se emplea en el tratamiento de las estenosis de cualquier etiología en el organismo (urinarias, biliares, coronarias, etc.).]]></definicion>
+          <definicion titulo="Suturas" id="Suturas"><![CDATA[Material sintético empleado en el cierre o unión tisular en cirugía.]]></definicion>
+        </definicion_S>
+        <definicion_T>
+          <definicion titulo="Tumor maligno" id="Tumor maligno"><![CDATA[Neoplasia con características infiltrantes, invasoras o tendencia a la metástasis a distancia.]]></definicion>
+          <definicion titulo="Tacto rectal" id="Tacto rectal"><![CDATA[Exploración digital del canal anal.]]></definicion>
+          <definicion titulo="Testículo" id="Testículo"><![CDATA[Órganos glandulares de forma ovoide que se encuentran alojados en la bolsa escrotal. Se encargan de sintetizar la testosterona y de la producción de espermatozoides.]]></definicion>
+          <definicion titulo="Tomografía axial computarizada (TAC)" id="Tomografía axial computarizada (TAC)"><![CDATA[Método de estudio radiológico , basado en las técnicas de radiología convencional, mediante la cual, empleando las radiaciones ionizantes, se  obtienen secciones o cortes corporales en un determinado plano anatómico.]]></definicion>
+          <definicion titulo="Tomografía por emisión de positrones (PET)" id="Tomografía por emisión de positrones (PET)"><![CDATA[Estudio corporal mediante técnicas de medicina nuclear basado en el distinto metabolismo tisular en función de la patología o componentes del órgano a estudiar.
+Torácico: situado en el tórax.
+]]></definicion>
+          <definicion titulo="Tórax" id="Tórax"><![CDATA[Parte del tronco comprendida entre el cuello y el abdomen, limitada por el esternón, las costillas y el diafragma, que contiene los pulmones y el corazón.]]></definicion>
+          <definicion titulo="Tracto biliar" id="Tracto biliar"><![CDATA[Conjunto de tubos y estructuras glandulares encargados de la secreción y transporte de la bilis desde el hígado hasta la vesícula biliar que al contraerse expulsa la bilis hacia el dudodeno.]]></definicion>
+          <definicion titulo="Tromboflebitis" id="Tromboflebitis"><![CDATA[Inflamación de una vena con formación de un trombo.]]></definicion>
+          <definicion titulo="Trombosis venosa profunda" id="Trombosis venosa profunda"><![CDATA[Formación de un trombo en el interior del sistema venoso profundo.]]></definicion>
+          <definicion titulo="Trombosis" id="Trombosis"><![CDATA[Formación de un trombo o coágulo plaquetario en el interior de una estructura vascular.]]></definicion>
+          <definicion titulo="Tumor" id="Tumor"><![CDATA[Aumento en el número de células de un órgano de manera descontrolada.]]></definicion>
+          <definicion titulo="Tumor maligno" id="Tumor maligno"><![CDATA[Neoplasia con características infiltrantes, invasoras o tendencia a la metástasis a distancia.]]></definicion>
+          <definicion titulo="Tumor primario" id="Tumor primario"><![CDATA[Aquel donde se ha originado primariamente la proliferación celular.]]></definicion>
+          <definicion titulo="Tumorectomía" id="Tumorectomía"><![CDATA[Técnica quirúrgica mediante la cual se procede  a la exéresis de una neoplasia de forma conservadora con mínimos márgenes de seguridad, preservando la mayor parte del órgano afecto.]]></definicion>
+        </definicion_T>
+        <definicion_U>
+          <definicion titulo="Uréter" id="Uréter"><![CDATA[Vía de conexión entre los riñones y la vejiga.]]></definicion>
+          <definicion titulo="Uretra" id="Uretra"><![CDATA[Porción distal de la vía urinaria.]]></definicion>
+        </definicion_U>
+        <definicion_V>
+          <definicion titulo="Várices" id="Várices"><![CDATA[Dilatación vascular venosa como consecuencia de la mala función de mecanismos valvulares.]]></definicion>
+          <definicion titulo="Vena" id="Vena"><![CDATA[Vaso sanguíneo que transporta la sangre desde los órganos y tejidos del cuerpo hasta el corazón.]]></definicion>
+          <definicion titulo="Ventilación" id="Ventilación"><![CDATA[Proceso mediante el cual se realiza el intercambio gaseoso alveolar.]]></definicion>
+          <definicion titulo="Vértebra" id="Vértebra"><![CDATA[Cada uno de los 24 huesos cortos que unidos forman la columna vertebral.]]></definicion>
+          <definicion titulo="Volumen de escaneo" id="Volumen de escaneo"><![CDATA[Área anatómica de la cual se realiza la adquisición de imágenes.]]></definicion>
+          <definicion titulo="Vóxel" id="Vóxel"><![CDATA[Unidad de medida de volumen de un tejido. ]]></definicion>
+        </definicion_V>
+        <definicion_W />
+        <definicion_X />
+        <definicion_Y />
+        <definicion_Z />
+      </definiciones>
+      <imagenes>
+        <item id="Abdomen">assets/imagenes/glosario/abdomen.swf</item>
+        <item id="Absceso">assets/imagenes/glosario/absceso.png</item>
+        <item id="Acelerador lineal (LINAC)">assets/imagenes/glosario/acelerador.jpg</item>
+        <item id="Alergia o reacción de hipersensibilidad">assets/imagenes/glosario/alergia.swf</item>
+        <item id="Amniocentesis">assets/imagenes/glosario/amniocentesis.swf</item>
+        <item id="Anemia">assets/imagenes/glosario/anemia.swf</item>
+        <item id="Anestesia">assets/imagenes/glosario/anestesia.swf</item>
+        <item id="Anillos giratorios">assets/imagenes/glosario/anillos.swf</item>
+        <item id="Aorta">assets/imagenes/glosario/aorta.swf</item>
+        <item id="Apendicitis">assets/imagenes/glosario/apendicitis.swf</item>
+        <item id="Artefacto">assets/imagenes/glosario/artefacto.png</item>
+        <item id="Arteriovenosa, malformación">assets/imagenes/glosario/arteriovenosa.swf</item>
+        <item id="Artritis">assets/imagenes/glosario/artritis.swf</item>
+        <item id="Atrofia">assets/imagenes/glosario/atrofia.swf</item>
+        <item id="Bazo">assets/imagenes/glosario/bazo.swf</item>
+        <item id="Benigno">assets/imagenes/glosario/benigno.swf</item>
+        <item id="Bilis">assets/imagenes/glosario/bilis.swf</item>
+        <item id="Biopsia">assets/imagenes/glosario/biopsia.swf</item>
+        <item id="Biopsia de ganglio linfático">assets/imagenes/glosario/biopsia_ganglio.swf</item>
+        <item id="Bocio">assets/imagenes/glosario/bocio.swf</item>
+        <item id="Broncoscopía">assets/imagenes/glosario/broncoscopia.swf</item>
+        <item id="Bronquiectasia">assets/imagenes/glosario/bronquiectasia.swf</item>
+        <item id="Bronquitis">assets/imagenes/glosario/bronquitis.swf</item>
+        <item id="Cáncer colorrectal">assets/imagenes/glosario/cancer_colorrectal.swf</item>
+        <item id="Cáncer de mama">assets/imagenes/glosario/cancer_mama.swf</item>
+        <item id="Catéter de infusión">assets/imagenes/glosario/cateter.swf</item>
+        <item id="Cervical">assets/imagenes/glosario/cervical.swf</item>
+        <item id="Cérvix o cuello uterino">assets/imagenes/glosario/cervix.swf</item>
+        <item id="Coágulo de sangre o trombo">assets/imagenes/glosario/coagulo.swf</item>
+        <item id="Colectomía parcial">assets/imagenes/glosario/colectomia.swf</item>
+        <item id="Colonoscopía">assets/imagenes/glosario/colonoscopia.swf</item>
+        <item id="Conductos biliares">assets/imagenes/glosario/conductos.swf</item>
+        <item id="Contraste">assets/imagenes/glosario/contraste.png</item>
+        <item id="Derrame de pericardio">assets/imagenes/glosario/derrame.swf</item>
+        <item id="Diafragma">assets/imagenes/glosario/diafragma.swf</item>
+        <item id="Diálisis">assets/imagenes/glosario/dialisis.swf</item>
+        <item id="Diverticulitis">assets/imagenes/glosario/diverticulitis.swf</item>
+        <item id="Divertículo">assets/imagenes/glosario/diverticulo.swf</item>
+        <item id="Efisema">assets/imagenes/glosario/efisema.swf</item>
+        <item id="Embolia pulmonar">assets/imagenes/glosario/embolia.swf</item>
+        <item id="Enema">assets/imagenes/glosario/enema.swf</item>
+        <item id="Escoliosis">assets/imagenes/glosario/escoliosis.swf</item>
+        <item id="Esófago">assets/imagenes/glosario/esofago.swf</item>
+        <item id="Esternón">assets/imagenes/glosario/esternon.swf</item>
+        <item id="Fístula arteriovenosa">assets/imagenes/glosario/fistula.swf</item>
+        <item id="Flebitis">assets/imagenes/glosario/flebitis.swf</item>
+        <item id="Gadolinio">assets/imagenes/glosario/contraste.png</item>
+        <item id="Ganglios linfáticos">assets/imagenes/glosario/ganglios.swf</item>
+        <item id="Glándula pituitaria">assets/imagenes/glosario/glandula_pituitaria.swf</item>
+        <item id="Glándula tiroides">assets/imagenes/glosario/glandula_tiroides.swf</item>
+        <item id="Glándulas paratiroides">assets/imagenes/glosario/glandula_paratiroides.swf</item>
+        <item id="Hemangiomas">assets/imagenes/glosario/hemangiomas.swf</item>
+        <item id="Hernia de disco">assets/imagenes/glosario/hernia.swf</item>
+        <item id="Hígado">assets/imagenes/glosario/higado.swf</item>
+        <item id="Hipertiroidismo">assets/imagenes/glosario/hipertiroidismo.jpg</item>
+        <item id="Histerectomía">assets/imagenes/glosario/histerectomia.swf</item>
+        <item id="Infarto de miocardio">assets/imagenes/glosario/infarto.swf</item>
+        <item id="Insuficiencia venosa">assets/imagenes/glosario/insuficiencia.swf</item>
+        <item id="Intestino">assets/imagenes/glosario/intestino.swf</item>
+        <item id="Laparoscopía">assets/imagenes/glosario/laparascopia.swf</item>
+        <item id="Leucocitos">assets/imagenes/glosario/leucocitos.swf</item>
+        <item id="Linfocitos">assets/imagenes/glosario/linfocitos.swf</item>
+        <item id="Lumbar">assets/imagenes/glosario/lumbar.swf</item>
+        <item id="Matriz">assets/imagenes/glosario/matriz.swf</item>
+        <item id="Médula espinal">assets/imagenes/glosario/medula.swf</item>
+        <item id="Melanoma">assets/imagenes/glosario/melanoma.swf</item>
+        <item id="Metástasis">assets/imagenes/glosario/matastasis.png</item>
+        <item id="Necrosis">assets/imagenes/glosario/necrosis.swf</item>
+        <item id="Neumotórax">assets/imagenes/glosario/neumotorax.swf</item>
+        <item id="Osteoartritis">assets/imagenes/glosario/osteoartritis.swf</item>
+        <item id="Osteoporosis">assets/imagenes/glosario/osteoporosis.swf</item>
+        <item id="Ovario">assets/imagenes/glosario/ovario.swf</item>
+        <item id="Páncreas">assets/imagenes/glosario/pancreas.swf</item>
+        <item id="Percutáneo">assets/imagenes/glosario/percutaneo.swf</item>
+        <item id="Peritoneo">assets/imagenes/glosario/peritoneo.swf</item>
+        <item id="Plaquetas">assets/imagenes/glosario/plaquetas.swf</item>
+        <item id="Próstata">assets/imagenes/glosario/prostata.swf</item>
+        <item id="Pulmón">assets/imagenes/glosario/pulmon.swf</item>
+        <item id="Quiste">assets/imagenes/glosario/quiste.swf</item>
+        <item id="Radiólogo/a">assets/imagenes/glosario/radiologo.swf</item>
+        <item id="Radioterapia">assets/imagenes/glosario/acelerador.jpg</item>
+        <item id="Rayos X">assets/imagenes/glosario/rayosx.swf</item>
+        <item id="Riñón">assets/imagenes/glosario/rinon.swf</item>
+        <item id="Senos paranasales">assets/imagenes/glosario/senos.swf</item>
+        <item id="Stent">assets/imagenes/glosario/stent.swf</item>
+        <item id="Tomografía axial computarizada (TAC)">assets/imagenes/glosario/tac.png</item>
+        <item id="Tórax">assets/imagenes/glosario/torax.png</item>
+        <item id="Tumor">assets/imagenes/glosario/tumor.swf</item>
+        <item id="Uréter">assets/imagenes/glosario/ureter.swf</item>
+        <item id="Varices">assets/imagenes/glosario/varices.swf</item>
+        <item id="Vena">assets/imagenes/glosario/vena.swf</item>
+        <item id="Vértebra">assets/imagenes/glosario/vertebra.swf</item>
+      </imagenes>
+      <pies>
+        <item id="Abdomen"><![CDATA[Región abdominal.]]></item>
+        <item id="Absceso"><![CDATA[Absceso cerebral.]]></item>
+        <item id="Acelerador lineal (LINAC)"><![CDATA[Acelerador lineal.]]></item>
+        <item id="Alergia o reacción de hipersensibilidad"><![CDATA[Figura de un sujeto con síntomas de alergia.]]></item>
+        <item id="Amniocentesis"><![CDATA[Proceso de amniocentesis.<br>(1) Cavidad amniótica; (2) Líquido amniótico extraído; (3) Feto.]]></item>
+        <item id="Anemia"><![CDATA[Gráficas comparativas en las que se aprecian claramente las cantidades de glóbulos rojos que posee un sujeto sano y otro con anemia.<br>(1) Cantidad normal de glóbulos rojos; (2) Disminución de glóbulos rojos a causa de la anemia.]]></item>
+        <item id="Anestesia"><![CDATA[Anestesia epidural: tipo de anestesia empleada comúnmente por los médicos durante una cesárea.<br>(1) Espina dorsal; (2) Zona epidural; (3) Jeringa de anestesia; (4) Área sin sensibilidad.]]></item>
+        <item id="Anillos giratorios"><![CDATA[Corte transversal de un escáner de TC señalando la ubicación de los anillos giratorios.<br>(1) Anillos giratorios; (2) Mesa de exploración; (3) Tubo de rayos X.]]></item>
+        <item id="Aorta"><![CDATA[Gráfica en la que se muestra el nacimiento de la arteria aorta (ventrículo izquierdo del corazón).<br>(1) Arteria aorta; (2) Corazón.]]></item>
+        <item id="Apendicitis"><![CDATA[Presencia de apendicitis en un sujeto.<br>(1) Señal de inflamación del apéndice en el sujeto.]]></item>
+        <item id="Artefacto"><![CDATA[Tomografía alterada por la presencia de artefactos.<br>(1) Artefacto causado por exceso de movimiento del paciente durante  la tomografía.]]></item>
+        <item id="Arteriovenosa, malformación"><![CDATA[Fístula Arteriovenosa.<br>(1) Masa; (2) Vena; (3) Arteria.]]></item>
+        <item id="Artritis"><![CDATA[Artritis reumática avanzada en la mano de un sujeto.<br>(1) Deformidad en ojal; (2) Desviación cubita; (3) Deformación del cuello de cisne.]]></item>
+        <item id="Atrofia"><![CDATA[Atrofia muscular.<br>(1) Músculo bíceps en estado normal; (2) Músculo bíceps disminuido a causa de la atrofia muscular.]]></item>
+        <item id="Bazo"><![CDATA[Ubicación del bazo en el cuerpo humano.<br>(1) Bazo.]]></item>
+        <item id="Benigno"><![CDATA[Fibroma o mioma uterino; ejemplo de tumor benigno no canceroso que crece en el útero de algunas mujeres.<br>(1) Fibroma uterino.]]></item>
+        <item id="Bilis"><![CDATA[Esquema del sistema biliar.<br>(1) Hígado; (2) Estómago; (3) Páncreas; (4) Duodeno; (5) Conducto biliar; (6) Vesícula biliar.]]></item>
+        <item id="Biopsia"><![CDATA[Esquema de biopsia de vellosidades coriónicas.<br>(1) Vellosidades del corion frondoso; (2) Útero; (3) Feto: (4) Jeringa.]]></item>
+        <item id="Biopsia de ganglio linfático"><![CDATA[Biopsia de ganglio linfático.<br>(1) Ganglio linfático; (2) Jeringa.]]></item>
+        <item id="Bocio"><![CDATA[Presencia de bocio en un sujeto.<br>(1) Bocio.]]></item>
+        <item id="Broncoscopía"><![CDATA[Proceso de broncoscopía.<br>(1) Broncoscopio.]]></item>
+        <item id="Bronquiectasia"><![CDATA[Bronquios en los que se presenta bronquiectasia.<br>(1) Bronquios normales; (2) Bronquiectasia.]]></item>
+        <item id="Bronquitis"><![CDATA[Esquema comparativo de un bronquio sano y uno con bronquitis crónica.<br>(1) Bronquio normal; (2) Bronquitis; (3) Inflamación; (4) Mucosa]]></item>
+        <item id="Cáncer colorrectal"><![CDATA[Etapas del progreso del cáncer colorrectal en un sujeto.<br>(1) Etapa 1; (2) Etapa 2; (3) Etapa 3.]]></item>
+        <item id="Cáncer de mama"><![CDATA[Corte transversal de un sujeto en el que se puede observar la presencia de cáncer de mama.<br>Referencias: (1) Tumor; (2) Ganglio linfático.]]></item>
+        <item id="Catéter de infusión"><![CDATA[Catéteres intravenosos.]]></item>
+        <item id="Cervical"><![CDATA[Gráfica de la columna vertebral de un sujeto en la que se señala la zona cervical.<br>(1) Vértebras cervicales.]]></item>
+        <item id="Cérvix o cuello uterino"><![CDATA[Gráfica del sistema reproductor femenino en la se señala la ubicación del cuello uterino.<br>(1) Útero; (2) Cérvix o cuello uterino; (3) Ovarios.]]></item>
+        <item id="Coágulo de sangre o trombo"><![CDATA[Corte transversal de una vena en la que se aprecia la presencia de un coágulo sanguíneo.<br>(1) Válvula; (2) Torrente sanguíneo; (3) Coágulo de sangre o trombo.]]></item>
+        <item id="Colectomía parcial"><![CDATA[Hemicolectomía laparoscópica.<br>(1) Instrumentos laparoscópicos; (2) Vesícula biliar; (3) Cámara.]]></item>
+        <item id="Colonoscopía"><![CDATA[Esquema de colonoscopía.<br>(1) Colonoscopio, instrumento utilizado para la colonoscopía.]]></item>
+        <item id="Conductos biliares"><![CDATA[Esquema del sistema biliar.<br>(1) Hígado; (2) Estómago; (3) Páncreas; (4) Duodeno; (5) Conducto biliar; (6) Vesícula biliar.]]></item>
+        <item id="Contraste"><![CDATA[Tomografía computarizada de aneurisma de aorta con implementación de contraste.]]></item>
+        <item id="Derrame de pericardio"><![CDATA[Figura de un corazón humano en el que se aprecia derrame de pericardio.<br>(1) Derrame de pericardio.]]></item>
+        <item id="Diafragma"><![CDATA[Región toráxica en la que se observa la localización el diafragma.<br>(1) Diafragma, (2) Pulmones.]]></item>
+        <item id="Diálisis"><![CDATA[Esquema de diálisis peritoneal.<br>(1) Dializado; (2) Catéter; (3) Peritoneo; (4) Cavidad abdominal.]]></item>
+        <item id="Diverticulitis"><![CDATA[Esquema de diverticulitis.<br>(1) Divertículos; (2) Diverticulitis.]]></item>
+        <item id="Divertículo"><![CDATA[Divertículos.<br>(1) Divertículos.]]></item>
+        <item id="Efisema"><![CDATA[Corte transversal de un pulmón en la que se observa la presencia de alvéolos con efisemas.<br>(1) Alvéolos con efisemas; (2) Alvéolos normales.]]></item>
+        <item id="Embolia pulmonar"><![CDATA[Corte transversal de una vena bronquial.<br>(1) Vena bronquial; (2) Embolia.]]></item>
+        <item id="Enema"><![CDATA[Esquema del proceso de un enema.<br>(1) Bario.]]></item>
+        <item id="Escoliosis"><![CDATA[Esquema comparativo en el que se aprecia la columna vertebral de un sujeto con escoliosis.<br>(1) Columna escoliótica; (2) Columna vertebral normal.]]></item>
+        <item id="Esófago"><![CDATA[Localización del esófago.<br>(1) Esófago.]]></item>
+        <item id="Esternón"><![CDATA[Representación gráfica del esternón.<br>(1) Esternón.]]></item>
+        <item id="Fístula arteriovenosa"><![CDATA[Fístula arteriovenosa.<br>(1) Masa; (2) Vena; (3) Arteria.]]></item>
+        <item id="Flebitis"><![CDATA[Flebitis.<br>(1) Vena inflamada; (2) Coágulo de sangre.]]></item>
+        <item id="Gadolinio"><![CDATA[Tomografía computarizada de aneurisma de aorta con implementación de contraste gadolinio.]]></item>
+        <item id="Ganglios linfáticos"><![CDATA[Localización de ganglios linfáticos en el rostro de un sujeto.<br>(1) Ganglio linfático.]]></item>
+        <item id="Glándula pituitaria"><![CDATA[Localización de la glándula pituitaria en un sujeto.<br>(1) Glándula pituitaria.]]></item>
+        <item id="Glándula tiroides"><![CDATA[Localización de la glándula tiroides en un sujeto.<br>(1) Glándula tiroides.]]></item>
+        <item id="Glándulas paratiroides"><![CDATA[Localización de glándulas paratiroides en un sujeto.<br>(1) Glándula paratiroides.]]></item>
+        <item id="Hemangiomas"><![CDATA[Hemangiomas.<br>(1) Hemangiomas.]]></item>
+        <item id="Hernia de disco"><![CDATA[Vista superior de las vértebras en la que se puede observar la presencia de hernia de disco en una de ellas.<br>(1) Vértebra normal; (2) Hernia de disco.]]></item>
+        <item id="Hígado"><![CDATA[Localización del hígado en el cuerpo humano.<br>(1) Hígado.]]></item>
+        <item id="Hipertiroidismo"><![CDATA[Localización de glándulas paratiroides en un sujeto.<br>(1) Glándula paratiroides.]]></item>
+        <item id="Histerectomía"><![CDATA[Gráficas comparativas en las que se observan los estados “antes” y “después” de una mujer sometida a una histerectomía.<br>(1) Sistema reproductor femenino del sujeto antes de la histerectomía; (2) Sistema reproductor femenino del sujeto después de la histerectomía.]]></item>
+        <item id="Infarto de miocardio"><![CDATA[Infarto de miocardio agudo.<br>(1) Acumulación de placa en las arterias cardiacas obstruyendo el normal funcionamiento del corazón; (2) El color oscuro representa la necrosis del tejido cardiaco.]]></item>
+        <item id="Insuficiencia venosa"><![CDATA[Pierna de un sujeto con presencia de varices.<br>(1) Varices.]]></item>
+        <item id="Intestino"><![CDATA[Región intestinal.<br>(1) Intestino grueso; (2) Intestino delgado.]]></item>
+        <item id="Laparoscopía"><![CDATA[Hemicolectomía laparoscópica.<br>(1) Laparoscopio; (2) Vesícula biliar; (3) Cámara.]]></item>
+        <item id="Leucocitos (glóbulos blancos)"><![CDATA[Leucocitos o glóbulos blancos.<br>(1) Linfocito; (2) Monolito; (3) Neutrófilo; (4) Eosinófilo; (5) Basófilo.]]></item>
+        <item id="Linfocitos"><![CDATA[Leucocitos o glóbulos blancos.<br>(1) Linfocito; (2) Monolito; (3) Neutrófilo; (4) Eosinófilo; (5) Basófilo.]]></item>
+        <item id="Lumbar"><![CDATA[Gráfica de la columna vertebral de un sujeto en la que se señala la zona cervical.<br>(1) Vértebras cervicales.]]></item>
+        <item id="Matriz"><![CDATA[Gráfica del sistema reproductor femenino en la se señala la ubicación de la matriz.<br>(1) Matriz; (2) Cérvix o cuello uterino; (3) Ovarios.]]></item>
+        <item id="Médula espinal"><![CDATA[Gráfica de la médula espinal.<br>(1) Médula espinal.]]></item>
+        <item id="Melanoma"><![CDATA[Sujeto con melanoma en su rostro.<br>(1) Melanoma.]]></item>
+        <item id="Metástasis"><![CDATA[Metástasis cerebral.]]></item>
+        <item id="Necrosis"><![CDATA[Infarto de miocardio agudo.<br>(1) Acumulación de placa en las arterias cardiacas obstruyendo el normal funcionamiento del corazón; (2) El color oscuro representa la necrosis del tejido cardiaco.]]></item>
+        <item id="Neumotórax"><![CDATA[Corte transversal de un pulmón en el que se observa la presencia de neumotórax.<br>(1) Pulmón sano; (2) Neumotórax.]]></item>
+        <item id="Osteoartritis"><![CDATA[Osteoartritis en la mano de un sujeto.<br>(1) Articulaciones inflamadas.]]></item>
+        <item id="Osteoporosis"><![CDATA[Gráfica comparativa en la que se observa un sujeto sano y otro con osteoporosis.<br>(1) Columna cervical normal de un sujeto sano; (2) Columna cervical de un sujeto con osteoporosis.]]></item>
+        <item id="Ovario"><![CDATA[Gráfica del sistema reproductor femenino en la se señala la ubicación de los ovarios.<br>(1) Matriz; (2) Cérvix o cuello uterino ;(3) Ovarios.]]></item>
+        <item id="Páncreas"><![CDATA[Esquema del sistema biliar en el que se puede observar la ubicación del páncreas.<br>(1) Hígado; (2) Estómago; (3) Páncreas; (4) Duodeno; (5) Conducto biliar; (6) Vesícula biliar.]]></item>
+        <item id="Percutáneo"><![CDATA[Muestreo percutáneo.<br>(1) Vellosidades del corion frondoso; (2) Útero; (3) Feto; (4) Jeringa.]]></item>
+        <item id="Peritoneo"><![CDATA[Esquema de diálisis peritoneal.<br>(1) Dializado; (2) Catéter; (3) Peritoneo; (4) Cavidad abdominal.]]></item>
+        <item id="Plaquetas"><![CDATA[Vista microscópica de una molécula de sangre.<br>(1) Plasma sanguíneo; (2) Glóbulos blanco; (3) Plaquetas; (4) Glóbulos rojos; (5) Glóbulos rojos en vista lateral.]]></item>
+        <item id="Próstata"><![CDATA[Corte transversal del aparato reproductor masculino en el que se observa la localización de la próstata.<br>(1) Próstata.]]></item>
+        <item id="Pulmón"><![CDATA[Región toráxica en la que se observa la localización de los pulmones.<br>(1) Diafragma; (2) Pulmones.]]></item>
+        <item id="Quiste"><![CDATA[Quiste digital.]]></item>
+        <item id="Radiólogo/a"><![CDATA[Médico radiólogo examinando estudios.]]></item>
+        <item id="Radioterapia"><![CDATA[El acelerador lineal es uno de los equipos que se utiliza en radioterapia.]]></item>
+        <item id="Rayos X"><![CDATA[Corte transversal de un escáner de TC señalando la ubicación de un tubo generador de rayos X.<br>(1) Anillos giratorios; (2) Mesa de exploración; (3) Tubo de rayos X.]]></item>
+        <item id="Riñón"><![CDATA[Anatomía de un riñón.<br>(1) Uréter.]]></item>
+        <item id="Senos paranasales"><![CDATA[Senos paranasales.]]></item>
+        <item id="Stent"><![CDATA[Stent en una arteria coronaria.<br>(1) Arteria coronaria; (2) Grasa; (3) Stent.]]></item>
+        <item id="Tomografía axial computarizada (TAC)"><![CDATA[Escáner de TAC.]]></item>
+        <item id="Tórax"><![CDATA[Tomografía axial computarizada de tórax.]]></item>
+        <item id="Tumor"><![CDATA[Fibroma o mioma uterino; ejemplo de tumor benigno que crece en el útero de algunas mujeres.<br>(1) Fibroma uterino.]]></item>
+        <item id="Uréter"><![CDATA[Anatomía de un riñón en la que se observa la localización del uréter.<br>(1) Uréter.]]></item>
+        <item id="Varices"><![CDATA[Pierna de un sujeto con presencia de varices.<br>(1) Varices.]]></item>
+        <item id="Vena"><![CDATA[Corte transversal de una vena en la que se aprecia la presencia de un coágulo sanguíneo.<br>(1) Válvula; (2) Torrente sanguíneo; (3) Coágulo de sangre o trombo.]]></item>
+        <item id="Vértebra"><![CDATA[Gráfica de la columna vertebral de un sujeto en la que se señala la zona cervical.<br>(1) Vértebras cervicales.]]></item>
+      </pies>
+    </glosario>
+  </textos>
+</recursos>

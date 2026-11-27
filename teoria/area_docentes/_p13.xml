@@ -1,0 +1,29 @@
+<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">¿Puedo consultar las sesiones del usuario?</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,17</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Uno de los objetivos clave de este simulador es que puedas <FONT COLOR="#384858"><B>consultar las distintas sesiones de los alumnos</B> </FONT>y los informes finales que se crean cuando terminan las simulaciones.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">De este modo podrás saber en que han fallado, que conocimientos no controlan, todo ello para que puedas repasarlo en clase e incidir sobre estos aspectos en tus explicaciones.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,48</pos>
+      <size>393,217</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,11</pos>
+      <size>30,16</size>
+    </imagen>
+    <imagen id="i1">
+      <ruta>teoria/area_docentes/img/21_area_docentes.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>450,48</pos>
+      <size>335,251</size>
+    </imagen>
+  </imagenes>
+</text_layout>

@@ -1,0 +1,910 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<casos>
+	<posiblesvalores>
+		<paciente>
+			<nombres>
+				<nombre sexo="Masculino" trad="Masculino" Nombre="Fidalgo Fresnadillo, Eduardo" nacimiento="16-11-1978" dni="03461667 G"/>
+				<nombre sexo="Masculino" trad="Masculino" Nombre="Santomé Potocki, Mario" nacimiento="12-12-1969" dni="2232456 X"/>
+				<nombre sexo="Masculino" trad="Masculino" Nombre="López Manglanés, Juan" nacimiento="6-9-1975" dni="6855444 A"/> 
+				<nombre sexo="Masculino" trad="Masculino" Nombre="Myrga Blasco, Alberto" nacimiento="26-8-1972" dni="03461667 J"/>
+				<nombre sexo="Masculino" trad="Masculino" Nombre="Patiño, Mario" nacimiento="26-5-1997" dni="08211767 D"/>
+				<nombre sexo="Femenino" trad="Femenino" Nombre="Hernández Bordes, Carmen" nacimiento="18-05-1969" dni="0342887 X"/>
+				<nombre sexo="Femenino" trad="Femenino" Nombre="González Fernández, María" nacimiento="3-2-1980 " dni="2567823 G "/>
+				<nombre sexo="Femenino" trad="Femenino" Nombre="Ibáñez Mesa, Marta" nacimiento="13-11-1980" dni="34564782 D"/>
+				<nombre sexo="Femenino" trad="Femenino" Nombre="Madrigal Marqués, Luisa" nacimiento="3-3-1977 " dni="48987812 G"/>
+			</nombres>
+		</paciente>
+		<PROTOCOLOS>
+			<p0 region="CRANEO">
+				<protocolo carpeta="craneo">Cráneo estándar TCE</protocolo>
+				<protocolo carpeta="orbitas">Órbitas</protocolo>
+			</p0>
+			<p1 region="ABDOMEN">
+				<protocolo carpeta="litiasis">Litiasis urinaria</protocolo>
+				<protocolo carpeta="abd">Abdomen total</protocolo>
+				<protocolo carpeta="renal">Abdomen suprarenal</protocolo>
+			</p1>
+			<p2 region="TORAX">
+				<protocolo carpeta="tep">Tromboembolismo de pulmón</protocolo>
+				<protocolo carpeta="torax2">Tórax estándar de pulmón</protocolo>
+				
+			</p2>
+			<p3 region="MUSCULOESQUELETICO">
+				<protocolo carpeta="cadera">Cadera pelvis</protocolo>
+			</p3>
+			<p4 region="VASCULAR">
+				<protocolo carpeta="aneurisma">Aneurisma de aorta</protocolo>
+			</p4>
+		</PROTOCOLOS>
+		<PRIORIDAD>
+			<valor id="urgente">Urgente</valor>
+			<valor id="nourgente">Normal</valor>
+		</PRIORIDAD>
+		<REGION>
+			<valor id="ABDOMEN">Abdomen</valor>
+			<valor id="CRANEO">Cráneo</valor>
+			<valor id="MUSCULOESQUELETICO">Musculoesquelético</valor>
+			<valor id="REGION">Región</valor>
+			<valor id="TORAX">Tórax</valor>
+			<valor id="VASCULAR">Vascular</valor>
+		</REGION>
+		<NRO_HELICE>
+			<valor id="NRO_HELICE1">1</valor>
+			<valor id="NRO_HELICE2">2</valor>
+			<valor id="NRO_HELICE3">3</valor>
+			<valor id="NRO_HELICE4">4</valor>
+			<valor id="NRO_HELICE5">5</valor>
+			<valor id="NRO_HELICE6">6</valor>
+		</NRO_HELICE>
+		<SECCION>
+			<valor id="AXIAL">AXIAL</valor>
+			<valor id="CORONAL">CORONAL</valor>
+			<valor id="SAGITAL">SAGITAL</valor>
+		</SECCION>
+		<POSICION_PACIENTE>
+			<valor id="PRONO">PRONO</valor>
+			<valor id="SUPINO">SUPINO</valor>
+			<valor id="VARIABLE">VARIABLE</valor>
+		</POSICION_PACIENTE>
+		<CABEZA>
+			<valor id="PRIMERO">PRIMERO</valor>
+		</CABEZA>
+		<PIES>
+			<valor id="pies_primero">PRIMERO</valor>
+			<valor id="pies_primero_mesa">PRIMERO (PLANO EN MESA)</valor>
+		</PIES>
+		<BRAZOS>
+			<valor id="encima_cabeza">ENCIMA CABEZA</valor>
+			<valor id="HOMBROS_BAJOS">HOMBROS BAJOS</valor>
+			<valor id="HOMBROS_LO_MAS_BAJOS">HOMBROS LO MÁS BAJOS</valor>
+		</BRAZOS>
+		<ANGULACION>
+			<valor id="ANGULACION0">0º O PARALELO A DISCOS INTERVERTEBRALES</valor>
+			<valor id="ANGULACION1">-15º</valor>
+			<valor id="ANGULACION2">-5 ºA 0 A LÍNEA ORBITO-MEATAL</valor>
+			<valor id="ANGULACION3">LÍNEA ORBITO-MEATAL</valor>
+			<valor id="ANGULACION4">PERPENDICULAR A CAVIDAD MEDULAR O 0º</valor>
+			<valor id="ANGULACION5">PERPENDICULAR A CAVIDAD MEDULAR O PARALELA CUERPO DE C4</valor>
+			<valor id="ANGULACION6">PERPENDICULAR A LÍNEA ÓRBITO MEATAL</valor>
+			<valor id="ANGULACION7">SIGUIENDO DISCO DE C4-C5</valor>
+		</ANGULACION>
+		<INICIO>
+			<valor id="INICIO0">10 MM ENCIMA OLECRANON</valor>
+			<valor id="INICIO1">10 MM POR ENCIMA CÚBITO</valor>
+			<valor id="INICIO2">10 MM SOBRE ACETÁBULO</valor>
+			<!--<valor id="INICIO3">10 MM SUPERIOR ÁREA INTERÉS</valor>-->
+			<!--<valor id="INICIO4">15 MM SUPERIOR A ÁREA DE INTERÉS</valor>-->
+			<valor id="INICIO5">ACROMION</valor>
+			<valor id="INICIO6">ANTERIOR MARGEN FRONTAL</valor>
+			<valor id="INICIO7">APEX PULMONAR</valor>
+			<valor id="INICIO8">BASE DE CRÁNEO</valor>
+			<valor id="INICIO9">CALCÁNEO</valor>
+			<valor id="INICIO010">CAYADO AÓRTICO</valor>
+			<valor id="INICIO011">CENTRADO EN NÓDULO</valor>
+			<valor id="INICIO012">CÓNDILOS FEMORALES</valor>
+			<valor id="INICIO013">CONDUCTO AUDITIVO EXTERNO</valor>
+			<valor id="INICIO014">CÚPULAS DIAFRAGMÁTICAS</valor>
+			<!--<valor id="INICIO015">DEPENDE ÁREA INTERÉS</valor> -->
+			<!--<valor id="INICIO016">EXTENSIÓN SUPERIOR LESIÓN</valor>-->
+			<valor id="INICIO017">MARGEN ANTERIOR DEL HUESO TEMPORAL</valor>
+			<valor id="INICIO18">NIVEL DE L3</valor>
+			<valor id="INICIO019">PARALELO A LÍNEA INFRA-ORBITO-MEATAL</valor>
+			<valor id="INICIO020">POLO SUPERIOR RENAL</valor>
+			<valor id="INICIO021">PORCIÓN INFERIOR DIAFRAGMA</valor>
+			<valor id="INICIO022">PORCIÓN SUPERIOR DIAFRAGMA</valor>
+			<valor id="INICIO023">TALÓN</valor>
+			<valor id="INICIO024">TECHO HUESO TEMPORAL. PALADAR DURO.</valor>
+			<valor id="INICIO025">XIFOIDES</valor>
+		</INICIO>
+		<FIN>
+			<valor id="FIN0">POLO INFERIOR RENAL/SÍNFISIS PUBIS</valor>
+			<valor id="FIN1">10 MM BAJO ACETÁBULO</valor>
+			<!--<valor id="FIN2">10 MM BAJO ÁREA INTERÉS</valor>-->
+			<valor id="FIN3">10 MM INFERIOR CABEZA RADIO</valor>
+			<!--<valor id="FIN4">15 MM INFERIOR ÁREA INTERÉS</valor>-->
+			<valor id="FIN5">15 MM POR ENCIMA ARTIC. TIBIOPERONEA</valor>
+			<valor id="FIN6">APEX PULMONAR-ARCO AÓRTICO</valor>
+			<valor id="FIN7">CABEZA PERONÉ</valor>
+			<valor id="FIN8">CENTRADO EN NÓDULO</valor>
+			<!-- <valor id="FIN9">CUPULA DIAFRAGMATICA</valor> -->
+			<valor id="FIN10">CÚPULA DIAFRAGMÁTICA</valor>
+			<!-- <valor id="FIN11">DEPENDE ÁREA INTERÉS</valor>-->
+			<valor id="FIN12">EXTENSIÓN INFERIOR</valor>
+			<valor id="FIN13">FIN DE CRÁNEO</valor>
+			<!-- <valor id="FIN14">FUNCIÓN ÁREA INTERÉS</valor>-->
+			<valor id="FIN15">HUESO GRANDE,CABEZA METACARPIANOS</valor>
+			<valor id="FIN16">MARGEN POSTERIOR DEL HUESO TEMPORAL</valor>
+			<valor id="FIN17">MARGEN SUPRAORBITARIO</valor>
+			<valor id="FIN18">POLO INFERIOR DUODENO</valor>
+			<valor id="FIN19">POLO INFERIOR RENAL</valor>
+			<valor id="FIN20">PORCIÓN INFERIOR CABEZA GLENOIDEA 10 MM</valor>
+			<valor id="FIN21">PORCIÓN INFERIOR HÍGADO DERECHO</valor>
+			<valor id="FIN22">POSTERIOR A SENO ESFENOIDAL</valor>
+			<valor id="FIN23">PUNTA DE MASTOIDES</valor>
+			<valor id="FIN24">SENOS COSTOFRÉNICOS POSTERIORES</valor>
+			<valor id="FIN25">SÍNFISIS PUBIS</valor>
+		</FIN>
+		<CONTRASTE>
+			<CONTRASTE_IV>
+				<valor id="CONTRASTE_IV_si">Sí</valor>
+				<valor id="CONTRASTE_IV_no">No</valor>
+			</CONTRASTE_IV>
+			<CONTRASTE_ORAL>
+				<valor id="CONTRASTE_ORAL_si">SI</valor>
+				<valor id="CONTRASTE_ORAL_no">NO</valor>
+				<valor id="CONTRASTE_ORAL_var">VARIABLE. HIDROSOLUBLE</valor>
+			</CONTRASTE_ORAL>
+			<CONTRASTE_RECTAL>
+				<valor id="CONTRASTE_RECTAL_si">SI</valor>
+				<valor id="CONTRASTE_RECTAL_no">NO</valor>
+				<valor id="CONTRASTE_RECTAL_var">VARIABLE. HIDROSOLUBLE</valor>
+			</CONTRASTE_RECTAL>
+			<CONTRASTE_VESICAL>
+				<valor id="CONTRASTE_VESICAL_no">NO</valor>
+			</CONTRASTE_VESICAL>
+			<CIV_RITMO_CONTRASTE>
+				<valor id="CIV_RITMO_CONTRASTE0">2 CC/SG</valor>
+				<valor id="CIV_RITMO_CONTRASTE1">3 - 4 CC/SG</valor>
+				<valor id="CIV_RITMO_CONTRASTE2">3 CC/SG</valor>
+				<valor id="CIV_RITMO_CONTRASTE3">4 CC/SG</valor>
+				<valor id="CIV_RITMO_CONTRASTE4">4 - 5 CC/SG</valor>
+			</CIV_RITMO_CONTRASTE>
+			<CIV_CANTIDAD>
+				<valor id="CIV_CANTIDAD0">100 ML</valor>
+				<valor id="CIV_CANTIDAD1">100 ML DE 300 MG/ML</valor>
+				<valor id="CIV_CANTIDAD2">100-150 ML DE 300 MG/ML O 150 ML DE 150 MG/ML</valor>
+				<valor id="CIV_CANTIDAD3">120 ML DE 300 MG/ML</valor>
+				<!-- <valor id="CIV_CANTIDAD4">120 ML DE 300 MG/ML O 150 ML DE 150 MG/ML</valor> -->
+				<valor id="CIV_CANTIDAD4">135-200 ML DE 200-240 MG/ML</valor>
+				<valor id="CIV_CANTIDAD5">140 ML DE 300 MG/ML</valor>
+				<valor id="CIV_CANTIDAD6">2 ML/KG</valor>
+				<valor id="CIV_CANTIDAD7">2.5 ML/KG</valor>
+				<valor id="CIV_CANTIDAD8">80 ML DE 300 MG/ML</valor>
+			</CIV_CANTIDAD>
+			<RETARDO>
+				<valor id="RETARDO120SG">120 SG</valor>
+				<valor id="RETARDO240SG">240 SG</valor>
+				<valor id="RETARDO25SG">25 SG</valor>
+				<valor id="RETARDO30SG">30 SG</valor>
+				<valor id="RETARDO40SG">40 SG</valor>
+				<valor id="RETARDO5MIN">5 MIN</valor>
+				<valor id="RETARDO50SG">50 SG</valor>
+				<valor id="RETARDO60SG">60 SG</valor>
+				<valor id="RETARDO60-80SG">60-80 SG</valor>
+				<valor id="RETARDO70SG">70 SG</valor>
+				<valor id="RETARDO80SG">80 SG</valor>
+				<valor id="RETARDOOptimizado">OPTIMIZADO A MÁXIMA CAPTACIÓN AÓRTICA</valor>
+				<valor id="RETARDOTest">TEST INYECCIÓN</valor>
+			</RETARDO>
+			<CANTIDAD_ORAL>
+				<valor id="CANTIDAD_ORALNo">NO</valor>
+				<valor id="CANTIDAD_ORAL250ML">250 ML</valor>
+				<valor id="CANTIDAD_ORAL500ML">500 ML</valor>
+				<valor id="CANTIDAD_ORAL1000ML">1000 ML</valor>
+			</CANTIDAD_ORAL>
+			<TIEMPO_ORAL>
+				<valor id="TIEMPO_ORAL15MIN">15 MIN + 1 VASO INMEDIATO</valor>
+				<valor id="TIEMPO_ORAL60MIN">60 MIN</valor>
+				<valor id="TIEMPO_ORAL90MIN">90 MIN</valor>
+				<valor id="TIEMPO_ORALNO">NO</valor>
+			</TIEMPO_ORAL>
+			<CANTIDAD_RECTAL>
+				<valor id="CANTIDAD_RECTALNO">NO</valor>
+				<valor id="CANTIDAD_RECTAL500ML">500 ML</valor>
+				<valor id="CANTIDAD_RECTAL1000ML">1000 ML</valor>
+			</CANTIDAD_RECTAL>
+			<TIEMPO_RECTAL>
+				<valor id="TIEMPO_RECTALINMEDIATO">INMEDIATO</valor>
+			</TIEMPO_RECTAL>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION>
+				<valor id="PROYECCIONPA">PA</valor>
+				<valor id="PROYECCIONLAT">LAT</valor>
+				<valor id="PROYECCIONPA-LAT">PA-LAT</valor>
+			</PROYECCION>
+			<LONGITUD>
+				<valor id="LONGITUD250">250</valor>
+				<valor id="LONGITUD350">350</valor>
+				<valor id="LONGITUD450">450</valor>
+			</LONGITUD>
+			<KV>
+				<valor id="topoKV120">120</valor>
+				<valor id="topoKV140">140</valor>
+			</KV>
+			<mA>
+				<valor id="ma75">75</valor>
+				<valor id="ma100">100</valor>
+				<valor id="ma150">150</valor>
+			</mA>
+			<GROSOR>
+				<valor id="grosortopo3">3</valor>
+				<valor id="grosortopo1">1</valor>
+			</GROSOR>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR>
+				<valor id="grosorrecon1">1</valor>
+				<valor id="grosorrecon2">2</valor>
+				<valor id="grosorrecon3">3</valor>
+				<valor id="grosorrecon5">5</valor>
+				<valor id="grosorrecon7">7</valor>
+				<valor id="grosorrecon10">10</valor>
+			</GROSOR>
+			<INTERVALO_DE_RECONSTRUCCION>
+				<valor id="intervalorecon051">0.5-1</valor>
+				<valor id="intervalorecon1">1</valor>
+				<valor id="intervalorecon15">1.5</valor>
+				<valor id="intervalorecon1-2">1-2</valor>
+				<valor id="intervalorecon2">2</valor>
+				<valor id="intervalorecon3">3</valor>
+				<valor id="intervalorecon4">4</valor>
+				<valor id="intervalorecon5">5</valor>
+				<valor id="intervalorecon5-3">5-3</valor>
+				<valor id="intervalorecon7">7</valor>
+				<valor id="intervalorecon8">8</valor>
+			</INTERVALO_DE_RECONSTRUCCION>
+			<KV>
+				<valor id="reconkv100">100</valor>
+				<valor id="reconkv120">120</valor>
+				<valor id="reconkv140">140</valor>
+				<valor id="reconkv120140">120-140</valor>
+			</KV>
+			<mA>
+				<valor id="reconma200">200</valor>
+				<valor id="reconma210">210</valor>
+				<valor id="reconma210-250">210-250</valor>
+				<valor id="reconma225">225</valor>
+				<valor id="reconma250">250</valor>
+				<valor id="reconma300">300</valor>
+				<valor id="reconma350">350</valor>
+			</mA>
+			<MESA>
+				<valor id="mesa1">1.5</valor>
+				<valor id="mesa2">1-1.5</valor>
+				<valor id="mesa3">2</valor>
+				<valor id="mesa4">3</valor>
+				<valor id="mesa5">5</valor>
+				<valor id="mesa6">6.5</valor>
+				<valor id="mesa7">7</valor>
+				<valor id="mesa8">10</valor>
+			</MESA>
+			<VENTANA_PARTES_BLANDAS>
+				<valor id="ventana12040">120/40</valor>
+				<valor id="ventana20050">200/50</valor>
+				<valor id="ventana27060">270/60</valor>
+				<valor id="ventana30040">300/40</valor>
+				<valor id="ventana30075">300/75</valor>
+				<valor id="ventana40040">400/40</valor>
+				<valor id="ventana40050">400/50</valor>
+				<valor id="ventana40060">400/60</valor>
+			</VENTANA_PARTES_BLANDAS>
+			<VENTANA_OSEA>
+				<valor id="ventanaosea2000-500">2000/500</valor>
+				<valor id="ventanaosea1300-200">1300/200</valor>
+				<valor id="ventanaosea350-40">350/40</valor>
+				<valor id="ventanaosea1500_-500">1500/-500</valor>
+			</VENTANA_OSEA>
+		</Reconstrucciones>
+	</posiblesvalores>
+	<caso id="1">
+		<protocolo>Litiasis urinaria</protocolo>
+		<contraste>no</contraste>
+		<oseo>
+		   <item>Estudio 1: No</item>
+		</oseo>
+		<especificaciones_protocolo>
+			<folder>H1 Corte Axial sin CIV</folder>
+		</especificaciones_protocolo>
+		<RECONSTRUCCION_OSEA valor="no"/>
+		<FECHA valor="hoy"/>
+		<!-- variables random -->
+		<PRIORIDAD israndom="true"/>
+		<nombre israndom="true"/>
+		<!-- masculino/femenino -->
+		<sexo israndom="true"/>
+		<!-- variables random -->
+		<REGION valor="ABDOMEN"/>
+		<NRO_HELICE valor="NRO_HELICE1"/>
+		<SECCION valor="AXIAL"/>
+		<POSICION_PACIENTE valor="SUPINO"/>
+		<CABEZA valor="PRIMERO"/>
+		<PIES/>
+		<BRAZOS valor="encima_cabeza"/>
+		<ANGULACION/>
+		<INICIO valor="INICIO020"/>
+		<FIN valor="FIN25"/>
+		<CONTRASTE>
+			<CONTRASTE_IV valor="CONTRASTE_IV_no"/>
+			<CONTRASTE_ORAL valor="CONTRASTE_ORAL_no"/>
+			<CONTRASTE_RECTAL valor="CONTRASTE_RECTAL_no"/>
+			<CONTRASTE_VESICAL valor="CONTRASTE_VESICAL_no"/>
+			<CIV_RITMO_CONTRASTE/>
+			<CIV_CANTIDAD/>
+			<RETARDO/>
+			<CANTIDAD_ORAL/>
+			<TIEMPO_ORAL/>
+			<CANTIDAD_RECTAL/>
+			<TIEMPO_RECTAL/>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION valor="PROYECCIONLAT"/>
+			<LONGITUD valor="LONGITUD250"/>
+			<KV valor="topoKV120"/>
+			<mA valor="ma100"/>
+			<GROSOR valor="grosortopo3"/>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR valor="grosorrecon7"/>
+			<INTERVALO_DE_RECONSTRUCCION valor="intervalorecon7"/>
+			<KV valor="reconkv120"/>
+			<mA valor="reconma250"/>
+			<MESA valor="mesa7"/>
+		</Reconstrucciones>
+	</caso>
+	<caso id="2">
+		<protocolo>Abdomen total</protocolo>
+		<contraste>si</contraste>
+		<oseo>
+		   <item>Estudio 1: No</item>
+		   <item>Estudio 2: No</item>
+		</oseo>
+		<especificaciones_protocolo>
+			<folder>H1 Corte Axial sin CIV</folder>
+			<folder>H1 Corte Axial con CIV</folder>
+		</especificaciones_protocolo>
+		<subcaso>
+			<item valor="CONTRASTE_IV_si">contrasteIV</item>
+			<item valor="CIV_RITMO_CONTRASTE0">flujo</item>
+			<item valor="CIV_CANTIDAD5">cantidad</item>
+			<item valor="RETARDO80SG">retardo</item>
+			<item valor="NRO_HELICE2">helice</item>
+		</subcaso>
+		<RECONSTRUCCION_OSEA valor="no"/>
+		<FECHA valor="ayer"/>
+		<!-- variables random -->
+		<PRIORIDAD israndom="true"/>
+		<nombre israndom="true"/>
+		<!-- masculino/femenino -->
+		<sexo israndom="true"/>
+		<!-- variables random -->
+		<REGION valor="ABDOMEN"/>
+		<NRO_HELICE valor="NRO_HELICE1"/>
+		<SECCION valor="AXIAL"/>
+		<POSICION_PACIENTE valor="SUPINO">
+		</POSICION_PACIENTE>
+		<CABEZA valor="PRIMERO"/>
+		<PIES/>
+		<BRAZOS valor="encima_cabeza"/>
+		<ANGULACION/>
+		<INICIO valor="INICIO022"/>
+		<FIN valor="FIN0"/>
+		<CONTRASTE>
+			<CONTRASTE_IV valor="CONTRASTE_IV_no">
+			</CONTRASTE_IV>
+			<CONTRASTE_ORAL valor="CONTRASTE_ORAL_no"/>
+			<CONTRASTE_RECTAL valor="CONTRASTE_RECTAL_no">
+			</CONTRASTE_RECTAL>
+			<CONTRASTE_VESICAL valor="CONTRASTE_VESICAL_no"/>
+			<CIV_RITMO_CONTRASTE/>
+			<CIV_CANTIDAD/>
+			<RETARDO/>
+			<CANTIDAD_ORAL/>
+			<TIEMPO_ORAL/>
+			<CANTIDAD_RECTAL/>
+			<TIEMPO_RECTAL/>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION valor="PROYECCIONLAT"/>
+			<LONGITUD valor="LONGITUD250"/>
+			<KV valor="topoKV120"/>
+			<mA valor="ma100"/>
+			<GROSOR valor="grosortopo3"/>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR valor="grosorrecon7"/>
+			<INTERVALO_DE_RECONSTRUCCION valor="intervalorecon7">
+			</INTERVALO_DE_RECONSTRUCCION>
+			<KV valor="reconkv120"/>
+			<mA valor="reconma250"/>
+			<MESA valor="mesa7"/>
+		</Reconstrucciones>
+	</caso>
+	<caso id="3">
+		<protocolo>Órbitas</protocolo>
+		<contraste>no</contraste>
+		<oseo>
+		   <item>Estudio 1: No</item>
+		   <item>Estudio 2: No</item>
+		</oseo>
+		<especificaciones_protocolo>
+			<folder>H1 Corte Axial sin CIV</folder>
+			<folder>H2 Corte Coronal sin CIV</folder>
+		</especificaciones_protocolo>
+		<subcaso>
+			<item valor="CORONAL">seccion</item>
+			<item valor="INICIO6">inicio</item>
+			<item valor="FIN22">fin</item>
+			<item valor="NRO_HELICE2">helice</item>
+		</subcaso>
+		<RECONSTRUCCION_OSEA valor="no"/>
+		<FECHA valor="hoy"/>
+		<!-- variables random -->
+		<PRIORIDAD israndom="true"/>
+		<nombre israndom="true"/>
+		<!-- masculino/femenino -->
+		<sexo israndom="true"/>
+		<!-- variables random -->
+		<REGION valor="CRANEO"/>
+		<NRO_HELICE valor="NRO_HELICE1"/>
+		<SECCION valor="AXIAL"/>
+		<POSICION_PACIENTE valor="SUPINO"/>
+		<CABEZA valor="PRIMERO"/>
+		<PIES/>
+		<BRAZOS valor="HOMBROS_LO_MAS_BAJOS"/>
+		<ANGULACION/>
+		<INICIO valor="INICIO019"/>
+		<FIN valor="FIN17"/>
+		<CONTRASTE>
+			<CONTRASTE_IV valor="CONTRASTE_IV_no"/>
+			<CONTRASTE_ORAL valor="CONTRASTE_ORAL_no"/>
+			<CONTRASTE_RECTAL valor="CONTRASTE_RECTAL_no"/>
+			<CONTRASTE_VESICAL valor="CONTRASTE_VESICAL_no"/>
+			<CIV_RITMO_CONTRASTE valor="CIV_RITMO_CONTRASTE0">
+			</CIV_RITMO_CONTRASTE>
+			<CIV_CANTIDAD valor="CIV_CANTIDAD4"/>
+			<RETARDO valor="RETARDO70SG"/>
+			<CANTIDAD_ORAL/>
+			<TIEMPO_ORAL/>
+			<CANTIDAD_RECTAL/>
+			<TIEMPO_RECTAL/>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION valor="PROYECCIONPA"/>
+			<LONGITUD valor="LONGITUD250"/>
+			<KV valor="topoKV120"/>
+			<mA valor="ma100"/>
+			<GROSOR valor="grosortopo3"/>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR valor="grosorrecon3"/>
+			<INTERVALO_DE_RECONSTRUCCION valor="intervalorecon3"/>
+			<KV valor="reconkv120"/>
+			<mA valor="reconma250"/>
+			<MESA valor="mesa5"/>
+		</Reconstrucciones>
+	</caso>
+	<caso id="4">
+		<protocolo>Cráneo estándar TCE</protocolo>
+		<contraste>no</contraste>
+		<oseo>
+		   <item>Estudio 1: No</item>
+		   <item>Estudio 2: Sí</item>
+		</oseo>
+		<especificaciones_protocolo>
+			<folder>H1 Corte Axial ventana cerebro sin CIV</folder>
+			<folder>H2 Corte Axial ventana ósea sin CIV</folder>
+		</especificaciones_protocolo>
+		<subcaso>
+		  <item valor="NRO_HELICE2">helice</item>
+		  <item valor="si">oseo</item>
+		</subcaso>
+		<RECONSTRUCCION_OSEA valor="no"/>
+		<FECHA valor="hoy"/>
+		<!-- variables random -->
+		<PRIORIDAD israndom="true"/>
+		<nombre israndom="true"/>
+		<!-- masculino/femenino -->
+		<sexo israndom="true"/>
+		<!-- variables random -->
+		<REGION valor="CRANEO"/>
+		<NRO_HELICE valor="NRO_HELICE1"/>
+		<SECCION valor="AXIAL"/>
+		<POSICION_PACIENTE valor="SUPINO"/>
+		<CABEZA valor="PRIMERO">
+		</CABEZA>
+		<PIES/>
+		<BRAZOS valor="HOMBROS_LO_MAS_BAJOS"/>
+		<ANGULACION valor="ANGULACION2"/>
+		<INICIO valor="INICIO013"/>
+		<FIN valor="FIN13"/>
+		<CONTRASTE>
+			<CONTRASTE_IV valor="CONTRASTE_IV_no"/>
+			<CONTRASTE_ORAL valor="CONTRASTE_ORAL_no"/>
+			<CONTRASTE_RECTAL valor="CONTRASTE_RECTAL_no">
+			</CONTRASTE_RECTAL>
+			<CONTRASTE_VESICAL valor="CONTRASTE_VESICAL_no"/>
+			<CIV_RITMO_CONTRASTE valor="CIV_RITMO_CONTRASTE0">
+			</CIV_RITMO_CONTRASTE>
+			<CIV_CANTIDAD valor="CIV_CANTIDAD0"/>
+			<RETARDO valor="RETARDO60SG"/>
+			<CANTIDAD_ORAL/>
+			<TIEMPO_ORAL/>
+			<CANTIDAD_RECTAL/>
+			<TIEMPO_RECTAL/>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION valor="PROYECCIONLAT"/>
+			<LONGITUD valor="LONGITUD250"/>
+			<KV valor="topoKV120"/>
+			<mA valor="ma100"/>
+			<GROSOR valor="grosortopo3"/>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR valor="grosorrecon2"/>
+			<INTERVALO_DE_RECONSTRUCCION valor="intervalorecon2">
+			</INTERVALO_DE_RECONSTRUCCION>
+			<KV valor="reconkv100"/>
+			<mA valor="reconma300"/>
+			<MESA valor="mesa4"/>
+		</Reconstrucciones>
+	</caso>
+	<caso id="5">
+		<protocolo>Cadera pelvis</protocolo>
+		<contraste>no</contraste>
+		<oseo>
+		   <item>Estudio 1: Sí</item>
+		   <item>Estudio 2: No</item>
+		</oseo>
+		<especificaciones_protocolo>
+			<folder>H1 Corte Sagital ventana ósea sin CIV</folder>
+			<folder>H2 Corte Sagital ventana partes blandas sin CIV</folder>
+		</especificaciones_protocolo>
+		<subcaso>
+		   <item valor="NRO_HELICE2">helice</item>
+		   <item valor="no">oseo</item>
+		</subcaso>
+		<RECONSTRUCCION_OSEA valor="si"/>
+		<FECHA valor="hoy"/>
+		<!-- variables random -->
+		<PRIORIDAD israndom="true"/>
+		<nombre israndom="true"/>
+		<!-- masculino/femenino -->
+		<sexo israndom="true"/>
+		<!-- variables random -->
+		<REGION valor="MUSCULOESQUELETICO"/>
+		<NRO_HELICE valor="NRO_HELICE1">
+		</NRO_HELICE>
+		<SECCION valor="SAGITAL"/>
+		<POSICION_PACIENTE valor="SUPINO"/>
+		<CABEZA valor="PRIMERO"/>
+		<PIES/>
+		<BRAZOS valor="encima_cabeza"/>
+		<ANGULACION/>
+		<INICIO valor="INICIO2">
+		</INICIO>
+		<FIN valor="FIN1"/>
+		<CONTRASTE>
+			<CONTRASTE_IV valor="CONTRASTE_IV_no"/>
+			<CONTRASTE_ORAL valor="CONTRASTE_ORAL_no">
+			</CONTRASTE_ORAL>
+			<CONTRASTE_RECTAL valor="CONTRASTE_RECTAL_no">
+			</CONTRASTE_RECTAL>
+			<CONTRASTE_VESICAL valor="CONTRASTE_VESICAL_no">
+			</CONTRASTE_VESICAL>
+			<CIV_RITMO_CONTRASTE/>
+			<CIV_CANTIDAD/>
+			<RETARDO/>
+			<CANTIDAD_ORAL/>
+			<TIEMPO_ORAL/>
+			<CANTIDAD_RECTAL/>
+			<TIEMPO_RECTAL/>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION valor="PROYECCIONPA"/>
+			<LONGITUD valor="LONGITUD350"/>
+			<KV valor="topoKV120"/>
+			<mA valor="ma100"/>
+			<GROSOR valor="grosortopo3"/>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR valor="grosorrecon5"/>
+			<INTERVALO_DE_RECONSTRUCCION valor="intervalorecon5">
+			</INTERVALO_DE_RECONSTRUCCION>
+			<KV valor="reconkv120"/>
+			<mA valor="reconma300"/>
+			<MESA valor="mesa6"/>
+		</Reconstrucciones>
+	</caso>
+	<caso id="6">
+		<protocolo>Tórax estándar de pulmón</protocolo>
+		<contraste>no</contraste>
+		<oseo>
+		   <item>Estudio 1: No</item>
+		   <item>Estudio 2: No</item>
+		</oseo>
+		<especificaciones_protocolo>
+			<folder>H1 Corte Axial ventana pulmón sin CIV</folder>
+			<folder>H2 Corte Axial ventana mediastino sin CIV</folder>
+		</especificaciones_protocolo>
+		<subcaso>
+		    <item valor="INICIO7">inicio</item>
+			<item valor="FIN24">fin</item>
+			<item valor="NRO_HELICE2">helice</item>
+			<item valor="grosorrecon3">rgrosor</item>
+			<item valor="mesa4">rtiempo</item>
+			<item valor="intervalorecon2">rintervalo</item>
+		</subcaso>
+		
+		<RECONSTRUCCION_OSEA valor="no"/>
+		<FECHA valor="hoy"/>
+		<!-- variables random -->
+		<PRIORIDAD israndom="true"/>
+		<nombre israndom="true"/>
+		<!-- masculino/femenino -->
+		<sexo israndom="true"/>
+		<!-- variables random -->
+		<REGION valor="TORAX"/>
+		<NRO_HELICE valor="NRO_HELICE1"/>
+		<SECCION valor="AXIAL"/>
+		<POSICION_PACIENTE valor="SUPINO"/>
+		<CABEZA valor="PRIMERO"/>
+		<PIES/>
+		<BRAZOS valor="encima_cabeza"/>
+		<ANGULACION/>
+		<INICIO valor="INICIO7"/>
+		<FIN valor="FIN24"/>
+		<CONTRASTE>
+			<CONTRASTE_IV valor="CONTRASTE_IV_no"/>
+			<CONTRASTE_ORAL valor="CONTRASTE_ORAL_no"/>
+			<CONTRASTE_RECTAL valor="CONTRASTE_RECTAL_no">
+			</CONTRASTE_RECTAL>
+			<CONTRASTE_VESICAL valor="CONTRASTE_VESICAL_no"/>
+			<CIV_RITMO_CONTRASTE valor="CIV_RITMO_CONTRASTE2"/>
+			<CIV_CANTIDAD valor="CIV_CANTIDAD4"/>
+			<RETARDO valor="RETARDO50SG"/>
+			<CANTIDAD_ORAL/>
+			<TIEMPO_ORAL/>
+			<CANTIDAD_RECTAL/>
+			<TIEMPO_RECTAL/>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION valor="PROYECCIONPA"/>
+			<LONGITUD valor="LONGITUD350"/>
+			<KV valor="topoKV120"/>
+			<mA valor="ma100"/>
+			<GROSOR valor="grosortopo3"/>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR valor="grosorrecon3"/>
+			<INTERVALO_DE_RECONSTRUCCION valor="intervalorecon2"/>
+			<KV valor="reconkv120"/>
+			<mA valor="reconma250"/>
+			<MESA valor="mesa4"/>
+		</Reconstrucciones>
+	</caso>
+	<caso id="7">
+		<protocolo>Tromboembolismo de pulmón</protocolo>
+		<contraste>si</contraste>
+		<oseo>
+		   <item>Estudio 1: No</item>
+		   <item>Estudio 2: No</item>
+		</oseo>
+		<especificaciones_protocolo>
+			<folder>H1 Corte Axial ventana mediastino sin CIV </folder>
+			<folder>H2 Corte Axial ventana mediastino con CIV</folder>
+		</especificaciones_protocolo>
+		<subcaso>
+			<item valor="CONTRASTE_IV_si">contrasteIV</item>
+			<item valor="CIV_RITMO_CONTRASTE4">flujo</item>
+			<item valor="CIV_CANTIDAD4">cantidad</item>
+			<item valor="RETARDOTest">retardo</item>
+			<item valor="grosorrecon7">rgrosor</item>
+			<item valor="mesa3">rtiempo</item>
+			<item valor="intervalorecon5">rintervalo</item>
+			<item valor="NRO_HELICE2">helice</item>
+		</subcaso>
+		<RECONSTRUCCION_OSEA valor="no"/>
+		<FECHA valor="hoy"/>
+		<!-- variables random -->
+		<PRIORIDAD israndom="true"/>
+		<nombre israndom="true"/>
+		<!-- masculino/femenino -->
+		<sexo israndom="true"/>
+		<!-- variables random -->
+		<REGION valor="TORAX"/>
+		<NRO_HELICE valor="NRO_HELICE1"/>
+		<SECCION valor="AXIAL"/>
+		<POSICION_PACIENTE valor="SUPINO"/>
+		<CABEZA valor="PRIMERO"/>
+		<PIES/>
+		<BRAZOS valor="encima_cabeza"/>
+		<ANGULACION/>
+		<INICIO valor="INICIO010"/>
+		<FIN valor="FIN10"/>
+		<CONTRASTE>
+			<CONTRASTE_IV valor="CONTRASTE_IV_no"/>
+			<CONTRASTE_ORAL valor="CONTRASTE_ORAL_no"/>
+			<CONTRASTE_RECTAL valor="CONTRASTE_RECTAL_no">
+			</CONTRASTE_RECTAL>
+			<CONTRASTE_VESICAL valor="CONTRASTE_VESICAL_no">
+			</CONTRASTE_VESICAL>
+			<CIV_RITMO_CONTRASTE valor="CIV_RITMO_CONTRASTE4">
+			</CIV_RITMO_CONTRASTE>
+			<CIV_CANTIDAD valor="CIV_CANTIDAD4"/>
+			<RETARDO valor="RETARDOTest"/>
+			<CANTIDAD_ORAL/>
+			<TIEMPO_ORAL/>
+			<CANTIDAD_RECTAL/>
+			<TIEMPO_RECTAL/>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION valor="PROYECCIONPA"/>
+			<LONGITUD valor="LONGITUD450"/>
+			<KV valor="topoKV120"/>
+			<mA valor="ma75"/>
+			<GROSOR valor="grosortopo3"/>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR valor="grosorrecon5"></GROSOR>
+			<INTERVALO_DE_RECONSTRUCCION valor="intervalorecon5-3">
+			</INTERVALO_DE_RECONSTRUCCION>
+			<KV valor="reconkv120"/>
+			<mA valor="reconma250"/>
+			<MESA valor="mesa2"/>
+		</Reconstrucciones>
+	</caso>
+	<caso id="8">
+		<protocolo>Aneurisma de aorta</protocolo>
+		<contraste>si</contraste>
+		<oseo>
+		   <item>Estudio 1: No</item>
+		   <item>Estudio 2: No</item>
+		</oseo>
+		<especificaciones_protocolo>
+			<folder>H1 Corte Axial sin CIV</folder>
+			<folder>H2 Corte Axial con CIV</folder>
+		</especificaciones_protocolo>
+		<subcaso>
+			<item valor="NRO_HELICE2">helice</item>
+			<item valor="CONTRASTE_IV_si">contrasteIV</item>
+			<item valor="CIV_RITMO_CONTRASTE1">flujo</item>
+			<item valor="CIV_CANTIDAD6">cantidad</item>
+			<item valor="RETARDOOptimizado">retardo</item>
+			<item valor="LONGITUD350">longitud</item>
+			<item valor="ma100">ma</item>
+			<item valor="grosorrecon7">rgrosor</item>
+			<item valor="mesa8">rtiempo</item>
+			<item valor="intervalorecon7">rintervalo</item>
+		</subcaso>
+		<RECONSTRUCCION_OSEA valor="no"/>
+		<FECHA valor="hoy"/>
+		<!-- variables random -->
+		<PRIORIDAD israndom="true"/>
+		<nombre israndom="true"/>
+		<!-- masculino/femenino -->
+		<sexo israndom="true"/>
+		<!-- variables random -->
+		<REGION valor="VASCULAR"/>
+		<NRO_HELICE valor="NRO_HELICE1"/>
+		<SECCION valor="AXIAL"/>
+		<POSICION_PACIENTE valor="SUPINO"/>
+		<CABEZA valor="PRIMERO"/>
+		<PIES/>
+		<BRAZOS valor="encima_cabeza"/>
+		<ANGULACION/>
+		<INICIO valor="INICIO022"/>
+		<FIN valor="FIN25"/>
+		<CONTRASTE>
+			<CONTRASTE_IV valor="CONTRASTE_IV_no"/>
+			<CONTRASTE_ORAL valor="CONTRASTE_ORAL_no"/>
+			<CONTRASTE_RECTAL valor="CONTRASTE_RECTAL_no">
+			</CONTRASTE_RECTAL>
+			<CONTRASTE_VESICAL valor="CONTRASTE_VESICAL_no">
+			</CONTRASTE_VESICAL>
+			<CIV_RITMO_CONTRASTE valor="CIV_RITMO_CONTRASTE4">
+			</CIV_RITMO_CONTRASTE>
+			<CIV_CANTIDAD valor="CIV_CANTIDAD6"/>
+			<RETARDO valor="RETARDOTest"/>
+			<CANTIDAD_ORAL/>
+			<TIEMPO_ORAL/>
+			<CANTIDAD_RECTAL/>
+			<TIEMPO_RECTAL/>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION valor="PROYECCIONPA"/>
+			<LONGITUD valor="LONGITUD450"/>
+			<KV valor="topoKV120"/>
+			<mA valor="ma75"/>
+			<GROSOR valor="grosortopo3"/>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR valor="grosorrecon5"></GROSOR>
+			<INTERVALO_DE_RECONSTRUCCION valor="intervalorecon3">
+			</INTERVALO_DE_RECONSTRUCCION>
+			<KV valor="reconkv120"/>
+			<mA valor="reconma250"/>
+			<MESA valor="mesa1"/>
+		</Reconstrucciones>
+	</caso>
+	<caso id="9">
+		<protocolo>Abdomen suprarenal</protocolo>
+		<contraste>no</contraste>
+		<oseo>
+		   <item>Estudio 1: No</item>
+		</oseo>
+		<personaje>5</personaje>
+		<especificaciones_protocolo>
+			<folder>H1 Axial</folder>
+		</especificaciones_protocolo>
+		<RECONSTRUCCION_OSEA valor="no"/>
+		<FECHA valor="hoy"/>
+		<!-- variables random -->
+		<PRIORIDAD valor="urgente"/>
+		<nombre valor="Patiño, Mario" sexo="masculino" nacimiento="26-5-1997" DNI="08211767 D"/>
+		<!-- masculino/femenino -->
+		<sexo valor="Masculino"/>
+		<!-- variables random -->
+		<REGION valor="ABDOMEN"/>
+		<NRO_HELICE valor="NRO_HELICE1"/>
+		<SECCION valor="AXIAL"/>
+		<POSICION_PACIENTE valor="SUPINO"/>
+		<CABEZA valor="PRIMERO"/>
+		<PIES/>
+		<BRAZOS valor="encima_cabeza"/>
+		<ANGULACION/>
+		<INICIO valor="INICIO021"/>
+		<FIN valor="FIN19"/>
+		<CONTRASTE>
+			<CONTRASTE_IV valor="CONTRASTE_IV_no"/>
+			<CONTRASTE_ORAL valor="CONTRASTE_ORAL_no"/>
+			<CONTRASTE_RECTAL valor="CONTRASTE_RECTAL_no">
+			</CONTRASTE_RECTAL>
+			<CONTRASTE_VESICAL valor="CONTRASTE_VESICAL_no">
+			</CONTRASTE_VESICAL>
+			<CIV_RITMO_CONTRASTE valor="CIV_RITMO_CONTRASTE4">
+			</CIV_RITMO_CONTRASTE>
+			<CIV_CANTIDAD valor="CIV_CANTIDAD6"/>
+			<RETARDO valor="RETARDOTest"/>
+			<CANTIDAD_ORAL/>
+			<TIEMPO_ORAL/>
+			<CANTIDAD_RECTAL/>
+			<TIEMPO_RECTAL/>
+			<CANTIDAD_VESICAL/>
+		</CONTRASTE>
+		<TOPOGRAMA>
+			<PROYECCION valor="PROYECCIONLAT"/>
+			<LONGITUD valor="LONGITUD250"/>
+			<KV valor="topoKV120"/>
+			<mA valor="ma100"/>
+			<GROSOR valor="grosortopo1"/>
+		</TOPOGRAMA>
+		<Reconstrucciones>
+			<GROSOR valor="grosorrecon1"></GROSOR>
+			<INTERVALO_DE_RECONSTRUCCION valor="intervalorecon051">
+			</INTERVALO_DE_RECONSTRUCCION>
+			<KV valor="reconkv120"/>
+			<mA valor="reconma300"/>
+			<MESA valor="mesa1"/>
+		</Reconstrucciones>
+	</caso>
+</casos>

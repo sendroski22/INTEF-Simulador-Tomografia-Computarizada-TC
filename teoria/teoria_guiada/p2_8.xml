@@ -1,0 +1,23 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Bases tecnológicas:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,16</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Las bases de la moderna técnica de las tomografías actuales se desarrollaron gracias a los estudios realizados por Dr. Godfrey Hounsfield en 1972. Su aportación se fundamenta en el diferente grado de atenuación que experimentan los haces de radiación ionizante al atravesar los tejidos. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Los estudios obtenidos almacenaban la información en un archivo de imágenes y se imprimían de manera habitual en placas fotográficas, de forma similar a los estudios de radiografía convencional. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Para ello se precisaba todo un dispositivo de revelado. En la actualidad, gracias a los sistemas de digitalización de imágenes modernos, se puede almacenar mayor cantidad de información en computadoras de tamaño cada vez más reducido, e incluso desplazar la unidad de almacén a servidores ajenos al equipo en red con otros aparatos o centros. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Con el desarrollo de la teleradiología, la ingeniería informática y software, los cálculos matemáticos son más rápidos y exactos, mejorando la calidad de la imagen y acelerando la recuperación de los archivos desde las bases de archivo, permitiendo la interpretación a distancia o compartir datos con equipos situados a distancia. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Los primeros equipos de TC constaban de un tubo emisor de radiación y un detector en posición, permitiendo una rotación de tan sólo 180º y con tiempos de adquisición muy largos. Con el empleo de múltiples detectores se amplió el número de rotaciones obtenidas por barrido, reduciendo los tiempos ampliamente. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En la actualidad los detectores están en posición fija y es el aro del gantry el que rota alrededor del paciente, logrando realizar adquisiciones en tan sólo 3 sg.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,47</pos>
+      <size>730,582</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>11,8</pos>
+      <size>30,16</size>
+    </imagen>
+  </imagenes>
+</text_layout>

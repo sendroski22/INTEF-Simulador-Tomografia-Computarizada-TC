@@ -1,0 +1,1445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fases>
+	<fase1>
+		<estados>
+			<estado nodeType="0" nombre="estado1">
+				<acciones>
+					<!-- ACCIONES DE PRUEBA -->
+					<accion id="prueba">
+						<feedback>feed_prueba</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES BANDEJA -->
+					<accion id="bandeja_over">
+						<feedback>feed_bandeja_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+
+					<accion id="bandeja_click">
+						<feedback>feed_bandeja_click</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+
+					<accion id="bandeja_opazar">
+						<!-- 
+							<feedback>feed_bandeja_opazar</feedback>
+						-->
+						<link from="estado1" to="estado2" />
+						<valor efecto="true">obtener_volante</valor>
+					</accion>
+					<accion id="bandeja_oppracticar">
+						<!-- 
+							<feedback>feed_bandeja_oppracticar</feedback>
+						-->
+						<link from="estado1" to="estado2" />
+						<valor efecto="true">obtener_volante</valor>
+					</accion>
+					<accion id="bandeja_opllibre">
+						<!-- 
+							<feedback>feed_bandeja_opllibre</feedback>
+						-->
+						<link from="estado1" to="estado2" />
+						<valor efecto="true">obtener_volante</valor>
+					</accion>
+					<accion id="bandeja_opnoelegir">
+						<feedback>feed_bandeja_opnoelegir</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES PUERTA -->
+					<accion id="puerta_over">
+						<feedback>feed_puerta_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="puerta_op1">
+						<feedback>feed_puerta_op1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="puerta_op2">
+						<feedback>feed_puerta_op2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES LIBROS -->
+					<accion id="libros_over">
+						<feedback>feed_libros_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="libros_op1">
+						<feedback>feed_libros_op1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- cambios en version 3 -->
+					<accion id="libros_opleermas">
+						<feedback>feed_libros_opleermas</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="libros_opnoleermas">
+						<feedback>feed_libros_opnoleermas</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- cambios en version 3 -->
+					<accion id="libros_op2">
+						<feedback>feed_libros_op2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES INTERCOMUNICADOR -->
+					<accion id="intercomunicador_over">
+						<feedback>feed_intercomunicador_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="intercomunicador_op1">
+						<feedback>feed_intercomunicador_op1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="intercomunicador_op2">
+						<feedback>feed_intercomunicador_op2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES RADIO -->
+					<accion id="radio_over">
+						<feedback>feed_radio_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="radio_op1">
+						<feedback>feed_radio_op1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="radio_op2">
+						<feedback>feed_radio_op2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- subopciones de la opcion 2 de radio -->
+					<accion id="radio_op2_1">
+						<feedback>feed_radio_op2_1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="radio_op2_2">
+						<feedback>feed_radio_op2_2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="radio_op2_3">
+						<feedback>feed_radio_op2_3</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="radio_op2_4">
+						<feedback>feed_radio_op2_4</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- fin subopciones de la opcion 2 de radio -->
+					<!-- ACCIONES MAQUINA DE CAFE -->
+					<accion id="maquina_cafe_over">
+						<feedback>feed_maquina_cafe_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!--
+						<accion id="maquina_cafe_op1">
+						<feedback>feed_maquina_cafe_op1</feedback>
+						<link from="estado1" to="estado1" />
+						</accion>
+					-->
+					<!-- subopciones de opcion1 tomar cafe -->
+					<!-- las debe elegir el fms segun el tiempo de simulacion -->
+					<accion id="maquina_cafe_op1_1">
+						<feedback>feed_maquina_cafe_op1_1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="maquina_cafe_op1_2">
+						<feedback>feed_maquina_cafe_op1_2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- fin subopciones de opcion1 tomar cafe -->
+					<accion id="maquina_cafe_op2">
+						<feedback>feed_maquina_cafe_op2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES DERIVADAS DE TOMAR CAFE DE LA MAQUINA-->
+					<!-- Estos feedbacks son controlados por el simulador no por fms -->
+					<accion id="tomaste_mucho_cafe">
+						<feedback>feed_tomaste_mucho_cafe</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ESTAS ACCIONES ESTAN DISPONIBLES PARA SER LLAMADAS POR UN TEMPORIZADOR - Timer -->
+					<accion id="simulacion_mas_50min_1">
+						<feedback>feed_simulacion_mas_50min_1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="simulacion_mas_50min_2">
+						<feedback>feed_simulacion_mas_50min_2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="simulacion_mas_50min_3">
+						<feedback>feed_simulacion_mas_50min_3</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- FIN ACCIONES DERIVADAS DE TOMAR CAFE DE LA MAQUINA-->
+					<!-- ACCIONES BATA -->
+					<accion id="tomar_bata_over">
+						<feedback>feed_tomar_bata_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="tomar_bata_op1">
+						<feedback>feed_tomar_bata_op1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="tomar_bata_op2">
+						<feedback>feed_tomar_bata_op2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- FIN ACCIONES BATA -->
+					<!-- ACCIONES CARTEL ANATOMICO -->
+					<accion id="cartel_anatomico_over">
+						<feedback>feed_cartel_anatomico_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="cartel_anatomico_op1">
+						<feedback>feed_cartel_anatomico_op1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- subopciones -->
+					<accion id="cartel_anatomico_op1_1">
+						<feedback>feed_cartel_anatomico_op1_1</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="cartel_anatomico_op1_2">
+						<feedback>feed_cartel_anatomico_op1_2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- subopciones -->
+					<accion id="cartel_anatomico_op2">
+						<feedback>feed_cartel_anatomico_op2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- FIN CARTEL ANATOMICO -->
+					<!-- ACCIONES ORLA -->
+					<accion id="orla_over">
+						<feedback>feed_orla_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="orla_op1">
+						<feedback>feed_orla_op2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="orla_op2">
+						<feedback>feed_orla_op2</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="orla_op3">
+						<feedback>feed_orla_op3</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- FIN ACCIONES ORLA -->
+					<!-- ACCIONES ENFERMERA -->
+					<accion id="enfermera_over">
+						<feedback>feed_enfermera_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- FALTA VER COMO SE INCORPORA EL MOLUDO DE CONVERSACIONES : sin feedback-->
+					<accion id="enfermera_dialogo">
+						<feedback>feed_enfermera_dialogo</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- FIN ACCIONES ENFERMERA -->
+					<!-- ACCIONES INTERCOMUNICADOR ESCENARIO 2 -->
+					<accion id="intercomunicador_escenario2_over">
+						<feedback>
+							feed_intercomunicador_escenario2_over
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_llamar_celador">
+						<feedback>
+							feed_intercomunicador_escenario2_llamar_celador
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_llamar_enfermera">
+						<feedback>
+							feed_intercomunicador_escenario2_llamar_enfermera
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="intercomunicador_escenario2_no_usar">
+						<feedback>
+							feed_intercomunicador_escenario2_no_usar
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES REVISAR BOMBAS -->
+					<accion id="revisar_bombas_over">
+						<feedback>feed_revisar_bombas_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES FOTOS CON DARDOS -->
+					<accion id="fotos_con_dardos_over">
+						<feedback>feed_fotos_con_dardos_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="fotos_con_dardos_op_si">
+						<feedback>feed_fotos_con_dardos_op_si</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="fotos_con_dardos_op_no">
+						<feedback>feed_fotos_con_dardos_op_no</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES MESA TAC -->
+					<accion id="revisar_mesa_tac_over">
+						<feedback>feed_revisar_mesa_tac_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES CABINA SOFT -->
+					<accion id="revisar_cabina_soft_over">
+						<feedback>
+							feed_revisar_cabina_soft_over
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="revisar_cabina_soft_entrar">
+						<feedback>
+							feed_revisar_cabina_soft_entrar
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="revisar_cabina_soft_noentrar">
+						<feedback>
+							feed_revisar_cabina_soft_noentrar
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES EQUIPO SOFT -->
+					<accion id="revisar_equipo_software_over">
+						<feedback>
+							feed_revisar_equipo_software_over
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES intercomunicador_escenario 3 -->
+					<accion
+						id="intercomunicador_escenario3_hablar_paciente_over">
+						<feedback>
+							feed_intercomunicador_escenario3_hablar_paciente_over
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES  USAR EQUIPO SOFT -->
+					<accion id="utilizar_equipo_software">
+						<feedback>
+							feed_utilizar_equipo_software_over
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES  SALA  SOFT -->
+					<accion id="salir_sala_software_over">
+						<feedback>
+							feed_salir_sala_software_over
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+
+					<accion id="salir_sala_software_opsalir">
+						<feedback>
+							feed_salir_sala_software_opsalir
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+
+					<accion id="salir_sala_software_opnosalir">
+						<feedback>
+							feed_salir_sala_software_opnosalir
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- ACCIONES  Salir de la sala de TAC -->
+					<accion id="salir_sala_tac_over">
+						<feedback>feed_salir_sala_tac_over</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id="salir_sala_tac_opsalir">
+						<feedback>feed_salir_sala_tac_opsalir</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<accion id=" salir_sala_tac_opnosalir">
+						<feedback>
+							feed_salir_sala_tac_opnosalir
+						</feedback>
+						<link from="estado1" to="estado1" />
+					</accion>
+					<!-- TAREAS A DEFINIR.....  IMPORTANTE -->
+					<accion
+						id="intercomunicador_escenario2_opcelador">
+						<feedback>
+							feed_intercomunicador_escenario2_opcelador
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_opcelador_traerpaciente">
+						<feedback>
+							feed_intercomunicador_escenario2_opcelador_traerpaciente
+						</feedback>
+						<link from="estado3" to="estado4" />
+						<valor efecto="true">traer_paciente</valor>
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_opcelador_notraerpaciente">
+						<feedback>
+							feed_intercomunicador_escenario2_opcelador_notraerpaciente
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion id="intercomunicador_escenario2_opcarmen">
+						<feedback>
+							feed_intercomunicador_escenario2_opcarmen
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_opnollamar">
+						<feedback>
+							feed_intercomunicador_escenario2_opnollamar
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion id="revisar_bombas_oprevisar">
+						<feedback>
+							feed_revisar_bombas_oprevisar
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion id="revisar_bombas_opnorevisar">
+						<feedback>
+							feed_revisar_bombas_opnorevisar
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion id="revisar_mesa_tac_oprevisar">
+						<feedback>
+							feed_revisar_mesa_tac_oprevisar
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<!-- sobre-escrita pero pertenece al estado 3 -->
+					<accion
+						id="intercomunicador_escenario2_opcelador_traerpaciente">
+						<feedback>
+							feed_intercomunicador_escenario2_opcelador_traerpaciente
+						</feedback>
+						<link from="estado3" to="estado4" />
+						<valor efecto="true">traer_paciente</valor>
+					</accion>
+					<accion id="revisar_mesa_tac_opnorevisar">
+						<feedback>
+							feed_revisar_mesa_tac_opnorevisar
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_llamar_enfermera_hablar">
+						<feedback>
+							feed_intercomunicador_escenario2_llamar_enfermera_hablar
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_llamar_enfermera_nohablar">
+						<feedback>
+							feed_intercomunicador_escenario2_llamar_enfermera_nohablar
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion id="revisar_equipo_software_oprevisar">
+						<feedback>
+							feed_revisar_equipo_software_oprevisar
+						</feedback>
+						¡Revisado y funcionando!
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">
+							revisar_equipo_de_soft
+						</valor>
+					</accion>
+					<!-- ESTADO 5 -->
+					<accion id="intro_estado5">
+						<feedback>alerta_nuevo_estado</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<!-- otras acciones declaradas -->
+					<accion id="hablar">
+						<feedback />
+						<link from="INTERACCION_PACIENTE"
+							to="EVALUAR_BATA_PUESTA" />
+					</accion>
+					<accion id="usar_software" />
+					<accion id="carmen_coloca_contraste">
+						<feedback />
+						<link from="INTERACCION_PACIENTE" to="EVALUAR_CONSENTIMIENTO" />
+					</accion>
+					<!-- ACCIONES NO_PROFESIONAL -->
+					<accion id="ponerse_bata_hablar_paciente">
+						<feedback />
+						<link from="NO_PROFESIONAL"
+							to="EVALUAR_CONTRASTE" />
+					</accion>
+					<accion id="ponerse_bata_calmar_paciente">
+						<feedback />
+						<link from="NO_PROFESIONAL"
+							to="EVALUAR_CONTRASTE" />
+					</accion>
+					<accion id="continuar_sin_bata">
+						<feedback />
+						<link from="NO_PROFESIONAL" to="RESET" />
+					</accion>
+					<!--FIN ACCIONES NO_PROFESIONAL -->
+					<!-- ACCIONES FRACASO CONTASTE -->
+					<accion
+						id="atender_paciente_personalmente_calmarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="false">aplicar_contraste</valor>
+					</accion>
+					<accion
+						id="atender_paciente_personalmente_enfermera_lo_calma">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="false">aplicar_contraste</valor>
+					</accion>
+					<accion id="enfermera_calma_paciente">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="false">aplicar_contraste</valor>
+					</accion>
+					<accion id="volver_a_intentarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="RESET" />
+					</accion>
+					<!-- FIN ACCIONES FRACASO CONTASTE -->
+					<!-- ACCIONES PIDIENDO_COSENTIMIENTO -->
+					<accion id="enfermera_pide_consentimiento">
+						<feedback />
+						<link from="PIDIENDO_COSENTIMIENTO"
+							to="SE_CONTROLO_BOMBAS_CONTRASTE" />
+					</accion>
+					<!-- FIN ACCIONES PIDIENDO_COSENTIMIENTO -->
+					<!-- ACCIONES CONTRASTE_EXITO -->
+					<accion id="enfermera_aplica_contraste">
+						<feedback />
+						<link from="CONTRASTE_EXITO" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">aplicar_contraste</valor>
+					</accion>
+					<!-- FIN ACCIONES CONTRASTE_EXITO -->
+					<!-- ACCIONES BOMBAS FALLAN -->
+					<accion id="fallabomba_atender_paciente_personalmente_calmarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion
+						id="fallabomba_atender_paciente_personalmente_enfermera_lo_calma">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion id="fallabomba_enfermera_calma_paciente">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion id="fallabomba_volver_a_intentarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="RESET" />
+					</accion>
+					<!-- FIN ACCIONES BOMBAS FALLAN -->
+					<!-- ACCIONES DE CASO CON CONTRASTE -->
+					<accion id="pedir_consentimiento_contraste">
+						<feedback />
+						<link from="ATENDER_CASO_CONTRASTE" to="ATENDER_CASO_SIN_CONTRASTE" />
+						<valor efecto="true">pedir_consentimiento</valor>
+					</accion>
+					<!-- FIN ACCIONES DE CASO CON CONTRASTE -->
+					<!-- ACCIONES CASO SIN CONTRASTE -->
+					<accion id="comprobar_datos_volante">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">comprobar_volante</valor>
+					</accion>
+					<accion id="comprobar_objetos_de_metal">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">comprobar_objetos_de_metal</valor>
+					</accion>
+					<accion id="comprobar_nerviosismo">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="comprobar_movilidad">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">comprobar_movilidad</valor>
+					</accion>
+					<accion id="tranquilizar_paciente_sonrisa">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="tranquilizar_paciente_gesto_seguro">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="seguir_proceso_luego_hablamos">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion id="colocar_paciente_mesa_tac">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<!-- FIN ACCIONES CASO SIN CONTRASTE -->
+					<!-- ACCIONES PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO -->
+					<accion id="hablar_afablemente">
+						<feedback />
+						<link from="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" to="ELIGIENDO_POSICION" />
+					</accion>
+					<accion id="ofrecer_argumentos_logicos">
+						<feedback />
+						<link from="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" to="ELIGIENDO_POSICION" />
+					</accion>
+					<accion id="intentar_colocarlo_de_todas_formas">
+						<feedback />
+						<link from="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" to="RESET" />
+					</accion>
+					<!-- FIN ACCIONES PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO -->
+					<!-- ACCIONES ELIGIENDO_POSICION -->
+					<accion id="corregir_posicion">
+						<feedback />
+						<link from="ELIGIENDO_POSICION" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="elige_posicion_correcta">
+						<feedback />
+						<link from="ELIGIENDO_POSICION" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="mal_colocado">
+						<feedback />
+						<link from="ELIGIENDO_POSICION" to="RESET" />
+					</accion>
+					<!-- FIN ACCIONES ELIGIENDO_POSICION -->
+				</acciones>
+				<!-- TAREAS DE TODO EL SIMULADOR -->
+				<tareas>
+					<tarea id="obtener_volante" habilitado="1" />
+					<tarea id="traer_paciente" habilitado="0" />
+					<tarea id="revisar_equipo_de_soft" habilitado="0" />
+					<tarea id="revisar_mesa_tac" habilitado="0" />
+					<tarea id="revisar_bombas_contraste" habilitado="0" />
+					
+					<tarea id="aplicar_contraste" habilitado="1" />
+					<tarea id="pedir_consentimiento" habilitado="1" />
+					<tarea id="comprobar_volante" habilitado="1" />
+					<tarea id="comprobar_objetos_de_metal" habilitado="1" />
+					<tarea id="comprobar_movilidad" habilitado="1" />
+					<tarea id="colocar_paciente" habilitado="1" />
+					<tarea id="traer_paciente" habilitado="0" />
+					
+					
+					
+				</tareas>
+			</estado>
+
+			<estado nodeType="3" nombre="estado2">
+				<link>estado3</link>
+				<acciones>
+					<accion id="aviso_ipod">
+						<feedback>feed_aviso_ipod</feedback>
+					</accion>
+				</acciones>
+				<requeridos>
+					<tarea>obtener_volante</tarea>
+				</requeridos>
+			</estado>
+
+			<estado nodeType="2" nombre="estado3">
+				<!-- ACCIONES INTERCOMUNICADOR -->
+				<acciones>
+					<accion id="intercomunicador_over">
+						<!-- notar que se deshabilitaron las opciones del intercomunicador 
+							aunque el id de la accion es el mismo lo que significa 
+							que se esta redefiniendo en este estado-->
+						<feedback>
+							feed_intercomunicador_over_estado3
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<!-- sobreescrito de estado 1 -->
+					<accion id="radio_over">
+						<feedback>feed_radio_over_estado3</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion id="bandeja_over">
+						<feedback>feed_bandeja_over_estado2</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<!-- ACCIONES INTERCOMUNICADOR ESCENARIO 2  ESTADO 2-->
+					<accion id="intercomunicador_escenario2_over">
+						<feedback>
+							feed_intercomunicador_escenario2_over_estado3
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<!-- subacciones del intercomunicador -->
+					<accion
+						id="intercomunicador_escenario2_opcelador">
+						<feedback>
+							feed_intercomunicador_escenario2_opcelador
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<!-- subacciones del intercomunicador-celador -->
+					<accion
+						id="intercomunicador_escenario2_opcelador_traerpaciente">
+						<feedback>
+							feed_intercomunicador_escenario2_opcelador_traerpaciente
+						</feedback>
+						<link from="estado3" to="estado4" />
+						<valor efecto="true">traer_paciente</valor>
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_opcelador_notraerpaciente">
+						<feedback>
+							feed_intercomunicador_escenario2_opcelador_notraerpaciente
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+
+
+					<accion id="intercomunicador_escenario2_opcarmen">
+						<feedback>
+							feed_intercomunicador_escenario2_opcarmen
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_opnollamar">
+						<feedback>
+							feed_intercomunicador_escenario2_opnollamar
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+
+					<accion id="revisar_bombas_over">
+						<feedback>
+							feed_revisar_bombas_over_estado3
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion id="revisar_bombas_oprevisar">
+						<feedback>
+							feed_revisar_bombas_oprevisar
+						</feedback>
+						<link from="estado3" to="estado3" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion id="revisar_bombas_opnorevisar">
+						<feedback>
+							feed_revisar_bombas_opnorevisar
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+
+					<accion id="revisar_mesa_tac_over">
+						<feedback>
+							feed_revisar_mesa_tac_over_estado3
+						</feedback>
+
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion id="revisar_mesa_tac_oprevisar">
+						<feedback>
+							feed_revisar_mesa_tac_oprevisar
+						</feedback>
+						<valor efecto="true">revisar_mesa_tac</valor>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion id="revisar_mesa_tac_opnorevisar">
+						<feedback>
+							feed_revisar_mesa_tac_opnorevisar
+						</feedback>
+
+						<link from="estado3" to="estado3" />
+					</accion>
+
+					<accion id="fotos_con_dardos_over">
+						<feedback>
+							feed_fotos_con_dardos_over_estado3
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+
+					<accion id="revisar_equipo_software_over">
+						<feedback>
+							feed_revisar_equipo_software_over_estado3
+						</feedback>
+
+						<link from="estado3" to="estado3" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario3_hablar_paciente_over">
+						<feedback>
+							feed_intercomunicador_escenario3_hablar_paciente_over_estado3
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+
+					<accion id="utilizar_equipo_software">
+						<feedback>
+							feed_utilizar_equipo_software_over_estado3
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+
+					<accion id="salir_sala_software_over">
+						<feedback>
+							feed_salir_sala_software_over_estado3
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+				</acciones>
+				<tareas>
+					<tarea id="obtener_volante" habilitado="0" />
+					<tarea id="traer_paciente" habilitado="1" />
+					<tarea id="revisar_equipo_de_soft" habilitado="0" />
+					<tarea id="revisar_mesa_tac" habilitado="1" />
+					<tarea id="revisar_bombas_contraste" habilitado="1" />
+				</tareas>
+
+			</estado>
+
+			<estado nodeType="3" nombre="estado4">
+				<link>INTERACCION_PACIENTE</link>
+				<requeridos>
+					<tarea>traer_paciente</tarea>
+				</requeridos>
+
+				<acciones>
+
+				</acciones>
+			</estado>
+			<!--  
+			<estado nodeType="2" nombre="estado5">
+			-->
+			<estado nodeType="2" nombre="INTERACCION_PACIENTE">
+				<!-- Se deshabilitan las opciones de la enfermera en el estado 1 -->
+				<acciones>
+					<!-- ACCIONES INTERCOMUNICADOR ESCENARIO 2 se modifican ahora -->
+					<accion id="intercomunicador_escenario2_over">
+						<!-- cambia ligeramente -->
+						<feedback>
+							feed_intercomunicador_escenario2_over_estado5
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_llamar_celador">
+						<feedback>
+							feed_intercomunicador_escenario2_llamar_celador_estado5
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_llamar_enfermera">
+						<feedback>
+							feed_intercomunicador_escenario2_llamar_enfermera_estado5
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<!-- Subopcion llamar enfermera, hablarle o no -->
+					<accion
+						id="intercomunicador_escenario2_llamar_enfermera_hablar">
+						<feedback>
+							feed_intercomunicador_escenario2_llamar_enfermera_hablar
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion
+						id="intercomunicador_escenario2_llamar_enfermera_nohablar">
+						<feedback>
+							feed_intercomunicador_escenario2_llamar_enfermera_nohablar
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<!-- La acción no usar no cambia  -->
+					<!--FIN Subopcion llamar enfermera, hablarle o no -->
+					<!--Acciones del intercomunicadore de la sala de TAC -->
+					<accion id="revisar_mesa_tac_over">
+						<feedback>
+							feed_revisar_mesa_tac_over_estado5
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion id="revisar_mesa_tac_oprevisar">
+						<feedback>
+							feed_revisar_mesa_tac_oprevisar_estado5
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_mesa_tac</valor>
+					</accion>
+					<accion id="revisar_mesa_tac_opnorevisar">
+						<feedback>
+							feed_revisar_mesa_tac_opnorevisar_estado5
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<!--FIN Acciones del intercomunicadore de la sala de TAC -->
+					<accion id="fotos_con_dardos_over">
+						<feedback>
+							feed_fotos_con_dardos_over_estado5
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+
+					<accion id="revisar_equipo_software_over">
+						<feedback>
+							feed_revisar_equipo_software_over_estado5
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion id="revisar_equipo_software_oprevisar">
+						<feedback>
+							feed_revisar_equipo_software_oprevisar
+						</feedback>
+						<link from="INTERACCION_PACIENTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">
+							revisar_equipo_de_soft
+						</valor>
+					</accion>
+					<!-- ACCIONES intercomunicador_escenario 3 -->
+					<accion
+						id="intercomunicador_escenario3_hablar_paciente_over">
+						<feedback>
+							feed_intercomunicador_escenario3_hablar_paciente_over_estado3
+						</feedback>
+						<link from="estado3" to="estado3" />
+					</accion>
+					<!-- La accion de entrada esta  entre las acciones del simulador -->
+					<accion id="intro_estado5">
+						<feedback>alerta_nuevo_estado</feedback>
+						<link from="INTERACCION_PACIENTE" to="INTERACCION_PACIENTE" />
+					</accion>
+			
+					<accion id="hablar">
+						<feedback />
+						<link from="INTERACCION_PACIENTE"
+							to="EVALUAR_BATA_PUESTA" />
+					</accion>
+					<accion id="usar_software" />
+					<accion id="carmen_coloca_contraste">
+						<feedback />
+						<link from="INTERACCION_PACIENTE" to="EVALUAR_CONSENTIMIENTO" />
+					</accion>
+					<!-- ACCIONES NO_PROFESIONAL -->
+					<accion id="ponerse_bata_hablar_paciente">
+						<feedback />
+						<link from="NO_PROFESIONAL"
+							to="EVALUAR_CONTRASTE" />
+					</accion>
+					<accion id="ponerse_bata_calmar_paciente">
+						<feedback />
+						<link from="NO_PROFESIONAL"
+							to="EVALUAR_CONTRASTE" />
+					</accion>
+					<accion id="continuar_sin_bata">
+						<feedback />
+						<link from="NO_PROFESIONAL" to="RESET" />
+					</accion>
+					<!--FIN ACCIONES NO_PROFESIONAL -->
+					<!-- ACCIONES FRACASO CONTASTE -->
+					<accion
+						id="atender_paciente_personalmente_calmarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="false">aplicar_contraste</valor>
+					</accion>
+					<accion
+						id="atender_paciente_personalmente_enfermera_lo_calma">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="false">aplicar_contraste</valor>
+					</accion>
+					<accion id="enfermera_calma_paciente">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="false">aplicar_contraste</valor>
+					</accion>
+					<accion id="volver_a_intentarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="RESET" />
+					</accion>
+					<!-- FIN ACCIONES FRACASO CONTASTE -->
+					<!-- ACCIONES PIDIENDO_COSENTIMIENTO -->
+					<accion id="enfermera_pide_consentimiento">
+						<feedback />
+						<link from="PIDIENDO_COSENTIMIENTO"
+							to="SE_CONTROLO_BOMBAS_CONTRASTE" />
+					</accion>
+					<!-- FIN ACCIONES PIDIENDO_COSENTIMIENTO -->
+					<!-- ACCIONES CONTRASTE_EXITO -->
+					<accion id="enfermera_aplica_contraste">
+						<feedback />
+						<link from="CONTRASTE_EXITO" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">aplicar_contraste</valor>
+					</accion>
+					<!-- FIN ACCIONES CONTRASTE_EXITO -->
+					<!-- ACCIONES BOMBAS FALLAN -->
+					<accion id="fallabomba_atender_paciente_personalmente_calmarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion
+						id="fallabomba_atender_paciente_personalmente_enfermera_lo_calma">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion id="fallabomba_enfermera_calma_paciente">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion id="fallabomba_volver_a_intentarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="RESET" />
+					</accion>
+					<!-- FIN ACCIONES BOMBAS FALLAN -->
+					<!-- ACCIONES DE CASO CON CONTRASTE -->
+					<accion id="pedir_consentimiento_contraste">
+						<feedback />
+						<link from="ATENDER_CASO_CONTRASTE" to="ATENDER_CASO_SIN_CONTRASTE" />
+						<valor efecto="true">pedir_consentimiento</valor>
+					</accion>
+					<!-- FIN ACCIONES DE CASO CON CONTRASTE -->
+					<!-- ACCIONES CASO SIN CONTRASTE -->
+					<accion id="comprobar_datos_volante">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">comprobar_volante</valor>
+					</accion>
+					<accion id="comprobar_objetos_de_metal">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">comprobar_objetos_de_metal</valor>
+					</accion>
+					<accion id="comprobar_nerviosismo">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="comprobar_movilidad">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">comprobar_movilidad</valor>
+					</accion>
+					<accion id="tranquilizar_paciente_sonrisa">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="tranquilizar_paciente_gesto_seguro">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="seguir_proceso_luego_hablamos">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion id="colocar_paciente_mesa_tac">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<!-- FIN ACCIONES CASO SIN CONTRASTE -->
+					<!-- ACCIONES PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO -->
+					<accion id="hablar_afablemente">
+						<feedback />
+						<link from="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" to="ELIGIENDO_POSICION" />
+					</accion>
+					<accion id="ofrecer_argumentos_logicos">
+						<feedback />
+						<link from="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" to="ELIGIENDO_POSICION" />
+					</accion>
+					<accion id="intentar_colocarlo_de_todas_formas">
+						<feedback />
+						<link from="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" to="RESET" />
+					</accion>
+					<!-- FIN ACCIONES PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO -->
+					<!-- ACCIONES ELIGIENDO_POSICION -->
+					<accion id="corregir_posicion">
+						<feedback />
+						<link from="ELIGIENDO_POSICION" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="elige_posicion_correcta">
+						<feedback />
+						<link from="ELIGIENDO_POSICION" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="mal_colocado">
+						<feedback />
+						<link from="ELIGIENDO_POSICION" to="RESET" />
+					</accion>
+					<!-- FIN ACCIONES ELIGIENDO_POSICION -->
+				</acciones>
+				<tareas>
+					<tarea id="aplicar_contraste" habilitado="1" />
+					<tarea id="revisar_bombas_contraste" habilitado="1" />
+					<tarea id="pedir_consentimiento" habilitado="1" />
+					<tarea id="comprobar_volante" habilitado="1" />
+					<tarea id="comprobar_objetos_de_metal" habilitado="1" />
+					<tarea id="comprobar_movilidad" habilitado="1" />
+					<tarea id="colocar_paciente" habilitado="1" />
+					<tarea id="obtener_volante" habilitado="0" />
+					<tarea id="traer_paciente" habilitado="0" />
+					<tarea id="revisar_equipo_de_soft" habilitado="1" />
+					<tarea id="revisar_mesa_tac" habilitado="1" />
+					<tarea id="revisar_bombas_contraste" habilitado="1" />
+				</tareas>
+				<!-- experimental: es una accion que se ejecuta cuando se instancia el estado -->
+				<accionintro>intro_estado5</accionintro>
+			</estado>
+			
+			<estado nodeType="4" nombre="EVALUAR_BATA_PUESTA">
+				<opcion>
+					<clausula>
+						<variable id="bata_puesta" type="ISTRUE" />
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_BATA_PUESTA"
+						to="EVALUAR_CONTRASTE" />
+				</opcion>
+				<opcion>
+					<clausula>
+						<variable id="bata_puesta" type="ISFALSE" />
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_BATA_PUESTA"
+						to="NO_PROFESIONAL" />
+				</opcion>
+			</estado>
+			<estado nodeType="4" nombre="EVALUAR_CONTRASTE">
+				<opcion>
+					<clausula>
+						<variable id="requiere_contraste" type="ISTRUE" />
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_CONTRASTE"
+						to="ATENDER_CASO_CONTRASTE" />
+				</opcion>
+				<opcion>
+					<clausula>
+						<variable id="requiere_contraste"
+							type="ISFALSE" />
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_1"
+						to="ATENDER_CASO_SIN_CONTRASTE" />
+				</opcion>
+			</estado>
+			<estado nodeType="2" nombre="NO_PROFESIONAL">
+				<acciones>
+					<accion id="ponerse_bata_hablar_paciente">
+						<feedback />
+						<link from="NO_PROFESIONAL"
+							to="EVALUAR_CONTRASTE" />
+					</accion>
+					<accion id="ponerse_bata_calmar_paciente">
+						<feedback />
+						<link from="NO_PROFESIONAL"
+							to="EVALUAR_CONTRASTE" />
+					</accion>
+					<accion id="continuar_sin_bata">
+						<feedback />
+						<link from="NO_PROFESIONAL" to="RESET" />
+					</accion>
+				</acciones>
+				<tareas>
+					<tarea id="una_tarea" habilitado="1" />
+				</tareas>
+			</estado>
+			<estado nodeType="5" nombre="RESET">
+				<enlace form="RESET" to="INTERACCION_PACIENTE" />
+				<reset_estado>INTERACCION_PACIENTE</reset_estado>
+			</estado>
+			<estado nodeType="2" nombre="ATENDER_CASO_CONTRASTE">
+				<acciones >
+					<accion id="pedir_consentimiento_contraste">
+						<feedback />
+						<link from="ATENDER_CASO_CONTRASTE" to="ATENDER_CASO_SIN_CONTRASTE" />
+						<valor efecto="true">pedir_consentimiento</valor>
+					</accion>
+				</acciones>
+				<tareas />
+			</estado>
+			<estado nodeType="2" nombre="ATENDER_CASO_SIN_CONTRASTE">
+				<acciones >
+					<accion id="comprobar_datos_volante">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">comprobar_volante</valor>
+					</accion>
+					<accion id="comprobar_objetos_de_metal">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">comprobar_objetos_de_metal</valor>
+					</accion>
+					<accion id="comprobar_nerviosismo">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="comprobar_movilidad">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">comprobar_movilidad</valor>
+					</accion>
+					<accion id="tranquilizar_paciente_sonrisa">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="tranquilizar_paciente_gesto_seguro">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALUAR_ATENCION_COMPLETA" />
+					</accion>
+					<accion id="seguir_proceso_luego_hablamos">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="INTERACCION_PACIENTE" />
+					</accion>
+					<accion id="colocar_paciente_mesa_tac">
+						<feedback />
+						<link from="ATENDER_CASO_SIN_CONTRASTE" to="EVALAUR_PACIENTE_NERVIOSO_MESA_TAC" />
+					</accion>
+				</acciones>
+				<tareas />
+			</estado>
+			
+			<estado nodeType="4" nombre="EVALAUR_PACIENTE_NERVIOSO_MESA_TAC">
+				<opcion>
+					<clausula>
+						<variable id="nivel_estres" type="MAYORIGUAL"
+							valor="5" />
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_ESTRES" to="ELIGIENDO_POSICION" />
+				</opcion>
+				<opcion>
+					<clausula>
+						<variable id="nivel_estres" type="MENOR"
+							valor="5" />
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_ESTRES" to="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" />
+				</opcion>
+			</estado>
+			
+			<estado nodeType="2" nombre="ELIGIENDO_POSICION">
+				<acciones>
+					<accion id="corregir_posicion">
+						<feedback />
+						<link from="ELIGIENDO_POSICION" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">colocar_paciente</valor>
+					</accion>
+					<accion id="elige_posicion_correcta">
+						<feedback />
+						<link from="ELIGIENDO_POSICION" to="EVALUAR_ATENCION_COMPLETA" />
+						<valor efecto="true">colocar_paciente</valor>
+					</accion>
+					<accion id="mal_colocado">
+						<feedback />
+						<link from="ELIGIENDO_POSICION" to="RESET" />
+					</accion>
+				</acciones>
+				<tareas />
+			</estado>
+			<estado nodeType="2" nombre="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO">
+				<acciones>
+					<accion id="hablar_afablemente">
+						<feedback />
+						<link from="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" to="ELIGIENDO_POSICION" />
+					</accion>
+					<accion id="ofrecer_argumentos_logicos">
+						<feedback />
+						<link from="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" to="ELIGIENDO_POSICION" />
+					</accion>
+					<accion id="intentar_colocarlo_de_todas_formas">
+						<feedback />
+						<link from="PACIENTE_MUY_NERVIOSO_PARA_COLOCARLO" to="RESET" />
+					</accion>
+				</acciones>
+				<tareas />
+			</estado>
+			
+			
+			<estado nodeType="3" nombre="EVALUAR_ATENCION_COMPLETA">
+				<link>LISTO_PARA_SOFTWARE</link>
+				<requeridos>
+					<tarea>comprobar_volante</tarea>
+					<tarea>colocar_paciente</tarea>
+					<variable id="consentimiento_revisado" type="ISTRUE" />
+					<!-- 
+					ESta tarea debe estar/estaba en el otro segmento del simulador
+					<tarea id="revisar_equipo_software" habilitado="1" />
+					<variable id="variable_mayor" type="MAYOR" valor="0.5" />
+					 -->
+				</requeridos>
+				<acciones>
+				</acciones>
+			</estado>
+			
+			<estado nodeType="4" nombre="EVALUAR_CONSENTIMIENTO">
+				<opcion>
+					<clausula>
+						<tarea id="pedir_consentimiento" value="true" />
+						<!-- <variable id="requiere_contraste" type="ISTRUE" /> -->
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_CONSENTIMIENTO"
+						to="SE_CONTROLO_BOMBAS_CONTRASTE" />
+				</opcion>
+				<opcion>
+					<clausula>
+						<tarea id="pedir_consentimiento" value="false" />
+						<!-- <variable id="requiere_contraste" type="ISTRUE" /> -->
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_CONSENTIMIENTO"
+						to="PIDIENDO_COSENTIMIENTO" />
+				</opcion>
+				<!--
+				<opcion>
+					<clausula>
+						<variable id="requiere_contraste" type="ISFALSE" />
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_CONSENTIMIENTO" to="PIDIENDO_COSENTIMIENTO" />
+				</opcion>
+				-->
+			</estado>
+			<estado nodeType="2" nombre="PIDIENDO_COSENTIMIENTO">
+				<acciones>
+					<accion id="enfermera_pide_consentimiento">
+						<feedback />
+						<link from="PIDIENDO_COSENTIMIENTO"
+							to="SE_CONTROLO_BOMBAS_CONTRASTE" />
+						<valor efecto="true">pedir_consentimiento</valor>
+					</accion>
+				</acciones>
+				<tareas>
+					<tarea id="una_tarea" habilitado="1" />
+				</tareas>
+			</estado>
+			<estado nodeType="4" nombre="EVALUAR_ESTRES">
+				<opcion>
+					<clausula>
+						<variable id="nivel_estres" type="MAYORIGUAL"
+							valor="5" />
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_ESTRES" to="CONTRASTE_FALLA" />
+				</opcion>
+				<opcion>
+					<clausula>
+						<variable id="nivel_estres" type="MENOR"
+							valor="5" />
+					</clausula>
+					<tareas />
+					<enlace from="EVALUAR_ESTRES" to="CONTRASTE_EXITO" />
+				</opcion>
+			</estado>
+			<estado nodeType="2" nombre="CONTRASTE_EXITO">
+				<acciones>
+					<accion id="enfermera_aplica_contraste">
+						<feedback />
+						<link from="CONTRASTE_EXITO"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="true">aplicar_contraste</valor>
+					</accion>
+				</acciones>
+				<tareas/>
+			</estado>
+			<estado nodeType="2" nombre="CONTRASTE_FALLA">
+				<acciones>
+					<accion
+						id="atender_paciente_personalmente_calmarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="false">aplicar_contraste</valor>
+					</accion>
+					<accion
+						id="atender_paciente_personalmente_enfermera_lo_calma">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="false">aplicar_contraste</valor>
+					</accion>
+					<accion id="enfermera_calma_paciente">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="false">aplicar_contraste</valor>
+					</accion>
+					<accion id="volver_a_intentarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="RESET" />
+					</accion>
+				</acciones>
+				<tareas>
+					<tarea id="una_tarea" habilitado="1" />
+				</tareas>
+			</estado>
+			<estado nodeType="4" nombre="SE_CONTROLO_BOMBAS_CONTRASTE">
+				<opcion>
+					<clausula>
+						<tarea id="revisar_bombas_contraste" value="true" />
+					</clausula>
+					<tareas />
+					<enlace from="SE_CONTROLO_BOMBAS_CONTRASTE" to="EVALUAR_ESTRES" />
+				</opcion>
+				<opcion>
+					<clausula>
+							<tarea id="revisar_bombas_contraste" value="false" />
+					</clausula>
+					<tareas />
+					<enlace from="SE_CONTROLO_BOMBAS_CONTRASTE" to="BOMBAS_FALLAN" />
+				</opcion>
+			</estado>
+			<estado nodeType="2" nombre="BOMBAS_FALLAN">
+				<acciones>
+					<accion id="fallabomba_atender_paciente_personalmente_calmarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion
+						id="fallabomba_atender_paciente_personalmente_enfermera_lo_calma">
+						<feedback />
+						<link from="CONTRASTE_FALLA"
+							to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion id="fallabomba_enfermera_calma_paciente">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="INTERACCION_PACIENTE" />
+						<valor efecto="true">revisar_bombas_contraste</valor>
+					</accion>
+					<accion id="fallabomba_volver_a_intentarlo">
+						<feedback />
+						<link from="CONTRASTE_FALLA" to="RESET" />
+					</accion>
+				</acciones>
+				<tareas>
+					<tarea id="una_tarea" habilitado="1" />
+				</tareas>
+			</estado>
+			<estado nodeType="1" nombre="LISTO_PARA_SOFTWARE"></estado>
+		</estados>
+	</fase1>
+</fases>

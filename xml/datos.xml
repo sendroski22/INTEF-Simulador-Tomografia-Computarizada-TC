@@ -1,0 +1,195 @@
+﻿<fases>
+	<fase1>
+		<estados>
+			<estado nodeType="0" nombre="estado1">
+				<acciones>
+					<accion id="bt_a">
+						<feedback>feed_a0</feedback>
+						<link from="estado1" to="estado1"/>
+					</accion>
+					<accion id="bt_b">
+						<feedback>feed_b0</feedback>
+						<link from="estado1" to="estado2"/>
+						<objetivo>b</objetivo>
+					</accion>
+					<accion id="bt_c">
+						<feedback>feed_c1</feedback>
+						<link from="estado1" to="estado1"/>
+					</accion>
+					<accion id="bt_d">
+						<feedback>feed_d3</feedback>
+						<link from="estado1" to="estado1"/>
+					</accion>
+					<accion id="bt_e">
+						<feedback>feed_e3</feedback>
+						<link from="estado1" to="estado1"/>
+					</accion>
+					<accion id="bt_f">
+						<feedback>feed_f1</feedback>
+						<link from="estado1" to="estado1"/>
+					</accion>
+					<accion id="bt_g">
+						<feedback>feed_g1</feedback>
+						<link from="estado1" to="estado1"/>
+					</accion>
+				</acciones>
+				<objetivos>
+					<objetivo id="b" habilitado="1" />
+					<objetivo id="c" habilitado="0" />
+					<objetivo id="d" habilitado="0" />
+					<objetivo id="e" habilitado="0" />
+					<objetivo id="f" habilitado="0" />
+					<objetivo id="g" habilitado="0" />
+				</objetivos>
+			</estado>
+			
+			<estado nodeType="2" nombre="estado2">
+				<acciones>
+					<accion id="bt_a">
+						<feedback>feed_a0</feedback>
+						<link from="estado1" to="estado1"/>
+					</accion>
+					<accion id="bt_b">
+						<feedback>feed_b1</feedback>
+						<link from="estado1" to="estado2"/>
+					</accion>	
+					<accion id="bt_c">
+						<feedback>feed_c0</feedback>
+						<link from="estado2" to="estado3"/>
+						<objetivo>c</objetivo>
+					</accion>
+					<accion id="bt_d">
+						<feedback>feed_d0</feedback>
+						<link from="estado2" to="estado4"/>
+						<objetivo>d</objetivo>
+					</accion>		
+					<accion id="bt_e">
+						<feedback>feed_e0</feedback>
+						<link from="estado2" to="estado4"/>
+						<objetivo>e</objetivo>
+					</accion>
+					<accion id="bt_g">
+						<feedback>feed_g1</feedback>
+						<link from="estado1" to="estado1"/>
+					</accion>
+				</acciones>
+				<objetivos>
+					<objetivo id="b" habilitado="0" />
+					<objetivo id="d" habilitado="1" value="false" />
+					<objetivo id="e" habilitado="1" value="false"/>
+					<objetivo id="g" habilitado="0" />
+				</objetivos>
+			</estado>
+			
+			<estado nodeType="2" nombre="estado3">
+				<acciones>
+					<accion id="bt_d">
+						<feedback>feed_d1</feedback>
+						<link from="estado3" to="estado3"/>
+					</accion>
+					<accion id="bt_e">
+						<feedback>feed_e1</feedback>
+						<link from="estado3" to="estado3"/>
+					</accion>	
+					<accion id="bt_f">
+						<feedback>feed_f0</feedback>
+						<link from="estado3" to="estado3"/>
+					</accion>	
+					<accion id="bt_g">
+						<feedback>feed_g0</feedback>
+						<link from="estado3" to="estado2"/>
+						<objetivo>g</objetivo>
+					</accion>	
+				</acciones>
+				<objetivos>
+					<objetivo id="d" habilitado="0" />
+					<objetivo id="e" habilitado="0" />
+					<objetivo id="g" habilitado="1" />
+				</objetivos>
+			</estado>
+			
+			<estado nodeType="3" nombre="estado4">
+				<link>estado5</link>
+				<requeridos>
+					<requerido>d</requerido>
+					<requerido>e</requerido>
+				</requeridos>
+				<acciones>
+					<accion id="bt_d">
+						<feedback>feed_d2</feedback>
+						<link from="estado2" to="estado2"/>
+						<objetivo id="d" habilitado="0" />
+					</accion>
+					<accion id="bt_e">
+						<feedback>feed_e2</feedback>
+						<link from="estado2" to="estado2"/>
+						<objetivo id="e" habilitado="0" />
+					</accion>
+				</acciones>
+			</estado>
+		
+			<estado nodeType="1" nombre="estado5">
+				<acciones>
+					<accion id="bt_a">
+						<feedback>feed_fin</feedback>
+					</accion>
+					<accion id="bt_b">
+						<feedback>feed_fin</feedback>
+					</accion>
+					<accion id="bt_c">
+						<feedback>feed_fin</feedback>
+					</accion>
+					<accion id="bt_d">
+						<feedback>feed_fin</feedback>
+					</accion>
+					<accion id="bt_e">
+						<feedback>feed_fin</feedback>
+					</accion>
+					<accion id="bt_f">
+						<feedback>feed_fin</feedback>
+					</accion>
+					<accion id="bt_g">
+						<feedback>feed_fin</feedback>
+					</accion>
+				</acciones>
+			</estado>
+						
+		</estados>
+	</fase1>
+	
+	<feedbacks>
+		<feedback id="feed_a0">Has pulsado el botón a, y esta solución, no es correcta aquí</feedback>
+
+		<feedback id="feed_b0">(botón b) Muy bien, continúa</feedback>
+		<feedback id="feed_b1">(botón b) no me pulses de nuevo ..</feedback>
+
+		<feedback id="feed_c0">(botón c), la cosa se complica. Has tomado un camino incorrecto</feedback>
+		<feedback id="feed_c1">(botón c), mejor comienza del principio</feedback>
+		
+
+		<feedback id="feed_d0">(botón d) Muy bien, esto es necesario</feedback>
+		<feedback id="feed_d1">Tal vez, tendrías que haberme pinchado antes, no crees??</feedback>
+		<feedback id="feed_d2">(botón d) Con una vez es suficiente</feedback>
+		<feedback id="feed_d3">(botón d), mejor comienza del principio</feedback>
+
+		<feedback id="feed_e0">(botón e) Muy bien, esto es necesario</feedback>
+		<feedback id="feed_e1">Tal vez, tendrías que haberme pinchado antes, no crees??</feedback>
+		<feedback id="feed_e2">(botón d) Con una vez es suficiente</feedback>
+		<feedback id="feed_e3">(botón e), mejor comienza del principio</feedback>
+		
+		<feedback id="feed_f0">De mal en peor XD</feedback>
+		<feedback id="feed_f1">(botón f), mejor comienza del principio</feedback>
+
+		<feedback id="feed_g0">Bien echo, ahora continuemos por el camino correcto</feedback>
+		<feedback id="feed_g1">(botón g), mejor comienza del principio</feedback>
+		
+		<feedback id="feed_fin">Se acabo el juego</feedback>
+		
+	</feedbacks>
+
+
+
+
+
+
+</fases>

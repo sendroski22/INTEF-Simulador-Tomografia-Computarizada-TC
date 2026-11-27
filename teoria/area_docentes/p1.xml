@@ -1,0 +1,608 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="instance7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En el modo <FONT COLOR="#384858"><B>normal</B></FONT>, que es el que aparece por defecto, tienes <FONT COLOR="#384858"><B>100</B></FONT> puntos. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>71,3725</pos>
+      <size>356,66</size>
+    </texto>
+    <texto id="instance9">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En el <FONT COLOR="#384858"><B>difícil</B></FONT> sólo empiezas con <FONT COLOR="#384858"><B>75</B></FONT>. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>71,3791</pos>
+      <size>356,45</size>
+    </texto>
+    <texto id="instance10">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">La dificultad establece el número de errores que pueden cometerse.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En el modo difícil hay que estar muy atento, y tener claro los procesos a seguir. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>43,3836</pos>
+      <size>386,131</size>
+    </texto>
+    <texto id="instance11">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En el panel de administración tienes una opción llamada <FONT COLOR="#384858"><B>&quot;Dificultad&quot;</B></FONT>. Si pinchas sobre ella, podrás establecer la dificultad que quieres para el simulador. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Hay tres niveles: <FONT COLOR="#384858"><B>Fácil, normal y difícil</B></FONT>. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">La diferencia entre ellos reside en la puntuación de <FONT COLOR="#384858"><B>PT y PI</B></FONT> con la que empiezas. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,3507</pos>
+      <size>740,152</size>
+    </texto>
+    <texto id="instance12">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0"> ¿Puedo configurar el simulador?:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,2811</pos>
+      <size>551,27</size>
+    </texto>
+    <texto id="instance13">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Definitivamente sí. Integrada en la simulación hay un <FONT COLOR="#384858"><B>acceso al panel de control del simulador</B></FONT>. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Desde este panel, puedes <FONT COLOR="#384858"><B>controlar los volantes sobre los que se puede trabajar</B></FONT>. Podrás seleccionar el grado de dificultad de la simulación e incluso podrás personalizar el estado de los pacientes. Desde este lugar también podrás acceder a una guía de cómo utilizar el simulador en las clases y cómo sacarle el máximo partido.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,2848</pos>
+      <size>355,303</size>
+    </texto>
+    <texto id="instance14">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">¿Cómo puedo controlar los volantes?:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,3151</pos>
+      <size>741,27</size>
+    </texto>
+    <texto id="instance15">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Una vez que estés en el panel de administración verás, que hay una opción llamada <FONT COLOR="#384858"><B>&quot;Configurar volantes&quot;</B></FONT>. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Si pinchas sobre ella podrás seleccionar <FONT COLOR="#384858"><B>que volantes quieres que permanezcan activos</B></FONT>, y cuales quieres que estén desactivados durante la sesión. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Si por ejemplo quieres que solo haya un volante disponible, tendrás que desactivar el resto.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>399,3188</pos>
+      <size>385,281</size>
+    </texto>
+    <texto id="instance16">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En el modo <FONT COLOR="#384858"><B>fácil</B></FONT> comienzas con <FONT COLOR="#384858"><B>150</B></FONT> puntos en ambos valores. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>71,3659</pos>
+      <size>356,66</size>
+    </texto>
+    <texto id="instance19">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">¿Puedo consultar las sesiones de usuarios?:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,3968</pos>
+      <size>739,27</size>
+    </texto>
+    <texto id="instance20">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Uno de los objetivos clave de este simulador es que puedas <FONT COLOR="#384858"><B>consultar las distintas sesiones de los alumnos y los informes finales</B></FONT> que se crean cuando terminan las simulaciones. De este modo podrás saber en que han fallado, que conocimientos no controlan… todo ello para que puedas repasarlo en clase e incidir sobre estos aspectos en tus explicaciones.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>425,4005</pos>
+      <size>359,346</size>
+    </texto>
+    <texto id="instance23">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">¿Puedo seleccionar el grado de dificultad del simulador?</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,3470</pos>
+      <size>739,27</size>
+    </texto>
+    <texto id="instance26">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Destinatarios:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,352</pos>
+      <size>551,27</size>
+    </texto>
+    <texto id="instance27">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Alumnos que cursan Ciclo Formativo de grado superior de la familia de Sanidad: Imagen para el Diagnostico. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Concretamente el segundo curso y en general programas de formación continuada: Cursos de actualización del conocimiento.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,389</pos>
+      <size>727,131</size>
+    </texto>
+    <texto id="instance33">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Temporización del simulador:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>42,2429</pos>
+      <size>551,27</size>
+    </texto>
+    <texto id="instance34">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">El <FONT COLOR="#384858"><B>tiempo de simulación para la resolución de un caso</B></FONT> es de, aproximadamente, <FONT COLOR="#384858"><B>30 minutos</B></FONT>.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>78,2466</pos>
+      <size>695,66</size>
+    </texto>
+    <texto id="instance35">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">El tiempo de <FONT COLOR="#384858"><B>simulación total</B></FONT>, es decir, para la realización de todos los casos propuestos es de, aproximadamente, <FONT COLOR="#384858"><B>30 horas.</B></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>78,2532</pos>
+      <size>695,66</size>
+    </texto>
+    <texto id="instance36">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">El tiempo estimado para la <FONT COLOR="#384858"><B>consulta de los apartados teóricos</B></FONT> (glosario, teoría y conceptos auxiliares) es de, aproximadamente, <FONT COLOR="#384858"><B>20 horas.</B></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>78,2598</pos>
+      <size>695,66</size>
+    </texto>
+    <texto id="instance39">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Cómo empiezo:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>42,2664</pos>
+      <size>732,27</size>
+    </texto>
+    <texto id="instance40">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Primero debes familiarizarte con el simulador. <FONT COLOR="#384858"><B>Pruébalo</B></FONT> y disfruta del mundo que te ofrece. Cuando ya tengas claro cómo funciona, prueba a <FONT COLOR="#384858"><B>cambiar las distintas configuraciones desde el panel de administración</B></FONT> y mira cómo afectan a la sesión. ¿Ya lo has hecho? Es el momento de presentar el simulador a tus alumnos.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,2701</pos>
+      <size>733,109</size>
+    </texto>
+    <texto id="instance41">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Identificar la finalidad y las características de los diferentes componentes de los equipos de TC.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,556</pos>
+      <size>706,66</size>
+    </texto>
+    <texto id="instance42">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Determinar la planificación del estudio y conocer los valores de los parámetros de trabajo de cada protocolo de TC.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,622</pos>
+      <size>355,88</size>
+    </texto>
+    <texto id="instance43">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Manejar los equipos de TC siguiendo los protocolos establecidos.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,710</pos>
+      <size>356,66</size>
+    </texto>
+    <texto id="instance44">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Objetivos generales de la ficha de diseño instructivo: </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>41,520</pos>
+      <size>729,27</size>
+    </texto>
+    <texto id="instance45">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"><B>De carácter conceptual (declarativos):</B></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,1076</pos>
+      <size>707,45</size>
+    </texto>
+    <texto id="instance46">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Objetivos especificos de la ficha de diseño instructivo: </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>41,1040</pos>
+      <size>729,27</size>
+    </texto>
+    <texto id="instance47">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Conocer los protocolos de adquisición de la imagen con equipos de TC: preparación previa del paciente, administración del contraste (si es necesario y bajo la aprobación del radiólogo), instrumentación/ accesorios de exploración, posición del paciente, tiempo de espera, adquisición de imágenes, procesados de las imágenes, visualización y presentación de las imágenes y archivo del estudio.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,1122</pos>
+      <size>345,260</size>
+    </texto>
+    <texto id="instance50">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"><B>De carácter procedimental:</B></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,1382</pos>
+      <size>707,45</size>
+    </texto>
+    <texto id="instance51">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Preparar el material y equipos de TC.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>84,1427</pos>
+      <size>345,45</size>
+    </texto>
+    <texto id="instance52">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Preparar y administrar el contraste.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>84,1472</pos>
+      <size>345,45</size>
+    </texto>
+    <texto id="instance53">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Preparar al paciente para la exploración.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,1517</pos>
+      <size>344,45</size>
+    </texto>
+    <texto id="instance54">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Obtener las imágenes.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,1562</pos>
+      <size>346,45</size>
+    </texto>
+    <texto id="instance56">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"><B>De carácter actitudinal:</B></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,1763</pos>
+      <size>707,45</size>
+    </texto>
+    <texto id="instance57">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Interesarse por el conocimiento de los instrumentos.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>84,1808</pos>
+      <size>345,66</size>
+    </texto>
+    <texto id="instance58">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Valorar la importancia que tienen los equipos en el momento de obtener una imagen médica correcta y la trascendencia de esto para el diagnostico.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>84,1874</pos>
+      <size>345,109</size>
+    </texto>
+    <texto id="instance60">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Valorar el estudio.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,1607</pos>
+      <size>346,45</size>
+    </texto>
+    <texto id="instance61">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Conocer, preparar y administrar los tipos de contraste radiológico (orales y endovenosos) y las pautas de actuación delante de posibles factores adversos que puede producir nuestro organismo.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,776</pos>
+      <size>355,131</size>
+    </texto>
+    <texto id="instance62">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Mostrar responsabilidad al manejar los equipos de TC.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,1983</pos>
+      <size>344,66</size>
+    </texto>
+    <texto id="instance63">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Optimizar el trabajo, ser eficaces en la preparación de las instalaciones y los equipos así como en la realización de las técnicas siguiendo los procedimientos establecidos y las normas de radioprotección.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,2049</pos>
+      <size>696,88</size>
+    </texto>
+    <texto id="instance64">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Tomar consciencia de la importancia de seguir pautas que garanticen la calidad del procedimiento.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,2137</pos>
+      <size>696,66</size>
+    </texto>
+    <texto id="instance65">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Tener constancia en la comprobación de la calidad.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,2203</pos>
+      <size>696,45</size>
+    </texto>
+    <texto id="instance66">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Responsabilizarse en la corrección de los errores.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,2248</pos>
+      <size>696,45</size>
+    </texto>
+    <texto id="instance67">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Tener capacidad para solucionar problemas durante el proceso.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,2294</pos>
+      <size>696,45</size>
+    </texto>
+    <texto id="instance68">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Mostrar responsabilidad en el ámbito de tus competencias profesionales.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,2339</pos>
+      <size>696,45</size>
+    </texto>
+    <texto id="instance69">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Mostrar seguridad en la ejecución de tu actividad profesional.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,2384</pos>
+      <size>696,45</size>
+    </texto>
+    <texto id="instance97">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Obtener registros gráficos diversos mediante la realización de pruebas con equipos de TC para su posterior estudio clínico, cumpliendo las normas de seguridad y radioprotección vigentes en los aspectos relativos a personas, equipos e instalaciones.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,907</pos>
+      <size>707,88</size>
+    </texto>
+    <texto id="instance98">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Procesar la imagen asegurando la calidad de los registros.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,995</pos>
+      <size>708,45</size>
+    </texto>
+    <texto id="instance101">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Realizar el procesado de imagen (en el caso que el estudio lo requiera).</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,1652</pos>
+      <size>346,66</size>
+    </texto>
+    <texto id="instance102">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Registrar la exploración.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>85,1718</pos>
+      <size>346,45</size>
+    </texto>
+    <texto id="instance134">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Georgia" SIZE="20" COLOR="#B1D5F8" LETTERSPACING="0" KERNING="0"> ¿Cómo puedo sacarle el máximo provecho al simulador con mis alumnos?</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>80,11</pos>
+      <size>626,76</size>
+    </texto>
+    <texto id="instance135">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Objetivos generales de la ficha de diseño instructivo</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>90,130</pos>
+      <size>415,19</size>
+    </texto>
+    <texto id="instance136">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Objetivos espacíficos de la ficha de diseño instructivo</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>90,152</pos>
+      <size>374,19</size>
+    </texto>
+    <texto id="instance137">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Temporización del simulador</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>90,175</pos>
+      <size>372,19</size>
+    </texto>
+    <texto id="instance138">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">¿Cómo empiezo?</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>90,195</pos>
+      <size>354,19</size>
+    </texto>
+    <texto id="instance139">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">¿Puedo configurar el simulador?</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>90,216</pos>
+      <size>377,19</size>
+    </texto>
+    <texto id="instance140">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">¿Cómo puedo controlar los volantes?</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>90,236</pos>
+      <size>453,19</size>
+    </texto>
+    <texto id="instance141">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">¿Puedo seleccionar el grado de dificultad del simulador?</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>90,256</pos>
+      <size>374,19</size>
+    </texto>
+    <texto id="instance142">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">¿Puedo consultar las sesiones de usuarios?</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>90,277</pos>
+      <size>375,19</size>
+    </texto>
+    <texto id="instance143">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Destinatarios</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>90,110</pos>
+      <size>284,19</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c18">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>18,2803</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c19">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>18,3144</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c21">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>53,3667</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c22">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>53,3733</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c23">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>53,3799</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c24">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>18,3960</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c20">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>18,3462</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>18,344</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c13">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>17,2421</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c16">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>62,2604</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c15">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>62,2538</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c14">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>62,2472</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c17">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>17,2657</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="ia">
+      <ruta>teoria/area_docentes/img/ia.jpg</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>447,641</pos>
+      <size>335,228</size>
+    </imagen>
+    <imagen id="ib">
+      <ruta>teoria/area_docentes/img/ib.jpg</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>447,1121</pos>
+      <size>335,228</size>
+    </imagen>
+    <imagen id="ic">
+      <ruta>teoria/area_docentes/img/ic.jpg</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>447,1427</pos>
+      <size>335,228</size>
+    </imagen>
+    <imagen id="id">
+      <ruta>teoria/area_docentes/img/id.jpg</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>447,1809</pos>
+      <size>335,228</size>
+    </imagen>
+    <imagen id="cc1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>16,512</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="cc2">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>59,562</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="cc10">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>59,1082</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="cc11">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1130</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc3">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>59,629</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="cc4">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>59,715</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="cc9">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>16,1032</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="cc19">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>59,1388</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="cc20">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1435</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc21">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1480</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc22">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1525</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc23">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1570</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc31">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>59,1769</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="cc32">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1816</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc33">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1882</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc24">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1615</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc5">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>59,780</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="cc34">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1991</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc35">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,2058</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc36">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,2146</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc37">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,2212</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc38">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,2256</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc39">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,2302</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc40">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,2347</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc41">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,2392</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc6">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>59,912</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="cc7">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>59,999</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="cc25">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1660</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="cc26">
+      <ruta>teoria/img/cuad_allo.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>73,1726</pos>
+      <size>9,9</size>
+    </imagen>
+    <imagen id="i1">
+      <ruta>teoria/area_docentes/img/3_cabecera_mc.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>14,1</pos>
+      <size>770,325</size>
+    </imagen>
+    <imagen id="i3">
+      <ruta>teoria/area_docentes/img/8_imagen.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>420,2847</pos>
+      <size>334,227</size>
+    </imagen>
+    <imagen id="i6">
+      <ruta>teoria/area_docentes/img/21_area_docentes.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>43,4005</pos>
+      <size>364,313</size>
+    </imagen>
+    <imagen id="i4">
+      <ruta>teoria/area_docentes/img/18_area_docentes.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>45,3188</pos>
+      <size>335,228</size>
+    </imagen>
+    <imagen id="i5">
+      <ruta>teoria/area_docentes/img/11_imagen.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>451,3659</pos>
+      <size>335,251</size>
+    </imagen>
+  </imagenes>
+</text_layout>

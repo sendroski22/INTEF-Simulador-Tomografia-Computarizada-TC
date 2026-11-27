@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recursos>
+	<externalresources></externalresources>
+	<config>
+		<actores_locucion>
+			<actor id="0">narrador</actor>
+			<actor id="1">enfermera</actor>
+		</actores_locucion>
+		<emociones>
+			<emocion id="0">normal</emocion>
+			<emocion id="1">alegre</emocion>
+			<emocion id="2">triste</emocion>
+		</emociones>
+	</config>
+	<textos>
+		<texto id="titulo">Teoría guiada</texto>
+		<texto id="imprimir">Imprimir</texto>
+		<texto id="salir">Volver</texto>
+		
+		
+		<datos>
+			<textos>
+				<texto id="0"><![CDATA[]]></texto>
+				<texto id="1"><![CDATA[Elementos de un equipo de TC]]></texto>
+				<texto id="2"><![CDATA[Preparación de equipo de TC]]></texto>
+				<texto id="2.1"><![CDATA[Preparación y administración del contraste.]]></texto>
+				<texto id="2.2"><![CDATA[Preparación del paciente para la exploración.]]></texto>
+				<texto id="2.3"><![CDATA[Obtención de imágenes.]]></texto>
+				<texto id="2.4"><![CDATA[Valoración del estudio.]]></texto>
+				<texto id="2.5"><![CDATA[Realización del procesado de imágenes.]]></texto>
+				<texto id="2.6"><![CDATA[Registro de la exploración.]]></texto>
+				<texto id="2.7"><![CDATA[Introducción a las bases anatomofisiológicas.]]></texto>
+				<texto id="2.8"><![CDATA[Bases tecnológicas: equipos, imagen digital y software.]]></texto>
+				<texto id="2.9"><![CDATA[Tomografía computarizada: técnicas de exploración y protocolos.]]></texto>
+				<texto id="2.10"><![CDATA[Control de calidad en TC.]]></texto>
+				<texto id="2.11"><![CDATA[Parámetros de estudio.]]></texto>
+				<texto id="2.12"><![CDATA[Bibliografía.]]></texto>
+			</textos>
+			<contenido idcamino="0" src="html/teoria_guiada/index.html">
+					<contenido idcamino="1" src="teoria/teoria_guiada/p1.xml" />
+					<contenido idcamino="2" src="teoria/teoria_guiada/p2.xml">
+						<contenido idcamino="2.1" src="teoria/teoria_guiada/p2_1.xml" />
+						<contenido idcamino="2.2" src="teoria/teoria_guiada/p2_2.xml" />
+						<contenido idcamino="2.3" src="teoria/teoria_guiada/p2_3.xml" />
+						<contenido idcamino="2.4" src="teoria/teoria_guiada/p2_4.xml" />
+						<contenido idcamino="2.5" src="teoria/teoria_guiada/p2_5.xml" />
+						<contenido idcamino="2.6" src="teoria/teoria_guiada/p2_6.xml" />
+						<contenido idcamino="2.7" src="teoria/teoria_guiada/p2_7.xml" />
+						<contenido idcamino="2.8" src="teoria/teoria_guiada/p2_8.xml" />
+						<contenido idcamino="2.9" src="teoria/teoria_guiada/p2_9.xml" />
+						<contenido idcamino="2.10" src="teoria/teoria_guiada/p2_10.xml" />
+						<contenido idcamino="2.11" src="teoria/teoria_guiada/p2_11.xml" />
+						<contenido idcamino="2.12" src="teoria/teoria_guiada/bibliografia.xml" />
+					</contenido>
+			</contenido>
+		</datos>
+	</textos>
+	<audios>
+	</audios>
+	<peliculas></peliculas>
+	<videos></videos>
+	<imagenes></imagenes>
+</recursos>

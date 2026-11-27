@@ -1,0 +1,87 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Comprobación de datos:<FONT COLOR="#333333"> confirmar nombre y apellidos del paciente y su correspondencia con los incluidos en el volante o solicitud.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>32,47</pos>
+      <size>734,66</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Consentimiento de contraste:<FONT COLOR="#333333"> solicitar el consentimiento informado en caso de uso de contrastes.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Cuestionario de control:<FONT COLOR="#333333"> realizar un cuestionario acerca de enfermedades de interés, alergias, consumo de fármacos o posibilidades de embarazo. Nunca debe realizarse un estudio sin la confirmación expresa de un facultativo en la paciente fértil si tiene una duda mínima sobre su estado de gestación. </FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>424,114</pos>
+      <size>344,281</size>
+    </texto>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Preparación del paciente para la exploración:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>32,16</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t4">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Vestimenta del paciente:<FONT COLOR="#333333"> el paciente tendrá acceso a una habitación especial, donde se desnudará y depositará su ropa o pertenencias en una percha o armario reservado para ello. Se colocará una bata o pijama apropiado, cómodo y fácil de colocar por pacientes con ciertas limitaciones, dejando libres los brazos para un rápido acceso a vías periféricas. Si el paciente tiene dificultades con la movilidad será ayudado a cambiarse por un familiar o celador asignado, el cual abandonará la cabina antes del inicio del estudio. La sala de vestuario debe estar blindada en la pared adyacente a la sala de TC.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>32,396</pos>
+      <size>734,195</size>
+    </texto>
+    <texto id="t5">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Movilidad del paciente:<FONT COLOR="#333333"> si es necesario se introducirá al paciente en silla de ruedas o camilla especial hasta la mesa del equipo de TC por parte del personal sanitario competente.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En el caso de niños o pacientes con cierto déficit psíquico se permitirá, excepcionalmente, el acceso de un familiar a la sala de TC hasta el inicio del estudio para asegurarnos de que el paciente permanece con la mínima ansiedad ante un sitio ajeno con personal</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>32,590</pos>
+      <size>344,303</size>
+    </texto>
+    <texto id="t6">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">extraño a su alrededor. En el caso de niños, si no se emplea sedación para la exploración, su tutor podrá permanecer en sala durante el estudio bajo su propia responsabilidad y cubierto con mandiles plomados específicamente diseñados. No obstante debe limitarse el tiempo de espera de los acompañantes en el área del TC por zonas potencialmente expuestas a las radiaciones ionizantes a pesar del blindaje. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>32,866</pos>
+      <size>734,131</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Control de metales:<FONT COLOR="#333333"> <FONT COLOR="#384858"><B>se quitará todo elemento metálico</B></FONT> que pueda interferir con la adquisición de imágenes.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Colocación del paciente: <FONT COLOR="#333333">una vez se coloque al paciente sobre la mesa de exploración, en la posición concreta (en función del tipo de protocolo), debemos asegurarnos que <FONT COLOR="#384858"><B>nadie podrá acceder a la sala de TC de forma accidental.</B></FONT> </FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">El técnico y /o la enfermera asignados colocarán la vía periférica y dispondrán la</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"> </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>424,998</pos>
+      <size>344,303</size>
+    </texto>
+    <texto id="t8">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">bomba de infusión acoplada a la vía mediante un sistema de suero. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Es extremadamente importante purgar los sistemas antes de iniciar la instrucción de cualquier sustancia por vía endovenosa, tanto por el riesgo de embolismo aéreo como por la posible aparición de artefactos intravasculares que lleven a la interpretación errónea de las imágenes adquiridas. Se colocarán aquellos dispositivos necesarios en función del estado del paciente necesarios para el control de sus constantes vitales (pulsiosímetro, electrocardiograma, etc.). </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Si el paciente está agitado o no es capaz de mantener una postura concreta y precisa para el estudio, se pueden emplear sacos o tiras de tela para fijarle en una posición determinada.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>32,1276</pos>
+      <size>734,281</size>
+    </texto>
+    <texto id="t9">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Ingreso a la cabina de control:<FONT COLOR="#333333"> el técnico se retirará tras una ventana de observación desde la que podrá controlar el software, la bomba, la camilla y observar de forma simultánea los movimientos y el estado del paciente, además de las imágenes adquiridas en tiempo real.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Control del escáner:<FONT COLOR="#333333"> una vez colocado el paciente en la posición deseada debe comprobar que no hay elementos anatómicos ni impedimento alguno para </FONT></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>424,1557</pos>
+      <size>344,281</size>
+    </texto>
+    <texto id="t10">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0">el avance del gantry o aro en torno al paciente. Debe avanzarse la mesa de exploración hasta situar el área anatómica del paciente a estudiar centrada en el gantry. Se debe diafragmar o colimar el haz del gantry.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0">Uso de intercomunicadores: mediante un dispositivo de altavoces, el técnico explicará al paciente sobre la necesidad de permanecer inmóvil durante el estudio y no tomar aire o respirar muy suavemente durante los segundos que dure el proceso. Asimismo, se le advertirá de los síntomas que deben alarmarle y debe notificar inmediatamente (dolor, dificultad respiratoria, dolor torácico, etc.). </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0">Utilización del software para TC: se ajustará, si no están predefinidos por el fabricante en un protocolo concreto, los parámetros de exposición. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0">Se realiza una adquisición muy básica inicial del área a estudiar, también llamada <B>localizador o topograma</B>. Sobre esa imagen escaneada, similar a una radiografía convencional (en el eje sagital, axial o coronal, según protocolo), se determinarán las <B>áreas de interés o ROI </B>sobre las que se realizará la verdadera adquisición de imágenes mediante cortes anatómicos. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0">En función de la velocidad predeterminada y grosor de corte, la mesa de exploración se desplazará bajo el gantry a una velocidad prefijada. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0">Se obtendrán unas imágenes sectoriales concretas del área escaneada. Una vez completado el estudio básico inicial del protocolo o primera hélice, pueden precisarse nuevos estudios de la misma área, añadiendo contraste intravenoso, oral o rectal, de otras áreas o regiones anatómicas o ampliando ROI en el área inicial. Cada uno de estos nuevos escaneos corporales se denomina <B>hélice</B>. Así, cada protocolo puede constar de 1 ó más hélices, constituidas a su vez por múltiples secciones o cortes anatómicos. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0">La duración del estudio o escaneo se denomina <B>tiempo de adquisición</B>, y el tiempo desde que se inicia la administración de contraste hasta que se inicia el disparo del equipo, se conoce como <B>tiempo de retardo. </B></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Complicaciones durante la exploración:<FONT COLOR="#384858"> si durante el estudio se advierte o el paciente manifiesta malestar, debe detenerse el estudio, comprobar el problema, calmar al paciente y comprobar también la gravedad de la situación, actuando en función de la misma. Si hay cualquier duda acerca de la integridad del paciente debe avisarse al médico responsable, enfermera o intensivista asignado a la sala en caso de complicaciones graves.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"> </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>32,1837</pos>
+      <size>734,861</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="i1">
+      <ruta>teoria/teoria_guiada/img/maq2_04.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>32,114</pos>
+      <size>377,278</size>
+    </imagen>
+    <imagen id="i2">
+      <ruta>teoria/teoria_guiada/img/maq2_05.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>391,590</pos>
+      <size>377,278</size>
+    </imagen>
+    <imagen id="i3">
+      <ruta>teoria/teoria_guiada/img/maq2_06.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>31,998</pos>
+      <size>377,278</size>
+    </imagen>
+    <imagen id="i4">
+      <ruta>teoria/teoria_guiada/img/maq2_07.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>29,1557</pos>
+      <size>377,278</size>
+    </imagen>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>6,8</pos>
+      <size>28,30</size>
+    </imagen>
+  </imagenes>
+</text_layout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fases>
+	<fase1>
+		<estados>
+			<estado nodeType="0" nombre="INICIO">
+				<acciones>
+					<accion id="accion1">
+						<feedback>feed_accion1</feedback>
+						<link from="INICIO" to="EVALUAR_1" />
+					</accion>
+				</acciones>
+			</estado>
+			<estado nodeType="4" nombre="EVALUAR_1">
+				<opcion>
+					<clausula>
+						<variable id="var1" type="MAYOR" valor="5" />
+					</clausula>
+					<tareas></tareas>
+					<enlace from="EVALUAR_1" to="EVALUAR_2" />
+				</opcion>
+				<opcion>
+					<clausula>
+						<variable id="var1" type="IGUAL" valor="0" />
+					</clausula>
+					<tareas></tareas>
+					<enlace from="EVALUAR_1" to="FALLA_1" />
+				</opcion>
+			</estado>
+			
+			<estado nodeType="4" nombre="EVALUAR_2">
+				<opcion>
+					<clausula>
+						<variable id="var1" type="MENOR" valor="10" />
+					</clausula>
+					<tareas></tareas>
+					<enlace from="EVALUAR_2" to="FIN" />
+				</opcion>
+				<opcion>
+					<clausula>
+						<variable id="var1" type="MAYOR" valor="10" />
+					</clausula>
+					<tareas></tareas>
+					<enlace from="EVALUAR_1" to="FALLA_2" />
+				</opcion>
+			</estado>
+			<estado nodeType="2" nombre="FALLA_1">
+				<acciones />
+			</estado>
+			<estado nodeType="2" nombre="FALLA_2">
+				<acciones />
+			</estado>
+			<estado nodeType="1" nombre="FIN">
+				<acciones />
+			</estado>
+		</estados>
+	</fase1>
+	<feedbacks>
+		<feedback id="feed_accion1">Pasar al estado de clausula</feedback>
+	</feedbacks>
+</fases>

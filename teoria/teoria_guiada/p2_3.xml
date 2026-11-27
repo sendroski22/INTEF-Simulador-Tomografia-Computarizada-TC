@@ -1,0 +1,50 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0">El aro del gantry dispone de un conjunto de <B>tubos de rayos X giratorios</B> que emiten radiaciones en torno al paciente a una velocidad de giro determinada. El aro dispone de un <B>colimador </B>que centra la radiación emitida por el tubo de rayos X y una serie de múltiples detectores (en mayor o menor número según el fabricante y la calidad del aparato).</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"> </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,47</pos>
+      <size>730,131</size>
+    </texto>
+    <texto id="t4">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Los detectores registrarán la radiación remanente y transformarán la señal recogida en una escala de grises en función de su intensidad. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Mediante un conversor analógico o digital se transformará cada unidad de volumen escaneado o vóxel, en un <FONT COLOR="#384858"><B>píxel o imagen bidimensional.</B></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">La imagen de TC está compuesta por múltiples píxeles en función del grado de atenuación del tejido representado.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Mediante un cálculo matemático, el software del equipo de TC analiza el valor del grado de atenuación del tejido escaneado y lo transforma en una escala numérica ya estandarizada conocida como números TC o, unidades <FONT COLOR="#384858"><B>Hounsfield (UH). </B></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Se ha establecido que el valor del agua es 0 UH, hueso entre +1000 UH y el aire -1000 UH.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,786</pos>
+      <size>349,560</size>
+    </texto>
+    <texto id="t5">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">El resto de estructuras anatómicas aportarán en la imagen un valor en UH variable en función de su composición en agua, grasa, aire. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En función del área u órgano a estudiar interesará ajustar el contraste de la escala de grises de la imagen en mayor o menor medida. Eso es lo que se conoce como <FONT COLOR="#384858"><B>ajustar la ventana</B></FONT>. Se mejorará así la visualización de estructuras concretas compuestas por aire (ventana de pulmón), hueso (ventana ósea) o grasa-músculo (ventana de partes blandas, cerebro, parénquima, etcétera). </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Se ajustará el brillo de la imagen o número TC medio o central de la imagen mediante un valor denominado <FONT COLOR="#384858"><B>nivel de ventana (NV). </B></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Realización de reconstrucciones: mediante un software acoplado, el equipo de TC puede extrapolar puntos anatómicos intermedios entre los vóxeles escaneados, con un límite preestablecido por el sistema, de modo que ante unas imágenes de un grosor de corte concreto pueden crearse otras imágenes virtuales correspondientes a un grosor de corte menor. De esta manera pueden estudiarse áreas concretas con un detalle mayor sin precisar la administración de más radiación en un nuevo escaneo. La calidad de la imagen será inferior a la obtenida mediante un escaneo real con menor grosor de corte, pero puede ser suficiente para interpretar imágenes sin incrementar la dosis de radicación administrada al paciente. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">De la misma forma pueden realizarse reconstrucciones tridimensionales de órganos (hombro, cadera) y trabajar la imagen eliminando aquellos elementos no deseados o que obstaculicen la visión de otros, o potenciando la presencia de otros incluso reemplazando la escala de color de grises por otra en azules, rojos, sepias para el estudio de vasos, huesos, etc.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>36,1346</pos>
+      <size>732,625</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Mediante la combinación de velocidad de giro del tubo de rayos x, milímetros de avance del gantry y deslizamiento de la mesa, se obtienen múltiples imágenes del área anatómica escaneada. Las imágenes son <FONT COLOR="#384858"><B>sectoriales en los diferentes planos: axial, sagital o coronal. </B></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Los tejidos al ser atravesados por la radiación incidente atenuarán el haz de rayos X en mayor o menor medida en función de sus componentes biológicos. Así las estructuras metálicas o el hueso atenúan en gran medida la radiación incidental mientras que otros tejidos como el aire, prácticamente, no lo hacen.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"> </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,546</pos>
+      <size>730,238</size>
+    </texto>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Obtención de imágenes:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,16</pos>
+      <size>551,31</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="i2">
+      <ruta>teoria/teoria_guiada/img/maq2_08.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>392,786</pos>
+      <size>385,501</size>
+    </imagen>
+    <imagen id="i1">
+      <ruta>teoria/teoria_guiada/img/maq2_09.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>40,179</pos>
+      <size>726,368</size>
+    </imagen>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>11,8</pos>
+      <size>28,30</size>
+    </imagen>
+  </imagenes>
+</text_layout>

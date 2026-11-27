@@ -1,0 +1,29 @@
+<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">¿Puedo personalizar a los pacientes? </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,17</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Sí. Con la opción <FONT COLOR="#384858"><B>&quot;Nerviosismo del paciente&quot;</B></FONT> puedes definir el estado con el que entran los pacientes en la sala. Por defecto el estado de nerviosismo inicial del paciente es aleatorio. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Utilizando esta opción <FONT COLOR="#384858"><B>eliminas la aleatoriedad y fijas un estado para los pacientes</B> </FONT>que entren en la sala. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Si quieres que las cosas sean un poco más difíciles, coloca el máximo grado de nerviosismo y todo se volverá un poco más complicado.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,48</pos>
+      <size>393,303</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,11</pos>
+      <size>30,16</size>
+    </imagen>
+    <imagen id="i1">
+      <ruta>teoria/area_docentes/img/12_imagen.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>450,48</pos>
+      <size>335,251</size>
+    </imagen>
+  </imagenes>
+</text_layout>

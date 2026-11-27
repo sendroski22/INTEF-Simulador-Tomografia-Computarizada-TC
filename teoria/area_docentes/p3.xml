@@ -1,0 +1,168 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Georgia" SIZE="32" COLOR="#B1D5F8" LETTERSPACING="0" KERNING="0">Las siguientes sesiones.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>81,48</pos>
+      <size>440,53</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="16" COLOR="#D2FEB4" LETTERSPACING="0" KERNING="0">Ahora es el momento de que tú tomes las riendas y decidas qué es lo que tus alumnos pueden realizar. Nosotros te recomendamos el siguiente proceso:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>93,89</pos>
+      <size>671,58</size>
+    </texto>
+    <texto id="t4">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Aprendiendo los volantes.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Tomando sus decisiones.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Un poco más difícil.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Algo que no esperan.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Un examen final.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>111,152</pos>
+      <size>223,120</size>
+    </texto>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Área docentes</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>81,32</pos>
+      <size>666,19</size>
+    </texto>
+    <texto id="t5">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Aprendiendo los volantes</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,288</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t6">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Las siguientes sesiones van a orientarse a <FONT COLOR="#384858"><B>trabajar en los diferentes protocolos.</B></FONT> Es importante que reserves un volante a lo largo de las distintas etapas, que será el que realicen en el examen. Este volante mantenlo siempre inactivo en todas las sesiones.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Para cada uno de los otros protocolos debes realizar una sesión. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Lo primero es <FONT COLOR="#384858"><B>desactivar todos los volantes</B></FONT>, menos el que está referido al protocolo que </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,319</pos>
+      <size>393,260</size>
+    </texto>
+    <texto id="t8">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Tomando sus decisiones</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,898</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t14">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Algo que no esperan</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>46,1906</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t15">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En este momento tus alumnos creerán que ya conocen el simulador y que han descubierto todo lo que les podía ofrecer. Nada más lejos de la verdad.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Activa para las tres próximas sesiones <FONT COLOR="#384858"><B>los eventos aleatorios de la radio</B></FONT> situada en la sala de descanso. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Una vez que lo hayas hecho, pídeles a todos que enciendan la radio.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,1938</pos>
+      <size>394,260</size>
+    </texto>
+    <texto id="t9">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Es el momento de que tus alumnos tengan libertad para elegir. Las tres siguientes sesiones deberían tener <FONT COLOR="#384858"><B>activos todos los volantes</B></FONT>, a excepción del volante referido al examen. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Ahora pueden elegir cuál realizar y al finalizar los mismos revisa sus puntuaciones. Repasa con cada alumno sus informes al terminar el proceso y refuerza aquellos puntos en los que hayan fallado. Estas sesiones están pensadas para que ellos trabajen solos, se enfrenten a los problemas del simulador y disfruten descubriendo y aprendiendo al mismo tiempo.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Tu trabajo es ayudarles en el proceso y vigilar para que saquen todo el provecho al simulador.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,928</pos>
+      <size>393,388</size>
+    </texto>
+    <texto id="t10">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Un poco más difícil</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,1335</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t11">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">No todo va a ser fácil en esta vida. Es el momento de que introduzcas un poco de <FONT COLOR="#384858"><B>dificultad en la sesiones</B></FONT>.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Tus alumnos ya están preparados si han seguido todos los pasos anteriores y entenderán lo que viene a continuación cómo un reto. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,1366</pos>
+      <size>740,131</size>
+    </texto>
+    <texto id="t12">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Las dos próximas sesiones van a ser más duras. Para la primera, configura desde el panel de administración la<B> </B><FONT COLOR="#384858"><B>dificultad del simulador en difícil</B></FONT>. Esto debería ponerlos en ciertos apuros en las siguientes sesiones, y hará que afinen sus elecciones hasta no cometer casi fallos.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Para la segunda sesión configura el estado de los pacientes en el panel de administración y haz que todos ellos tengan el <FONT COLOR="#384858"><B>nivel de nerviosismo al máximo</B></FONT> al entrar en la sala de TAC.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>392,1497</pos>
+      <size>392,303</size>
+    </texto>
+    <texto id="t17">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Un examen final</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>46,2307</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t19">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Explícales que la tomografía que van a realizar es nueva, y que quieres comprobar cómo han aprovechado el tiempo y todos los conocimientos. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Cuando terminen evalúa <FONT COLOR="#384858"><B>sus resultados y repasa con ellos todos los errores que hayan tenido.</B></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>392,2492</pos>
+      <size>394,195</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">van a realizar. Una vez preparada la configuración, explícales un poco la situación e intenta meterles en ambiente. Tras esta breve introducción, pídeles a tus alumnos que hagan <FONT COLOR="#384858"><B>clic sobre los volantes del escritorio</B></FONT> situado en la sala de descanso y escojan el único volante disponible. Ahora déjales trabajar en el caso y ve resolviendo cualquier duda que tengan, ayudándoles también con los conocimientos y conceptos. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Cuando hayan terminado el caso, <FONT COLOR="#384858"><B>revisa sus informes y repasa con ellos</B><FONT COLOR="#333333"><B> </B>todo lo que ha ocurrido, así como los fallos que han ido cometiendo.</FONT></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Es importante que se haga una puesta en común de los mismos, y de este modo, toda la clase entienda cómo pueden evitarse los problemas y qué es lo que no deben hacer nunca.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Tras ello, permíteles que repasen en el simulador aquellas partes en las que hayan fallado.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,575</pos>
+      <size>746,303</size>
+    </texto>
+    <texto id="t13">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">La dificultad puede ser bastante alta si haces esto. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Una vez que tengan superada esta barrera es el momento de dar otro pequeño salto.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,1800</pos>
+      <size>741,88</size>
+    </texto>
+    <texto id="t16">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Ante su sorpresa comenzarán a activarse los eventos a modo de noticias.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Ayúdales a irlos resolviendo y disfruta de su sorpresa.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,2198</pos>
+      <size>741,88</size>
+    </texto>
+    <texto id="t18">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">La sorpresa es <FONT COLOR="#384858"><B>un pequeño examen</B></FONT>. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Antes de empezar desactiva todos los volantes en el administrador, menos el que habías reservado para el examen. Tras ello ponte bastante serio e introdúceles en una situación real. Hazte pasar por el médico y explícales las circunstancias como si fuera una historia, para finalizar pidiéndoles que realicen<B> </B><FONT COLOR="#384858"><B>un determinado volante. </B></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,2340</pos>
+      <size>741,152</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/area_docentes/img/3presentacionapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>15,0</pos>
+      <size>770,259</size>
+    </imagen>
+    <imagen id="c2">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,281</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="c4">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,891</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="c5">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,1328</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="c7">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,1900</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="c6">
+      <ruta>teoria/area_docentes/img/5_imagen.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>44,1513</pos>
+      <size>335,251</size>
+    </imagen>
+    <imagen id="c3">
+      <ruta>teoria/area_docentes/img/3_imagen.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>450,319</pos>
+      <size>335,251</size>
+    </imagen>
+    <imagen id="c8">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,2301</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="i1">
+      <ruta>teoria/area_docentes/img/06_area_docentes.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>450,930</pos>
+      <size>335,349</size>
+    </imagen>
+    <imagen id="i2">
+      <ruta>teoria/area_docentes/img/09_area_docentes.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>449,1937</pos>
+      <size>335,251</size>
+    </imagen>
+    <imagen id="i3">
+      <ruta>teoria/area_docentes/img/10_area_docentes.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>46,2492</pos>
+      <size>335,251</size>
+    </imagen>
+  </imagenes>
+</text_layout>

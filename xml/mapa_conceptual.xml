@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recursos>
+	<externalresources></externalresources>
+	<config>
+		<actores_locucion>
+			<actor id="0">narrador</actor>
+			<actor id="1">enfermera</actor>
+		</actores_locucion>
+		<emociones>
+			<emocion id="0">normal</emocion>
+			<emocion id="1">alegre</emocion>
+			<emocion id="2">triste</emocion>
+		</emociones>
+	</config>
+	<textos>
+		<texto id="imprimir">Imprimir</texto>
+	    <texto id="t0">Conceptos auxiliares</texto>
+	    <texto id="t1">Selecciona el campo que desees</texto>
+	    <texto id="t2">Salir</texto>
+	    <texto id="t3">Volver</texto>
+	    <texto id="t4">Mapa orientativo</texto>
+	    
+	    <!-- Titulos botones -->
+	    <texto id="mc0">Paciente</texto>
+	    <texto id="mc1">Tiempo</texto>
+	    <texto id="mc2">Software</texto>
+	    
+	    <!-- Subtítulos botones  para mc0-->
+	    <texto id="a1" mostrar="show1">Preparación previa</texto>
+	    <texto id="a4" mostrar="show4">Administración de contrastes</texto>
+	    <texto id="a6" mostrar="show6">Exploración</texto>
+	    <texto id="a8" mostrar="show8">Posición</texto>
+	    
+	    <!-- Subtítulos botones  para mc1-->
+	    <texto id="a2" mostrar="show2">Tiempo de retardo</texto>
+	    
+	    <!-- Subtítulos botones  para mc1-->
+	    <texto id="a3" mostrar="show3">Adquisición de imágenes.</texto>
+	    <texto id="a5" mostrar="show5">Visualización presentación</texto>
+	    <texto id="a7" mostrar="show7">Protocolo adquisición</texto>
+	    
+	    
+	    <!-- Texto para mostrar -->
+	    
+	    <texto id="show1"><![CDATA[Como paso previo a la exploración mediante TC es preciso acondicionar la sala y al paciente para asegurarnos que las condiciones de ambos serán las óptimas para el proceso. Esta fase consiste en:
+	•	Comprobar la correcta situación de la sala y equipo de TC: limpieza, presencia del material necesario, etc.
+	•	Encendido del software y equipo, bomba de infusión, calibrado y comprobación del sistema.
+	•	Asegurar que el paciente cumple las condiciones mínimas para la realización de la exploración: ayunas, no embarazo, conocimiento de la indicación de la prueba y consentimiento informado firmado.
+	•	Acceso del paciente a la sala de exploración y colocación del mismo sobre la camilla de exploración.
+	•	Determinación de las áreas anatómicas de interés o ROI en el paciente.
+	•	Determinación de los parámetros del equipo (tiempo de retardo, voltaje, etc).
+	•	Registrar datos del paciente, protocolo a realizar y número de estudio.]]></texto>
+		
+		<texto id="show2"><![CDATA[Es el tiempo, en segundos, hasta que se inicia la fase de adquisición de imágenes.]]></texto>
+		
+		<texto id="show3"><![CDATA[Es el proceso de obtención de imágenes mediante el equipo y la reconstrucción a través del software.]]></texto>
+		
+		<texto id="show4"><![CDATA[Los contrastes son sustancias con unas características organolépticas y un comportamiento determinado ante las radiaciones específicas, de modo que una vez introducidos en una cavidad (como una articulación, en la vejiga, en el tracto digestivo) o por vía intravenosa, hacen resaltar esas estructuras frente a las que les rodean. Se suelen emplear contrastes radiopacos no iónicos por su buena tolerancia y escasa reacciones adversa.]]></texto>
+		
+		<texto id="show5"><![CDATA[Tras la obtención de las imágenes y su reconstrucción a través del software asociado, las imágenes de visualizan en un monitor o pantalla y se procede a la comprobación de la calidad de las mismas. Tras ello se realiza una selección de las más representativas o establecidas mediante protocolo, procediendo a su archivo digital en una base de datos, impresión fotográfica o envío mediante sistemas informáticos específicos a los terminales de los radiólogos correspondientes situados en otra sala, para su interpretación.]]></texto>
+		
+		<texto id="show6"><![CDATA[Para la realización de un TC es preciso disponer de una serie de materiales e instrumentos: vías periféricas, material de contraste, gasas, sistemas de suero, sacos o almohadas para fijar posiciones del paciente, etc.]]></texto>
+		
+		<texto id="show7"><![CDATA[Para proceder al estudio de un órgano o área anatómica concreta se deben seleccionar unos parámetros concretos en el equipo así como realizar un barrido de un área anatómica o ROI específica. Cada protocolo se suele denominar con el nombre del área anatómica a estudiar y hay múltiples protocolos, que pueden ser en función del órgano o incluso de la estructura anatómica dentro del órgano (por ejemplo: protocolo abdomen; protocolo hígado; protocolo eje portal). Cada protocolo viene establecido de forma predeterminada en el equipo por la empresa fabricante pero se pueden modificar sus parámetros en cada paciente concreto o añadir/crear nuevos protocolos adaptados a las necesidades de cada servicio de radiodiagnóstico o caso concreto. A su vez, un protocolo consta de varias fases o hélices en función del órgano a estudiar, por ejemplo: primera fase o hélice sin contraste y una segunda fase con contraste. Cada hélice consta de una serie de cortes anatómicos de un grosor concreto y realizados cada un número determinado de milímetros, suficientes para abarcar el área a estudiar o ROI con el detalle y calidad de imagen deseado.]]></texto>
+		
+		<texto id="show8"><![CDATA[El paciente debe posicionarse de una manera concreta en función del tipo de protocolo a estudiar. Según el área anatómica que se trate debería centrarse el paciente en la mesa de exploración de modo que el recorrido del gantry abarque sin interferencias todo ese área de interés o ROI. La manera de colocarse viene definida por el protocolo concreto y se denomina según términos anatómicos: decúbito supino, decúbito prono, decúbito lateral derecho o izquierdo, bipedestación.]]></texto>
+		
+	</textos>
+	<audios>
+	</audios>
+	<peliculas></peliculas>
+	<videos></videos>
+	<imagenes></imagenes>
+</recursos>

@@ -1,0 +1,73 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Parámetros de estudio:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>50,0</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#666666" LETTERSPACING="0" KERNING="0">Grosor de corte: <FONT COLOR="#333333">Determina el volumen del voxel o, lo que es lo mismo la anchura del corte (<FONT COLOR="#384858"><B>anchura de la &quot;rebanada&quot;</B></FONT>). Se mide en mm.</FONT></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,31</pos>
+      <size>713,66</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#666666" LETTERSPACING="0" KERNING="0">Intervalo:<FONT COLOR="#333333"> Determina la <FONT COLOR="#384858"><B>distancia entre un corte y otro</B></FONT>. Puede dejarse una gran distancia entre un corte y otro lo que nos dejaría zonas sin estudiar, pero también se pueden hacer cortes solapados o contínuos. P.ej.: Un grosor de 10mm con un intervalo de cada 10mm sería un estudio con cortes seguidos sin dejar zonas sin estudiar. Con un grosor de 5mm, y un intervalo de cada 3mm, nos daría como resultado un estudio con imágenes solapadas de un corte sobre otro, lo cual nos permitiría hacer una buena reconstrucción 3D. La parte negativa es que estaríamos irradiando algunas zonas por duplicado. El intervalo está <FONT COLOR="#384858"><B>relacionado directamente con el movimiento de la mesa</B></FONT>.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#666666" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,98</pos>
+      <size>713,217</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#666666" LETTERSPACING="0" KERNING="0">Campo de visión (FOV): <FONT COLOR="#333333">Determina el <FONT COLOR="#384858"><B>diámetro del corte</B></FONT> y depende de la zona de estudio. Cuanto más amplio sea el FOV más pequeña se verá la imagen en la pantalla que al ampliarla perderá resolución.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#666666" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,315</pos>
+      <size>713,88</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#666666" LETTERSPACING="0" KERNING="0">Kv y mA:<FONT COLOR="#333333"> Corresponden a las características del disparo, como cualquier aparato convencional, con la salvedad de que prácticamente el aparato ya tiene establecidas dichas características de forma protocolizada para cada tipo de exploración, aunque se pueden variar manualmente.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#666666" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,403</pos>
+      <size>713,109</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#666666" LETTERSPACING="0" KERNING="0">Tiempo: <FONT COLOR="#333333">El tiempo del disparo corresponde al tiempo de barrido. Entre disparo y disparo existe un tiempo de espera que corresponde al tiempo de enfriamiento y éste está relacionado con la capacidad de enfriamiento del tubo y con la técnica utilizada. Antes de cada exploración se puede realizar un <B>Scout = Surview = Escanograma</B> que corresponde a una radiografía digital por barrido lineal, sobre la que se planifican previamente los cortes que se han de realizar.</FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#666666" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>75,513</pos>
+      <size>713,152</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,-5</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c2">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,35</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c3">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,102</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c4">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,319</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c5">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,407</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c6">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,517</pos>
+      <size>8,11</size>
+    </imagen>
+  </imagenes>
+</text_layout>

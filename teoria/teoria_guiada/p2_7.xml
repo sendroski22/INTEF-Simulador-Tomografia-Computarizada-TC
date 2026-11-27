@@ -1,0 +1,34 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">La tomografía axial computerizada o TAC, es un <FONT COLOR="#384858"><B>procedimiento radiológico de obtención de imágenes basado en la radiología convencional</B></FONT>, mediante el cual, aplicando los rayos X acoplados a un anillo giratorio y un<FONT COLOR="#384858"><B> conjunto de detectores, se conforma un conjunto de datos en función del grado de atenuación de la radiación al atravesar los tejidos</B></FONT>, en las tres dimensiones del espacio o vóxel. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Un software específico transforma el conjunto de datos a través de múltiples ecuaciones y cálculos matemáticos en una imagen bidimensional, interpretable por el radiólogo. Para este proceso es necesario por tanto: un tubo de rayos X, una serie de detectores y un colimador para centrar la radiación en el paciente y área concreta.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,47</pos>
+      <size>730,234</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"><B>La radiación emitida atraviesa los tejidos del paciente</B><FONT COLOR="#333333">, los cuales absorben la radiación en función de su composición acuosa-grasa-aire y estructura atómica. Una vez atravesado el organismo, la radiación emergente es registrada en un conjunto de detectores sincronizados con un software específico que traduce la intensidad de la radiación emitida en un valor numérico o unidades Hounsfield, correspondiéndose con un grado dentro de la escala de grises.<FONT COLOR="#384858"></FONT></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,647</pos>
+      <size>730,174</size>
+    </texto>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Introducción a las bases anatomofisiológicas:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,16</pos>
+      <size>551,31</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>11,8</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="i1">
+      <ruta>teoria/teoria_guiada/img/maq2_09.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>37,281</pos>
+      <size>726,368</size>
+    </imagen>
+  </imagenes>
+</text_layout>

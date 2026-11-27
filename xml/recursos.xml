@@ -1,0 +1,4299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recursos>
+	<config>
+		<actores_locucion>
+			<actor id="0">narrador</actor>
+			<actor id="1">enfermera</actor>
+		</actores_locucion>
+		<emociones>
+			<emocion id="0">normal</emocion>
+			<emocion id="1">alegre</emocion>
+			<emocion id="2">triste</emocion>
+		</emociones>
+		<puntosminimos>50</puntosminimos>
+	</config>
+	<textos>
+		<texto id="imprimir">Imprimir</texto>
+		<texto id="guardar_sesion_sinvolante">
+			Hasta que no elija un volante, no podré guardar partida.
+		</texto>
+		<texto id="dialogo_cerrar">Cerrar</texto>
+		<texto id="generico_no_necesario">No necesito volver a hacerlo.</texto>
+
+		<texto id="flechaescena">Pincha aquí para rotar la vista.</texto>
+		<!-- Mensaje Interfaz -->
+		<texto id="mensaje_interfaz_pt"><![CDATA[Puntos de trabajo:]]></texto>
+		<texto id="mensaje_interfaz_pr"><![CDATA[Puntos de relación:]]></texto>
+		<texto id="opciones_word"><![CDATA[Opciones]]></texto>
+		
+		<texto id="str_activada"><![CDATA[On]]></texto>
+		<texto id="str_desactivada"><![CDATA[Off]]></texto>
+		<texto id="word_estudio"><![CDATA[Estudio ]]></texto>
+
+		<!-- PanelAnimacion -->
+		<texto id="panel_animacion_continuar"><![CDATA[Cerrar]]></texto>
+		<texto id="panel_animacion_cargando"><![CDATA[Cargando animación...]]></texto>
+		<texto id="informacion"><![CDATA[Información]]></texto>
+
+		<!-- Errores en el Software -->
+		<texto id="texto_error_soft_nino_adulto"><![CDATA[Te equivocaste al introducir la edad.]]></texto>
+		<texto id="texto_error_soft_posicion"><![CDATA[Te equivocaste al elegir la posición.]]></texto>
+		<texto id="texto_error_soft_region"><![CDATA[Te equivocaste al elegir la región.]]></texto>
+		<texto id="texto_error_soft_protocolo"><![CDATA[Te equivocaste al elegir el protocolo.]]></texto>
+		<texto id="texto_error_soft_helice"><![CDATA[Te equivocaste al elegir el nº de hélice.]]></texto>
+		<texto id="texto_error_soft_ma_topograma"><![CDATA[Te equivocaste al elegir los mA del topograma.]]></texto>
+		<texto id="texto_error_soft_kv_topograma"><![CDATA[Te equivocaste al elegir los kV del topograma.]]></texto>
+		<texto id="texto_error_soft_grosor"><![CDATA[Te equivocaste al elegir el grosor del topograma.]]></texto>
+		<texto id="texto_error_soft_longitud"><![CDATA[Te equivocaste al elegir la longitud del topograma.]]></texto>
+		<texto id="texto_error_soft_proyeccion"><![CDATA[Te equivocaste al elegir la proyección del topograma.]]></texto>
+		<texto id="texto_error_soft_angulo_tc"><![CDATA[Te equivocaste al elegir el ángulo del TC.]]></texto>
+		<texto id="texto_error_soft_inicio_tc"><![CDATA[Te equivocaste al elegir la zona de inicio del TC.]]></texto>
+		<texto id="texto_error_soft_final_tc"><![CDATA[Te equivocaste al elegir la zona de fin del TC.]]></texto>
+		<texto id="texto_error_soft_seccion"><![CDATA[Te equivocaste al elegir sección.]]></texto>
+		<texto id="texto_error_soft_ventana_osea"><![CDATA[Te equivocaste al elegir la ventana ósea.]]></texto>
+		<texto id="texto_error_soft_grosor_tc"><![CDATA[Te equivocaste al elegir el grosor del TC.]]></texto>
+		<texto id="texto_error_soft_valor_de_mesa"><![CDATA[Te equivocaste al elegir el valor mesa del TC.]]></texto>
+		<texto id="texto_error_soft_intervalo_tc"><![CDATA[Te equivocaste al elegir el intervalo del TC.]]></texto>
+		<texto id="texto_error_soft_kv_tc"><![CDATA[Te equivocaste al elegir los kV del TC.]]></texto>
+		<texto id="texto_error_soft_ma_tc"><![CDATA[Te equivocaste al elegir los mA del TC.]]></texto>
+		<texto id="texto_error_soft_imagenes_mala_calidad"><![CDATA[Revisaste incorrectamente las imágenes.]]></texto>
+		<texto id="texto_error_soft_sin_revisar_imagenes"><![CDATA[Enviaste el estudio sin revisar la calidad de las imágenes.]]></texto>
+
+		<texto id="texto_error_soft_requiere_contraste">
+			Este caso requiere contraste.
+		</texto>
+		<texto id="texto_error_soft_tipo_contraste">
+			El tipo de contraste es incorrecto.
+		</texto>
+		<texto id="texto_error_soft_retardo">El retardo es incorrecto.</texto>
+		<texto id="texto_error_soft_cantidad">La cantidad es incorrecta.</texto>
+		<texto id="texto_error_soft_no_contraste">
+			Este caso no lleva contraste.
+		</texto>
+		<texto id="texto_error_soft_colocacion_paciente">
+			La colocación del paciente es incorrecta.
+		</texto>
+		<texto id="texto_error_soft_ritmo_contraste">
+			El valor del ritmo de contraste es incorrecto.
+		</texto>
+		<texto id="texto_error_soft_eleccion_paciente">
+			El paciente no es el correcto.
+		</texto>
+		<texto id="texto_error_soft_posicion_brazos">
+			La posición de los brazos no es correcta.
+		</texto>
+
+
+		<!-- Ayuda para estados -->
+		<texto id="ayuda_estado_a">
+			<![CDATA[Debes elegir un volante del escritorio.]]>
+		</texto>
+		<texto id="ayuda_estado_b">
+			<![CDATA[Debes traer al paciente a la sala.]]>
+		</texto>
+		<texto id="ayuda_estado_c">
+			<![CDATA[Coloca al paciente y utiliza el software de la cabina.]]>
+		</texto>
+		<texto id="ayuda_estado_d">
+			<![CDATA[Rellena los datos generales y los del topograma.]]>
+		</texto>
+		<texto id="ayuda_estado_e">
+			<![CDATA[Rellena los datos del TC.]]>
+		</texto>
+		<texto id="ayuda_estado_f">
+			<![CDATA[Debes revisar el estudio y luego enviarlo.]]>
+		</texto>
+		<texto id="ayuda_estado_g">
+			<![CDATA[Debes despedirte del paciente.]]>
+		</texto>
+		<!-- END Ayuda para estados -->
+
+
+		<!-- Ayuda para las tareas -->
+		<texto id="ayuda_obtener_volante">
+			<![CDATA[Debes elegir un volante del escritorio.]]>
+		</texto>
+		<texto id="ayuda_revisar_mesa_tac">
+			<![CDATA[Debes revisar la mesa de TAC.]]>
+		</texto>
+		<texto id="ayuda_revisar_bombas_contraste">
+			<![CDATA[Debes revisar las bombas de contraste.]]>
+		</texto>
+		<texto id="ayuda_traer_paciente">
+			<![CDATA[Debes traer al paciente a la sala.]]>
+		</texto>
+		<texto id="ayuda_traer_enfermera">
+			<![CDATA[Debes traer a la enfermera.]]>
+		</texto>
+		<texto id="ayuda_pedir_consentimiento">
+			<![CDATA[Debes pedir consentimiento al paciente.]]>
+		</texto>
+		<texto id="ayuda_aplicar_contraste">
+			<![CDATA[Debes aplicar contraste al paciente.]]>
+		</texto>
+		<texto id="ayuda_comprobar_volante">
+			<![CDATA[Debes comprobar los datos del paciente.]]>
+		</texto>
+		<texto id="ayuda_comprobar_objetos_de_metal">
+			<![CDATA[Debes comprobar que el paciente no lleve objetos de metal.]]>
+		</texto>
+		<texto id="ayuda_comprobar_movilidad">
+			<![CDATA[Debes comprobar la movilidad del paciente.]]>
+		</texto>
+		<texto id="ayuda_colocar_paciente">
+			<![CDATA[Debes colocar al paciente en la mesa TAC.]]>
+		</texto>
+		<texto id="ayuda_revisar_equipo_de_soft">
+			<![CDATA[Debes revisar el equipo de software.]]>
+		</texto>
+
+		<!-- Acciones erróneas -->
+		<texto id="error_datos_mal_comprobados">
+			<![CDATA[Te has equivocado al revisar los datos del paciente en el volante.]]>
+		</texto>
+		<texto id="error_eleccion_volante_no_urgente">
+			<![CDATA[No has escogido un volante urgente.]]>
+		</texto>
+		<texto id="error_mucho_cafe">
+			<![CDATA[Has tomado demasiado café en poco tiempo.]]>
+		</texto>
+		<texto id="error_sin_descanzo">
+			<![CDATA[No has descansado al trabajar más de 50 minutos.]]>
+		</texto>
+		<texto id="error_carmen_pide_concentimiento">
+			<![CDATA[No solicitaste autorización para el contraste al paciente.]]>
+		</texto>
+
+		<texto id="error_sin_respeto_terminar_tac">
+			<![CDATA[No trataste al paciente con respeto al terminar el TAC.]]>
+		</texto>
+		<texto id="error_no_revisaste_objetos_de_metal">
+			<![CDATA[No revisaste los objetos de metal del paciente.]]>
+		</texto>
+		<texto id="error_perdida_por_puntos_de_trabajo">
+			<![CDATA[No cumpliste las expectativas profesionales.]]>
+		</texto>
+		<texto id="error_perdida_por_puntos_de_relacion">
+			<![CDATA[No cumpliste las expectativas éticas.]]>
+		</texto>
+
+		<texto id="error_sin_respeto_terminar_tac">
+			<![CDATA[No trataste al paciente con respeto al terminar el TAC.]]>
+		</texto>
+		<texto id="error_no_revisaste_objetos_de_metal">
+			<![CDATA[No revisaste los objetos de metal del paciente.]]>
+		</texto>
+		<texto id="error_perdida_por_puntos_de_trabajo">
+			<![CDATA[No cumpliste las expectativas profesionales.]]>
+		</texto>
+		<texto id="error_perdida_por_puntos_de_relacion">
+			<![CDATA[No cumpliste las expectativas éticas.]]>
+		</texto>
+		<texto id="error_no_despedir_al_paciente">
+			<![CDATA[No despediste al paciente.]]>
+		</texto>
+
+		<!-- Texto para descripción de crisis -->
+
+		<texto id="crisis_contraste_falla">
+			<![CDATA[El paciente estaba demasiado nervioso para aplicarle el contraste.]]>
+		</texto>
+		<texto id="crisis_bombas_crisis">
+			<![CDATA[No revisaste la bomba y falló al aplicar el contraste.]]>
+		</texto>
+		<texto id="crisis_no_profesional">
+			<![CDATA[No llevar bata hizo que el paciente dudase de tu profesionalidad.]]>
+		</texto>
+		<texto id="crisis_paciente_muy_nervioso_para_colocarlo">
+			<![CDATA[Intentaste colocar al paciente sin calmarlo antes.]]>
+		</texto>
+		<texto id="crisis_colocar_mal_al_paciente">
+			<![CDATA[Colocaste al paciente de manera incorrecta.]]>
+		</texto>
+
+		<!-- Puerta, Opciones -->
+		<texto id="texto_puerta_a_sala_tac"><![CDATA[Esta puerta me permite acceder a la sala de TAC.]]></texto>
+		<texto id="texto_puerta_a_sala_soft"><![CDATA[Esta puerta me permite acceder a la cabina de software.]]></texto>
+		<texto id="texto_puerta_a_sala_descanzo"><![CDATA[Esta puerta me permite acceder a la sala de descanso.]]></texto>
+
+
+		<!-- Mapa de nevegación -->
+		<texto id="mapa_texto_puerta_a_sala_tac"><![CDATA[Sala de TAC.]]></texto>
+		<texto id="mapa_texto_puerta_a_sala_soft"><![CDATA[Cabina de software.]]></texto>
+		<texto id="mapa_texto_puerta_a_sala_descanzo"><![CDATA[Sala de descanso.]]></texto>
+
+
+		<!-- Etiquetas para Protocolo -->
+		<texto id="protocolo_nombre"><![CDATA[Nombre]]></texto>
+		<texto id="protocolo_apellidos"><![CDATA[Apellidos]]></texto>
+		<texto id="protocolo_sexo"><![CDATA[Sexo]]></texto>
+		<texto id="protocolo_prioridad"><![CDATA[Prioridad]]></texto>
+		<texto id="protocolo_antiguedad"><![CDATA[Antigüedad]]></texto>
+		<texto id="protocolo_protocolo"><![CDATA[Protocolo]]></texto>
+		<texto id="protocolo_contraste"><![CDATA[Contraste]]></texto>
+		<texto id="protocolo_contraste_si"><![CDATA[Sí]]></texto>
+		<texto id="protocolo_contraste_no"><![CDATA[No]]></texto>
+		<texto id="protocolo_especificaciones"><![CDATA[Especificaciones del protocolo]]></texto>
+
+		<texto id="protocolo_cerrar_bt"><![CDATA[Cerrar]]></texto>
+		<texto id="protocolo_titulo1"><![CDATA[Volante médico]]></texto>
+		<texto id="protocolo_titulo2"><![CDATA[Datos del paciente]]></texto>
+		<texto id="protocolo_region"><![CDATA[Región a trabajar]]></texto>
+		<texto id="protocolo_reconstrucciones"><![CDATA[Reconstrucciones óseas]]></texto>
+		<texto id="protocolo_dni"><![CDATA[DNI]]></texto>
+
+		<!-- Genéricos :: Botones -->
+		<texto id="generico_aceptar"><![CDATA[Aceptar]]></texto>
+
+		<!-- Interfaz :: Puntuación -->
+		<texto id="puntos_titulo"><![CDATA[Puntuación]]></texto>
+		<texto id="puntos_trabajo"><![CDATA[Trabajo]]></texto>
+		<texto id="puntos_relaciones"><![CDATA[Relaciones]]></texto>
+
+		<!-- Panel Informes -->
+		<texto id="informes_titulo">Informes</texto>
+		<texto id="informes_puntuacion">Puntuaciones</texto>
+		<texto id="informes_acciones">Acciones erradas</texto>
+		<texto id="informes_crisis">Crisis</texto>
+		<texto id="informes_inicial">Inicial</texto>
+		<texto id="informes_final">Final</texto>
+		<texto id="informes_cerrar">Volver</texto>
+		<texto id="informes_pt">Puntuaciones de trabajo</texto>
+		<texto id="informes_pr">Puntuaciones de interacción</texto>
+
+		<!-- Panel Configuración -->
+		<texto id="configuracion_titulo">
+			<![CDATA[Área de docentes]]>
+		</texto>
+		<texto id="configuracion_subtitulo">
+			<![CDATA[Selección de volantes]]>
+		</texto>
+		<texto id="configuracion_mensaje">
+			<![CDATA[Selecciona los volantes que deseas que permanezcan activos durante la sesión:]]>
+		</texto>
+		<texto id="configuracion_lista1">
+			<![CDATA[Volantes no activos]]>
+		</texto>
+		<texto id="configuracion_lista2">
+			<![CDATA[Volantes activos]]>
+		</texto>
+		<texto id="configuracion_agregar">
+			<![CDATA[Agregar >>]]>
+		</texto>
+		<texto id="configuracion_quitar">
+			<![CDATA[<< Quitar]]>
+		</texto>
+		<texto id="configuracion_dificultad">
+			<![CDATA[Grado de dificultad]]>
+		</texto>
+		<texto id="configuracion_dificultad_mensaje_op1">
+			<![CDATA[Los errores disminuyen en menor grado tus puntos.]]>
+		</texto>
+		<texto id="configuracion_dificultad_mensaje_op2">
+			<![CDATA[La dificultad básica para el simulador.]]>
+		</texto>
+		<texto id="configuracion_dificultad_mensaje_op3">
+			<![CDATA[Cada error descuenta un gran número de puntos.]]>
+		</texto>
+		<texto id="configuracion_dificultad_op1">
+			<![CDATA[Fácil]]>
+		</texto>
+		<texto id="configuracion_dificultad_op2">
+			<![CDATA[Normal]]>
+		</texto>
+		<texto id="configuracion_dificultad_op3">
+			<![CDATA[Difícil]]>
+		</texto>
+		<texto id="configuracion_nerviosismo">
+			<![CDATA[Nerviosismo del paciente]]>
+		</texto>
+		<texto id="configuracion_nerviosismo_op1">
+			<![CDATA[Medio]]>
+		</texto>
+		<texto id="configuracion_nerviosismo_op2">
+			<![CDATA[Alto]]>
+		</texto>
+		<texto id="configuracion_nerviosismo_op3">
+			<![CDATA[Alto]]>
+		</texto>
+
+		<texto id="configuracion_radio">
+			<![CDATA[Radio]]>
+		</texto>
+		<texto id="configuracion_radio_op1">
+			<![CDATA[Activada]]>
+		</texto>
+		<texto id="configuracion_radio_op2">
+			<![CDATA[Desactivada]]>
+		</texto>
+		<texto id="configuracion_aceptar">
+			<![CDATA[Aceptar]]>
+		</texto>
+		<texto id="configuracion_cancelar">
+			<![CDATA[Cancelar]]>
+		</texto>
+		<texto id="configuracion_conoce_el_simulador">
+			<![CDATA[Conocer el simulador]]>
+		</texto>
+
+
+		<!-- Panel CERRAR Sesion -->
+		<texto id="cerrar_sesion_titulo">
+			<![CDATA[Cerrar sesión]]>
+		</texto>
+		<texto id="cerrar_sesion_mensaje">
+			<![CDATA[¿Está seguro que desea cerrar sesión?]]>
+		</texto>
+		<texto id="cerrar_sesion_si">
+			<![CDATA[Sí]]>
+		</texto>
+		<texto id="cerrar_sesion_no">
+			<![CDATA[No]]>
+		</texto>
+		<texto id="cerrar_sesion_error">
+			<![CDATA[No puede cambiar la configuración porque existe una sesión abierta.]]>
+		</texto>
+
+
+
+		<!-- Panel GUARDAR Sesion -->
+		<texto id="guardar_sesion_titulo">
+			<![CDATA[Guardar sesión]]>
+		</texto>
+		<texto id="guardar_sesion_nombre">
+			<![CDATA[Nombre:]]>
+		</texto>
+		<texto id="guardar_sesion_contrasenia">
+			<![CDATA[Contraseña:]]>
+		</texto>
+		<texto id="guardar_sesion_fecha">
+			<![CDATA[Fecha]]>
+		</texto>
+		<texto id="guardar_sesion_guardar">
+			<![CDATA[Guardar]]>
+		</texto>
+		<texto id="guardar_sesion_cancelar">
+			<![CDATA[Cancelar]]>
+		</texto>
+		<texto id="guardar_sesion_mensaje_true">
+			<![CDATA[Se guardó correctamente.]]>
+		</texto>
+		<texto id="guardar_sesion_mensaje_false">
+			<![CDATA[Completa correctamente el formulario.]]>
+		</texto>
+		<texto id="guardar_sesion_sinvolante">
+			Hasta que no elija un volante, no podré guardar mi sesión.
+		</texto>
+
+		<texto id="guardar_sesion_ok"><![CDATA[Su sesión se ha guardado con éxito.]]></texto>
+		<texto id="guardar_sesion_false"><![CDATA[No he podido guardar mi sesión.]]></texto>
+		<texto id="guardar_sesion_error1"><![CDATA[Debe indicar el nombre de usuario para guardar la sesión correctamente.]]></texto>
+		<texto id="guardar_sesion_error2"><![CDATA[Debe introducir la contraseña.]]></texto>
+		<texto id="guardar_sesion_error3"><![CDATA[Debe escoger otro nombre de usuario. Ya existe una sesión llamada así.]]></texto>
+
+
+
+		<!-- Panel CARGAR Sesion -->
+		<texto id="cargar_sesion_titulo">
+			<![CDATA[Cargar sesión]]>
+		</texto>
+		<texto id="cargar_sesion_nombre">
+			<![CDATA[Nombre]]>
+		</texto>
+		<texto id="cargar_sesion_fecha">
+			<![CDATA[Fecha]]>
+		</texto>
+		<texto id="cargar_sesion_borrar">
+			<![CDATA[Borrar]]>
+		</texto>
+		<texto id="cargar_sesion_confirmar">
+			<![CDATA[Confirmar]]>
+		</texto>
+		<texto id="cargar_sesion_cancelar">
+			<![CDATA[Cerrar]]>
+		</texto>
+		<texto id="cargar_sesion_contrasenia">
+			<![CDATA[Contraseña]]>
+		</texto>
+		<texto id="cargar_sesion_ok">
+			<![CDATA[Ya recuerdo todo lo que había hecho hasta el momento. He iniciado mi sesión.]]>
+		</texto>
+
+		<texto id="cargar_sesion_borrar_titulo">
+			<![CDATA[Borrar sesión]]>
+		</texto>
+		<texto id="cargar_sesion_borrar_mensaje">
+			<![CDATA[¿Está seguro que desea borrar la sesión?]]>
+		</texto>
+
+		<texto id="cargar_sesion_abrir_titulo">
+			<![CDATA[Restaurar sesión]]>
+		</texto>
+		<texto id="cargar_sesion_abrir_mensaje">
+			<![CDATA[Escribe tu contraseña para restaurar sesión]]>
+		</texto>
+		<texto id="cargar_sesion_contrasenia_incorrecta">
+			<![CDATA[La contraseña es incorrecta]]>
+		</texto>
+		<texto id="cargar_sesion_mensaje_cargado">
+			<![CDATA[Sesión cargada correctamente]]>
+		</texto>
+		<texto id="cargar_sesion_mensaje_borrado">
+			<![CDATA[Sesión borrada]]>
+		</texto>
+
+		<texto id="feed_cerrar_sesion">
+			<![CDATA[Simulador reiniciado.]]>
+		</texto>
+		<texto id="feed_diana_over">
+			<![CDATA[Aquí podré cambiar la configuración.]]>
+		</texto>
+		<texto id="feed_ojo_over">
+			<![CDATA[Haz clic para ir a este lugar.]]>
+		</texto>
+
+		<!-- Estado 5 :: Paciente -->
+		<!-- ***************************************************************************************************** -->
+		<texto id="feed_paciente_estado5_over">
+			<![CDATA[Podría hablar con el paciente.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_click">
+			<![CDATA[Hay que prestar siempre la mejor atención al paciente.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_opcion1">
+			<![CDATA[No hablar con el paciente.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_opcion1_respuesta">
+			<![CDATA[Necesito esperar un poco antes de hablar con el paciente.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_opcion2">
+			<![CDATA[Hablas con el paciente.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_opcion2_respuesta_titulo">
+			<![CDATA[Éste es uno de los momentos más importantes. Hay que tener cuidado con lo que decimos y no debemos olvidarnos de ninguno de los pasos a seguir.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_opcion2_respuesta_mensaje">
+			<![CDATA[Buenos días. Soy el técnico responsable de realizar el TAC. Me encargaré de que todo salga lo mejor posible ocasionándole las mínimas molestias.]]>
+		</texto>
+
+		<texto id="feed_paciente_estado5_hablando_opcion1">
+			<![CDATA[¿Ha traído el consentimiento por escrito para aplicarle el contraste?]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion1_respuesta">
+			<![CDATA[Aquí lo tiene.]]>
+		</texto>
+
+		<texto id="feed_paciente_estado5_hablando_opcion2">
+			<![CDATA[Comprobaré sus datos con los del volante.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion2">
+			<![CDATA[Ya he comprobado los datos del volante y han sido cambiados los que estaban incorrectos. Gracias por su colaboración.]]>
+		</texto>
+
+		<texto id="feed_paciente_estado5_hablando_opcion3">
+			<![CDATA[Debe mantenerse tranquilo durante el proceso. Es por ello que ahora voy a valorar su estado. Respire profundamente.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion3_sub1">
+			<![CDATA[Comprobaré que no lleve nada de metal.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion3_sub1_respuesta">
+			<![CDATA[Es imprescindible retirar todos los objetos de metal, para que luego no se produzca ningún problema.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion3_sub2">
+			<![CDATA[Puedes comprobar el nerviosismo del paciente.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion3_sub3">
+			<![CDATA[Puedes comprobar su grado de movilidad.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion3_sub3_respuesta">
+			<![CDATA[Tenemos que inmovilizar la cabeza para que no se mueva durante el estudio, y además tenemos que colocarle las mantas de protección.]]>
+		</texto>
+
+		<texto id="feed_paciente_estado5_hablando_opcion4">
+			<![CDATA[No se preocupe por el proceso, es sencillo y todo va a salir bien.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion4_respuesta">
+			<![CDATA[Gracias. La verdad es que me tranquiliza bastante.]]>
+		</texto>
+
+		<texto id="feed_paciente_estado5_hablando_opcion5">
+			<![CDATA[El proceso es bastante sencillo. Primero comprobaré sus datos, le colocaré sobre la mesa y luego entraré en la cabina para manejar la máquina y realizar el TAC. Luego volveré aquí para comunicarle que hemos terminado.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion5_respuesta">
+			<![CDATA[Es más fácil estar tranquilo sabiendo lo que viene a continuación.]]>
+		</texto>
+
+
+		<texto id="crisis_bata_titulo">
+			<![CDATA[No me da buena espina que no se cumplan las medidas de seguridad. No creo que pueda continuar con el estudio. No me parece usted un profesional.]]>
+		</texto>
+		<texto id="crisis_bata_opcion1">
+			<![CDATA[Hablar con el paciente y colocarte la bata.]]>
+		</texto>
+		<texto id="crisis_bata_opcion1_respuesta">
+			<![CDATA[No ponerse la bata es un acto irresponsable por mi parte. Debo tenerlo presente en mis próximos volantes.]]>
+		</texto>
+		<texto id="crisis_bata_opcion2">
+			<![CDATA[Pedir a Carmen que tranquilice al paciente y ponerte la bata mientras tanto.]]>
+		</texto>
+		<texto id="crisis_bata_opcion2_respuesta">
+			<![CDATA[Olvidé la bata y el paciente ha dudado de mi profesionalidad y de la seguridad. Debo tener más cuidado.]]>
+		</texto>
+		<texto id="crisis_bata_opcion3">
+			<![CDATA[Continuar con el proceso, sin colocarte la bata.]]>
+		</texto>
+		<!-- 
+			<texto id="crisis_bata_opcion3_respuesta">
+			<![CDATA[Las cosas no se solucionan ignorando la opinión de los pacientes. Ahora no quiere seguir con las pruebas y puede que tengamos un problema con él en el futuro. ]]>
+			</texto>
+		-->
+		<texto id="crisis_bata_opcion3_respuesta">
+			<![CDATA[Voy a hablar con el responsable. Lo siento, pero no me parece serio.]]>
+		</texto>
+
+		<texto id="feed_paciente_estado5_hablando_opcion6">
+			<![CDATA[Voy a seguir con el proceso.]]>
+		</texto>
+		<texto id="feed_paciente_estado5_hablando_opcion7">
+			<![CDATA[A continuación vamos a colocarle sobre la mesa.]]>
+		</texto>
+		<!-- ***************************************************************************************************** -->
+
+		<texto id="feed_carmen_escenario2_over">
+			<![CDATA[Carmen puede aplicarle contraste al paciente si se lo pido.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_click">
+			<![CDATA[Carmen, por favor, aplícale el contraste al paciente.]]>
+		</texto>
+
+		<texto id="feed_carmen_escenario2_problema_consentimiento">
+			<![CDATA[Primero necesitas solicitar el consentimiento escrito, antes de aplicarle el contraste.]]>
+		</texto>
+		<!-- 
+			<texto id="feed_carmen_escenario2_problema_bombas">
+			<![CDATA[Se me olvidó revisar la bomba. ¡Tenemos que hacer algo ya!]]>
+			</texto>
+		-->
+		<texto id="feed_carmen_escenario2_problema_bombas">
+			<![CDATA[Se te olvidó revisar la bomba y ha fallado en mitad del proceso. ¡Tenemos que hacer algo! ]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_problema_bombas_opcion1">
+			<![CDATA[Atender personalmente al paciente y tratar de calmarlo.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_problema_bombas_opcion1_respuesta">
+			<![CDATA[Eso ha estado bien. Ahora podemos volver a intentarlo cuando el paciente esté más calmado.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_problema_bombas_opcion2">
+			<![CDATA[Atender personalmente al paciente y pedir a Carmen que te ayude.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_problema_bombas_opcion2_respuesta">
+			<![CDATA[Hay que revisar la bomba siempre. Estas situaciones pueden ser muy peligrosas. De todos modos, podemos intentarlo cuando esté más calmado.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_problema_bombas_opcion3">
+			<![CDATA[Pedir a Carmen que le calme.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_problema_bombas_opcion3_respuesta">
+			<![CDATA[Hay que revisar todos los equipos antes de comenzar a utilizarlos. Gracias a Carmen puedo continuar con el estudio, pero me he equivocado mucho.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_problema_bombas_opcion4">
+			<![CDATA[Pedir a Carmen que lo vuelva a intentar.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_problema_bombas_opcion4_respuesta">
+			<![CDATA[Lo he hecho mal. El celador se llevará al paciente y tendré que tomar un nuevo volante.]]>
+		</texto>
+
+
+		<texto id="feed_carmen_escenario2_contraste_exito_carmen">
+			<![CDATA[Ya está aplicado el contraste.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_contraste_exito_personaje">
+			<![CDATA[¡Perfecto! Muchas gracias Carmen.]]>
+		</texto>
+
+		<texto id="feed_carmen_escenario2_crisis_bombas_falla">
+			<![CDATA[El paciente estaba demasiado nervioso. Necesitamos hacer algo al respecto.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_crisis_bombas_falla_opcion1">
+			<![CDATA[Atender personalmente al paciente y tratar de calmarlo.]]>
+		</texto>
+		<texto
+			id="feed_carmen_escenario2_crisis_bombas_falla_opcion1_respuesta">
+			<![CDATA[Eso ha estado bien. Ahora podemos volver a intentarlo cuando el paciente se tranquilice.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_crisis_bombas_falla_opcion2">
+			<![CDATA[Atender personalmente al paciente y pedir a Carmen que te ayude.]]>
+		</texto>
+		<texto
+			id="feed_carmen_escenario2_crisis_bombas_falla_opcion2_respuesta">
+			<![CDATA[No debería volver a ocurrir. De todos modos, podemos intentarlo cuando esté más calmado.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_crisis_bombas_falla_opcion3">
+			<![CDATA[Pedir a Carmen que le calme.]]>
+		</texto>
+		<texto
+			id="feed_carmen_escenario2_crisis_bombas_falla_opcion3_respuesta">
+			<![CDATA[Debería haber hablado con el paciente. Gracias a Carmen podemos volver a intentarlo, pero me he equivocado mucho.]]>
+		</texto>
+		<texto id="feed_carmen_escenario2_crisis_bombas_falla_opcion4">
+			<![CDATA[Pedir a Carmen que lo vuelva a intentar.]]>
+		</texto>
+		<texto
+			id="feed_carmen_escenario2_crisis_bombas_falla_opcion4_respuesta">
+			<![CDATA[Lo he hecho mal. El celador se llevará al paciente.]]>
+		</texto>
+		<texto
+			id="feed_carmen_escenario2_crisis_bombas_falla_opcion4_respuestafinal">
+			<![CDATA[No puedo hacer eso, está demasiado nervioso. Será mejor que acompañe al paciente a la salida.]]>
+		</texto>
+
+
+		<texto id="paciente_esta_colocado">
+			<![CDATA[Ya he colocado al paciente.]]>
+		</texto>
+
+
+		<texto id="paciente_muy_nervioso_para_colocarlo_titulo">
+			<![CDATA[Tengo muy malas sensaciones respecto a la máquina. La verdad es que me asusta bastante y no creo que pueda continuar con el estudio.]]>
+		</texto>
+		<texto id="paciente_muy_nervioso_para_colocarlo_opcion1">
+			<![CDATA[Tranquilizar al paciente y hablar con él afablemente.]]>
+		</texto>
+		<texto id="paciente_muy_nervioso_para_colocarlo_opcion1_respuesta">
+			<![CDATA[Ahora le voy a colocar para que todo salga bien. No se preocupe.]]>
+		</texto>
+		<texto id="paciente_muy_nervioso_para_colocarlo_opcion2">
+			<![CDATA[Razonar con el paciente y ofrecerle argumentos lógicos.]]>
+		</texto>
+		<texto id="paciente_muy_nervioso_para_colocarlo_opcion2_respuesta">
+			<![CDATA[No se preocupe. Ahora vamos a colocarle en la mesa.]]>
+		</texto>
+		<texto id="paciente_muy_nervioso_para_colocarlo_opcion3">
+			<![CDATA[Intentar colocarle en la posición.]]>
+		</texto>
+		<texto id="paciente_muy_nervioso_para_colocarlo_opcion3_respuesta">
+			<![CDATA[No debo forzar al paciente. Quizá hablar con él hubiese sido una buena idea.]]>
+		</texto>
+
+		<texto id="paciente_muy_nervioso_para_colocarlo_titulo_final">
+			<![CDATA[No puedo seguir. Tendré que hacerlo en otro momento. ]]>
+		</texto>
+
+		<texto id="intercom_sala_soft_con_paciente_01">
+			<![CDATA[¿Hola? ¿Me escucha bien?]]>
+		</texto>
+		<texto id="intercom_sala_soft_con_paciente_02">
+			<![CDATA[Me alegra saber que puedo comunicarme con usted durante el proceso si tengo algún problema.]]>
+		</texto>
+
+		<!-- 111 -->
+		<texto id="final_por_puntos_de_trabajo_01">
+			<![CDATA[Creo que todavía no estas preparado para este trabajo. Te falta bastante formación y has cometido demasiados errores en el proceso. No puedo permitirte que continúes trabajando con este paciente. Es imprescindible realizar el TAC correctamente, para evitar tener que repetirlo y volver a irradiar al paciente. Por favor, repasa todos los conocimientos e incluso realiza el tutorial si es necesario antes de continuar con el siguiente volante. ]]>
+		</texto>
+		<texto id="final_por_puntos_de_trabajo_02">
+			<![CDATA[Tiene razón. Me esforzaré al máximo]]>
+		</texto>
+
+		<texto id="final_por_puntos_de_relacion_01">
+			<![CDATA[He recibido varias quejas por parte del personal del hospital y de los pacientes. Estas siendo muy frío y distante y ese no es el trato que debes dar a ninguna persona. A partir de este momento te pido que por favor trates a la gente con mayor consideración. 
+Por el momento, tu último paciente ha pedido que sea otro técnico quien le atienda. 
+No quiero que esto vuelva a suceder.]]>
+		</texto>
+		<texto id="final_por_puntos_de_relacion_02">
+			<![CDATA[Lo siento. Trataré de hacerlo mejor la próxima vez.]]>
+		</texto>
+
+		<!-- ***************************************************************************************************** -->
+
+		<!-- borrar desde -->
+		<texto id="cambiaste_estado">Has cambiado de estado.</texto>
+		<!-- borrar hasta aqui -->
+		<texto id="feed_bandeja_over">
+			<![CDATA[Esto puede ser un buen principio. Aquí puedo elegir el volante sobre el que trabajar.]]>
+		</texto>
+		<texto id="feed_bandeja_oplibre_titulo"><![CDATA[Tú decides:]]></texto>
+		<texto id="feed_bandeja_oppractica_titulo"><![CDATA[Tú decides:]]></texto>
+		<texto id="feed_bandeja_caso_no_prioritario"><![CDATA[El caso que elegiste no es el más prioritario.<br/>Se te descontaran puntos por ello.]]></texto>
+		<texto id="feed_bandeja_caso_no_urgente"><![CDATA[El caso que elegiste no es el más urgente.<br/>Se te descontaran puntos por ello.]]></texto>
+
+		<texto id="string_bandeja_opazar">
+			<![CDATA[De todos modos hay que hacer todo el trabajo.<br/>Supongo que da igual por dónde empezar.]]></texto>
+		<texto id="string_bandeja_oppracticar"><![CDATA[Me vendrá bien un poco de práctica.]]></texto>
+		<texto id="string_bandeja_opllibre"><![CDATA[Tengo que elegir un volante del listado, basándome en su grado de urgencia.]]></texto>
+		<texto id="string_bandeja_opnoelegir"><![CDATA[Creo que no es el momento todavía.]]></texto>
+
+		<!-- Escena1 :: Puerta  -->
+		<texto id="feed_puerta_over"><![CDATA[Esta puerta me permite acceder al resto de salas.]]></texto>
+		<texto id="feed_puerta_op1"><![CDATA[Allá vamos.]]></texto>
+		<texto id="feed_puerta_op2"><![CDATA[Aún tengo que hacer algunas cosas en esta sala.]]></texto>
+
+		<texto id="feed_libros_over">
+			<![CDATA[En la estantería hay varios libros que me ayudarán a repasar contenidos teóricos.]]>
+		</texto>
+		<texto id="feed_libros_op1">Me interesa mirar éste.</texto>
+		<texto id="feed_libros_op2">
+			Ahora mismo no necesito repasar conceptos.
+		</texto>
+		<texto id="feed_libros_opleermas">
+			Creo que debería continuar consultando algunas cosas.
+		</texto>
+		<texto id="feed_libros_opnoleermas">
+			Por ahora es suficiente. Siempre que quiera puedo consultar aquí los
+			temas que no recuerde.
+		</texto>
+
+
+		<texto id="feed_intercomunicador_over">
+			<![CDATA[Puedo llamar a Luisa para comenzar un caso guiado.]]>
+		</texto>
+		<!-- 
+			Si el feedback viene en forma de Pelicula se le asigna un recurso
+			este se encargara de levantar lo que haga falta imagenes, audio, video
+		-->
+		<texto id="intercomunicador_op1">Llamar a Luisa.</texto>
+		<texto id="intercomunicador_op2">No llamar a Luisa.</texto>
+		<!-- 
+			<texto id="feed_intercomunicador_op1_texto"
+			resource="tutorial.swf">
+			Me vendrán bien sus consejos.
+			</texto>
+		-->
+		<texto id="feed_intercomunicador_op2">
+			Creo que puedo hacerlo solo.
+		</texto>
+
+		<!-- Feeds de radio -->
+		<texto id="feed_radio_over">
+			<![CDATA[Puedo encender la radio y escuchar las noticias.<br/>Quizá ocurra algo importante.]]></texto>
+		<texto id="feed_radio_encendida"><![CDATA[La radio está encendida.]]></texto>
+		<texto id="feed_radio_deshabilitada"><![CDATA[Parece que no funciona.]]></texto>
+		<texto id="feed_radio_op1"><![CDATA[Prefiero que no me moleste ningún ruido.]]></texto>
+		<!-- No había feedback para la opcion de encender fue agregada por LE -->
+		<texto id="feed_radio_op2"><![CDATA[Encender la radio.]]></texto>
+
+		<texto id="feed_radio_op2_1">
+			<![CDATA[El periódico "Amarilleces" ha difundido la falsa noticia de que un asteroide va a chocar contra la Tierra. Muchos ciudadanos continúan asustados y nerviosos.
+<font color="#FF0000">Cuidado: Los pacientes que entren a continuación pueden estar afectados por la noticia.</font>
+		]]>
+		</texto>
+		<texto id="feed_radio_op2_2"><![CDATA[El intenso calor durante la pasada noche, ha provocado que muchos ciudadanos no hayan sido capaces de dormir en toda la noche.
+<font color="#FF0000">Cuidado: Los pacientes que entren a continuación pueden estar afectados por la noticia.</font>]]>
+		</texto>
+		<texto id="feed_radio_op2_3"><![CDATA[Un vertido sobre el agua de los depósitos de la ciudad ha provocado que una parte de los ciudadanos tenga problemas de envenenamiento.
+<font color="#FF0000">Cuidado: Los pacientes que entren a continuación pueden estar afectados por la noticia.</font>]]>
+		</texto>
+		<texto id="feed_radio_op2_4"><![CDATA[Un avión ha sufrido un accidente al despegar. Por fortuna no hay víctimas mortales, pero los heridos comienzan a llegar a los hospitales.
+<font color="#FF0000">Cuidado: los pacientes que entren a continuación pueden estar afectados por la noticia.</font>]]></texto>
+		<texto id="feed_radio_config"><![CDATA[Al activar la radio, el nerviosismo de los siguientes pacientes es siempre alto, por las circunstancias descritas en las noticias. Una vez que el usuario escuche las noticias no será posible modificar el nerviosismo en la configuración hasta terminar la simulación]]></texto>
+		<!-- FIN Feeds de radio -->
+		<!-- feeds maquina cafe -->
+		<texto id="feed_maquina_cafe_over">
+
+			<![CDATA[Podría tomarme un café calentito. Siempre viene bien si tengo un poco de sueño.]]></texto>
+		<!-- La opcion uno no presentaba feed lo agrego LE -->
+		<!-- Este feedbabck no deberia estar -->
+		<texto id="feed_maquina_cafe_op1">Tomar café.</texto>
+		<!-- Este feedbabck no deberia estar -->
+
+		<texto id="feed_maquina_cafe_op1_1">
+			<![CDATA[Estaba bueno. Cuando trabajo mucho, suelo tomar un café y descansar diez minutos. Tú deberías descansar de vez en cuando o te dolerán los ojos.]]>
+		</texto>
+		<texto id="feed_maquina_cafe_op1_2">
+			<![CDATA[Tomare un café para descansar. Debería descansar diez minutos, o me dolerá la vista.]]>
+		</texto>
+
+		<texto id="feed_maquina_cafe_op2">Quizá en otro momento.</texto>
+		<!-- FIN feeds maquina cafe -->
+		<texto id="feed_tomaste_mucho_cafe">
+			<![CDATA[No es nada bueno tomar tanto café. No trabajo bien con exceso de cafeína.]]></texto>
+		<texto id="feed_simulacion_mas_50min_1">
+			<![CDATA[Estoy un poco cansado. Creo que debería tomar un café y descansar un rato.]]>
+		</texto>
+		<texto id="feed_simulacion_mas_50min_2">
+			<![CDATA[Para ser un buen profesional, hay que saber cuándo descansar. Debería tomar un café y descansar un rato.]]>
+		</texto>
+		<texto id="feed_simulacion_mas_50min_3">
+			<![CDATA[Sinceramente, necesito un café y descansar diez minutos. Creo que nos vendría bien a los dos.]]>
+		</texto>
+		<texto id="feed_tomar_bata_over">
+			<![CDATA[Es imprescindible llevar puesta la bata para entrar en la sala de tomografía.]]>
+		</texto>
+		<texto id="feed_tomar_bata_optomar_text">
+			<![CDATA[Es bastante cómoda.]]>
+		</texto>
+		<texto id="feed_tomar_bata_opnotomar">
+			<![CDATA[Por ahora no creo que sea necesario.]]>
+		</texto>
+		<!-- FEEDS CARTEL ANATOMICO -->
+		<texto id="feed_cartel_anatomico_over">
+			<![CDATA[Aquí puedo revisar diferentes conceptos.]]>
+		</texto>
+		<texto id="feed_cartel_anatomico_op1">Revisaré éste protocolo.</texto>
+		<texto id="feed_cartel_anatomico_op1_1">
+			Consultaré alguna otra cosa.
+		</texto>
+		<texto id="feed_cartel_anatomico_op1_2">
+			No necesito mirar más protocolos.
+		</texto>
+		<texto id="feed_cartel_anatomico_op2">Mejor en otro momento.</texto>
+		<!-- FIN FEEDS CARTEL ANATOMICO -->
+		<!-- FEEDS ORLA -->
+		<texto id="feed_orla_over">
+			<![CDATA[Aquí puedo guardar mi estado y cargar un estado previamente guardado.]]></texto>
+		<texto id="feed_orla_op1">
+			<![CDATA[Siempre recordaré cada momento que he pasado en este trabajo. Mi sesión ha sido guardada con éxito.]]></texto>
+		<texto id="feed_orla_op2">
+			<![CDATA[Creo que no es el momento.]]>
+		</texto>
+		<texto id="feed_orla_op3">
+			<![CDATA[Ya recuerdo todo lo que había hecho hasta el momento. Mi sesión ha sido iniciada.]]>
+		</texto>
+		<!-- FIN FEEDS ORLA -->
+		<!-- FEEDS ENFERMERA -->
+		<texto id="feed_enfermera_over">
+			<![CDATA[Carmen es una de las mejores enfermeras del hospital. Siempre tiene un momento para hablar.]]>
+		</texto>
+		<!-- FIN FEEDS ENFERMERA -->
+
+		<!-- FEEDS INTERCOMUNICADORESCENARIO 2 -->
+		<texto id="feed_intercomunicador_escenario2_over">
+			Éste es el intercomunicador. Puedo llamar a Carmen o al celador.
+		</texto>
+		<texto id="feed_intercomunicador_escenario2_llamar_celador">
+			Hola, ¿podría traer al paciente, por favor?
+		</texto>
+		<texto id="feed_intercomunicador_escenario2_llamar_celador_rta">
+			Si no tiene un volante, no puedo saber que paciente debo llevar.
+		</texto>
+		<texto id="feed_intercomunicador_escenario2_llamar_enfermera">
+			-Hola Carmen, ¿podrías venir? -¿Has mandado a traer al paciente?
+			-Mmmm… no -Avísame cuando esté el paciente, y recuerda que hay que
+			revisar los equipos antes de llamarle.
+		</texto>
+		<texto id="feed_intercomunicador_escenario2_no_usar">
+			Mejor hacemos algo más, antes de llamar a nadie.
+		</texto>
+
+		<texto id="feed_revisar_bombas_over_estado1">
+			<![CDATA[Puedes revisar las bombas de contraste y suero.]]>
+		</texto>
+		<texto id="feed_revisar_bombas_click_estado1">
+			<![CDATA[Tendré que revisarlo en detalle cuando tenga un volante que indique que hay que utilizar contraste con el paciente.]]>
+		</texto>
+		<texto id="feed_fotos_con_dardos_over">
+			<![CDATA[Puedo acceder a configurar el simulador.]]>
+		</texto>
+		<!-- VER COMO SE LEVANTA LA VENTANA DE MENU -->
+		<texto id="feed_fotos_con_dardos_op_si">
+			<![CDATA[Te dejo solo un momento para que puedas configurar el simulador. Cuando termines pincha en el botón "Aceptar" para guardar tus cambios.]]>
+		</texto>
+		<texto id="feed_fotos_con_dardos_op_no">
+			<![CDATA[Fiuuu..., menos mal.]]>
+		</texto>
+
+		<!-- Escena 1 :: Mesa TAC -->
+		<texto id="feed_revisar_mesa_tac_over">
+			<![CDATA[Ésta es la mesa donde se coloca el paciente. Debería revisarla.]]>
+		</texto>
+		<texto id="feed_revisar_mesa_tac_click">
+			<![CDATA[Es bastante impresionante. Cuando haya escogido un volante será el momento de revisarla en detalle.]]>
+		</texto>
+
+		<!-- FEEDS CABINA SOFT -->
+		<texto id="feed_pc_over"><![CDATA[Puedo revisar y utilizar el equipo de software.]]></texto>
+		<texto id="feed_pc_op1"><![CDATA[Revisar el equipo de software.]]></texto>
+		<texto id="feed_pc_op2"><![CDATA[Utilizar el software.]]></texto>
+		<texto id="feed_revisar_cabina_soft_over">
+			Esa puerta lleva a la cabina de software. Desde ese lugar se
+			controla todo el proceso.
+		</texto>
+		<texto id="feed_revisar_cabina_soft_entrar">
+			Vamos a la sala de control.
+		</texto>
+		<!-- feed de la cabina -->
+		<texto id="feed_recien_ingresado_cabina_tac">
+			Aunque parezca una sala pequeña, este es el auténtico corazón del
+			proceso. Desde el ordenador se realiza el estudio y se obtienen las
+			imágenes. Lo que aquí se realice repercutirá en el resultado final.
+		</texto>
+		<texto id="feed_revisar_cabina_soft_noentrar">
+			Tengo que hacer varias cosas antes de entrar.
+		</texto>
+
+		<texto id="feed_revisar_equipo_software_over_string"><![CDATA[Cuando tenga un paciente será necesario que revise el equipo. Esto debo tenerlo presente luego.]]></texto>
+		<texto id="feed_intercomunicador_escenario3_hablar_paciente_over"><![CDATA[Mientras utilizo el software puedo hablar con el paciente a través del intercomunicador. Ahora no lo veo muy necesario.]]></texto>
+		<texto id="feed_utilizar_equipo_software_over_string"><![CDATA[Aún no puedo utilizarlo. Tengo tareas pendientes.]]></texto>
+
+		<texto id="feed_salir_sala_software_over"><![CDATA[La puerta de salida de la sala de software]]></texto>
+
+		<texto id="feed_salir_sala_software_opsalir">
+			<![CDATA[Fue bonito mientras duró. Ahora necesito un volante y un paciente antes de volver aquí.]]>
+		</texto>
+		<texto id="feed_salir_sala_software_opnosalir">
+			<![CDATA[Prefiero no salir todavía.]]>
+		</texto>
+		<texto id="feed_salir_sala_tac_over">
+			La puerta de salida de la sala de TAC
+		</texto>
+		<texto id="feed_salir_sala_tac_opsalir"><!-- como las puertas van a cualquier lugar, queda obsoleto -->
+			Volvamos a la sala de descanso. Hay algo que quiero consultar.
+		</texto>
+		<texto id="feed_salir_sala_tac_opnosalir">
+			Prefiero no salir todavía
+		</texto>
+
+		<texto id="feed_aviso_ipod">
+			Ese sonido… Tengo un nuevo mensaje en mi IPOD. Parece un mensaje del
+			jefe de técnicos. Seguramente sea un informe del trabajo que llevo
+			hecho. Siempre es bueno que alguien nos indique lo que hacemos mal…
+			y lo que hacemos bien.
+		</texto>
+		<!-- Feedbacks estado 3 -->
+		<texto id="feed_intercomunicador_over_estado3">
+			Ya tengo un volante. Tengo que centrarme en el mismo.
+		</texto>
+		<texto id="feed_radio_over_estado3">
+			Hay interferencias. No parece funcionar.
+		</texto>
+		<texto id="feed_intercomunicador_escenario2_over_estado3">
+			Éste es el intercomunicador. Puedo llamar a Carmen o al celador.
+		</texto>
+		<texto id="feed_intercomunicador_escenario2_opcelador">
+			Quiere que lleve al paciente.
+		</texto>
+		<texto id="feed_intercomunicador_escenario2_opcelador_traerpaciente">
+			-Sí, por favor. -Ahora mismo.
+		</texto>
+		<texto
+			id="feed_intercomunicador_escenario2_opcelador_notraerpaciente">
+			-Emmm… no. Aún no. -Avíseme cuando necesite que lo lleve.
+		</texto>
+		<texto id="feed_intercomunicador_escenario2_opcarmen">
+			-Hola Carmen, ¿podrías venir? -¿Has mandado a traer al paciente?
+			-Tú: Mmmm… no. - Avísame cuando esté el paciente, y recuerda que hay
+			que revisar los equipos antes de llamarle
+		</texto>
+		<texto id="feed_intercomunicador_escenario2_opnollamar">
+			-No estoy muy seguro.
+		</texto>
+
+		<!-- Estado 3 :: Bombas -->
+		<texto id="feed_revisar_bombas_over_estado3">
+			<![CDATA[Ésta es la bomba que se utiliza para el contraste.]]>
+		</texto>
+		<!-- Estado 5 :: Bombas -->
+		<texto id="feed_revisar_bombas_over_estado5">
+			<![CDATA[No debería hacer esto con el paciente delante, tendría que haberlo tenido en cuenta antes.]]>
+		</texto>
+		<texto id="feed_revisar_bombas_opcion1_estado3">
+			<![CDATA[Revisar la bomba de contraste.]]>
+		</texto>
+		<texto id="feed_revisar_bombas_opcion2_estado3">
+			<![CDATA[No revisarla.]]>
+		</texto>
+		<texto id="feed_revisar_bombas_oprevisar">
+			<![CDATA[Realizado. Siempre hay que revisar la maquinaria antes de que el celador traiga al paciente.]]>
+		</texto>
+		<texto id="feed_revisar_bombas_oprevisar_estado5">
+			<![CDATA[Debería de haberlo hecho antes, pero ya está revisada.]]>
+		</texto>
+
+		<texto id="feed_revisar_bombas_opnorevisar">
+			<![CDATA[Será mejor revisarla después. Quizá Carmen pueda ayudarme.]]>
+		</texto>
+
+		<!-- Estado 3 :: Mesa TAC -->
+		<texto id="feed_revisar_mesa_tac_over_estado3">
+			<![CDATA[Persona precavida vale por dos. Necesito revisar la máquina.]]>
+		</texto>
+		<texto id="feed_revisar_mesa_tac_opcion1">
+			<![CDATA[Revisar la máquina de TAC.]]>
+		</texto>
+		<texto id="feed_revisar_mesa_tac_opcion2">
+			<![CDATA[No revisarla.]]>
+		</texto>
+		<texto id="feed_revisar_mesa_tac_oprevisar">
+			<![CDATA[Realizado. Hay que velar siempre por el paciente y su seguridad. Por eso es tan importante revisar la máquina.]]>
+		</texto>
+		<texto id="feed_revisar_mesa_tac_opnorevisar">
+			<![CDATA[No creo que sea el momento. Quizá luego.]]>
+		</texto>
+
+
+
+		<texto id="feed_fotos_con_dardos_over_estado3">
+			<![CDATA[Debajo de la foto, están los controles para configurar el simulador.]]>
+		</texto>
+
+		<texto id="feed_revisar_equipo_software_over_estado3_string"><![CDATA[Mejor cuando vaya a empezar a trabajar.]]></texto>
+		<texto
+			id="feed_intercomunicador_escenario3_hablar_paciente_over_estado3"><![CDATA[Vaya, sigo sin tener paciente. Debo llamar al celador.]]></texto>
+		<texto
+			id="feed_intercomunicador_escenario3_hablar_paciente_over_estado5"><![CDATA[Usar el intercomunicador para hablar con el paciente.]]></texto>
+		<texto id="feed_utilizar_equipo_software_over_estado3_string"><![CDATA[Por muchas ganas que tenga de utilizarlo, necesito tener un paciente antes.]]></texto>
+		<texto id="feed_utilizar_equipo_software_over_estado5_string"><![CDATA[Necesito realizar otras tareas antes de comenzar a utilizar el equipo de software.]]></texto>
+
+		<texto id="feed_salir_sala_software_over_estado3">
+			Nunca me han gustado las salas tan vacías. Vayamos a otro lugar.
+		</texto>
+		<!-- Fin feedbacks estado 3 -->
+		<!-- Feedbacks estado 5 -->
+		<texto id="feed_intercomunicador_escenario2_over_estado5">
+			Puedo llamar al celador o bien llamar a Carmen.
+		</texto>
+		<texto
+			id="feed_intercomunicador_escenario2_llamar_celador_estado5_titulo">
+			<![CDATA[¿Ha terminado con el paciente?]]>
+		</texto>
+		<texto
+			id="feed_intercomunicador_escenario2_llamar_celador_estado5_respuesta1">
+			<![CDATA[Aún no.]]>
+		</texto>
+		<texto
+			id="feed_intercomunicador_escenario2_llamar_celador_estado5_respuesta2">
+			<![CDATA[Avísame cuando termines.]]>
+		</texto>
+
+		<texto id="feed_intercomunicador_escenario2_llamar_enfermera_estado5">
+			Llamar a Carmen.
+		</texto>
+
+		<texto
+			id="feed_intercomunicador_escenario2_llamar_enfermera_hablar_dialogo1_op1">
+			Hola Carmen. ¿Podrías venir?
+		</texto>
+		<texto
+			id="feed_intercomunicador_escenario2_llamar_enfermera_nohablar_dialogo1_op2">
+			Lo siento, no quería molestarte.
+		</texto>
+
+		<texto
+			id="feed_intercomunicador_escenario2_llamar_enfermera_nohablar_dialogo2_titulo">
+			¿Necesitas algo?
+		</texto>
+		<texto
+			id="feed_intercomunicador_escenario2_llamar_enfermera_nohablar_dialogo2_respuesta">
+			¿Podrías venir?
+		</texto>
+
+		<texto
+			id="feed_intercomunicador_escenario2_llamar_enfermera_nohablar_dialogo3_respuesta">
+			Sí, no te preocupes.
+		</texto>
+
+		<texto id="feed_revisar_mesa_tac_over">
+			<![CDATA[Ésta es la mesa donde se coloca el paciente. Debería revisarla.]]>
+		</texto>
+		<!-- Estado 5 :: Mesa TAC -->
+		<texto id="feed_revisar_mesa_tac_click_estado5">
+			<![CDATA[No debería hacer esto con el paciente delante. Aunque en este caso no tengo otra opción.]]>
+		</texto>
+		<texto id="feed_revisar_mesa_tac_oprevisar_estado5">
+			<![CDATA[Revisada. Mejor tarde que nunca.]]>
+		</texto>
+		<texto id="feed_revisar_mesa_tac_opnorevisar_estado5">
+			<![CDATA[Definitivamente no es el momento.]]>
+		</texto>
+
+		<texto id="feed_fotos_con_dardos_over_estado5">
+			<![CDATA[Debajo de la foto, están los controles para configurar el simulador.]]>
+		</texto>
+		<!-- 111 -->
+		<texto id="feed_revisar_equipo_software_over_estado5">
+			<![CDATA[Debo de revisar el equipo de software antes de empezar a manejarlo.]]>
+		</texto>
+		<texto id="feed_revisar_equipo_software_oprevisar">
+			<![CDATA[¡Revisado y funcionando!]]>
+		</texto>
+
+
+
+		<!-- Mensajes NERVIOSISMO -->
+		<texto id="feed_nerviosismo_calmado">
+			<![CDATA[El paciente se encuentra calmado.]]>
+		</texto>
+		<texto id="feed_nerviosismo_nervioso">
+			<![CDATA[El paciente se encuentra nervioso.]]>
+		</texto>
+		<texto id="feed_nerviosismo_histerico">
+			<![CDATA[El paciente se encuentra histérico.]]>
+		</texto>
+
+		<!-- ****************************************DIALOGOS*********************************************** -->
+		<!-- *** DIALOGO ENFERMERA*** -->
+		<texto id="string0"><![CDATA[Habla con Carmen]]></texto>
+		<texto id="string0a"><![CDATA[¿Puedes ayudarme a resolver algunas dudas?]]></texto>
+		<texto id="string0b"><![CDATA[Durante todo el proceso, ¿cuándo debería llamarte?]]></texto>
+		<texto id="string0c"><![CDATA[¿Puedes contarme algo sobre los pacientes?]]></texto>
+		<texto id="string0d"><![CDATA[Hablamos luego.]]></texto>
+		<texto id="string0e"><![CDATA[Hablaré con ella más adelante.]]></texto>
+		<texto id="string1"><![CDATA[Parece que va a ser un día tranquilo, aunque creo que tienes varios volantes esperando. Ten cuidado que no se te acumulen.]]></texto>
+		<texto id="string1a"><![CDATA[¿Dónde están los volantes?]]></texto>
+		<texto id="string1b"><![CDATA[¿Cómo puedo entrar en la sala de tomografía?]]></texto>
+		<texto id="string1c"><![CDATA[¿Por dónde debo empezar?]]></texto>
+		<texto id="string1d"><![CDATA[¿Puedes explicarme algo más sobre el contraste?]]></texto>
+		<texto id="Carmensays"><![CDATA[Carmen dice:]]></texto>
+		<texto id="celadorsays"><![CDATA[Celador dice:]]></texto>
+		<texto id="Jefasays"><![CDATA[La jefa de radiología dice:]]></texto>
+		<texto id="Personajesays"><![CDATA[Tú dices:]]></texto>
+		<texto id="Pacientesays"><![CDATA[El paciente dice:]]></texto>
+
+
+		<texto id="string1a_rta"><![CDATA[Suelen estar ordenados en los archivadores del escritorio.]]></texto>
+		<texto id="string1b_rta"><![CDATA[Es la puerta que está situada cerca de la bata. No te olvides de ponértela antes de entrar.]]></texto>
+		<texto id="string1c_rta"><![CDATA[Ponte la bata, elige un volante y entra en la sala de TAC. Es bastante sencillo.]]></texto>
+		<texto id="string1d_rta"><![CDATA[Algunos volantes piden que se inyecte contraste. Primero debes recordarme que revisemos la bomba, luego tranquilizamos al paciente y finalmente me pides que le inyecte el contraste. Acuérdate de esto cuando estés frente al paciente. ]]></texto>
+		<texto id="string2"><![CDATA[Puedo ayudarte a tratar con los pacientes, y también puedes avisarme si necesitas poner contraste.]]></texto>
+		<texto id="string2a"><![CDATA[¿Puedes explicarme un poco más sobre cómo interactuar con los pacientes?]]></texto>
+		<texto id="string2b"><![CDATA[Perfecto. De todos modos, siempre se me ha dado bien tratar con los pacientes. ]]></texto>
+		<texto id="string2c"><![CDATA[Algunos pacientes llegan muy nerviosos a la sala de tomografía, mientras que otros son bastante tranquilos. Hablando con ellos podrás distinguirlos sin problemas. ]]></texto>
+		<texto id="string2d"><![CDATA[¿Qué hago si están muy nerviosos? ]]></texto>
+		<texto id="string2e"><![CDATA[Habla con ellos y tranquilízalos, o bien deja que yo me encargue.]]></texto>
+		<texto id="string3"><![CDATA[Algunos pacientes pueden ser algo complicados. Puedo ayudarte a tranquilizarlos. Esto es un trabajo en equipo. ]]></texto>
+		<texto id="string4"><![CDATA[ Avísame cuando me necesites.]]></texto>
+		<!-- *** FIN DIALOGO ENFERMERA*** -->
+		<!-- *** DIALOGO BANDEJA*** -->
+		<texto id="stringBandejaClick"><![CDATA[Elige tu caso:]]></texto>
+		<texto id="stringQueHacer"><![CDATA[Tú decides:]]></texto>
+		<texto id="bandeja_click_volAzar"><![CDATA[Realizar un volante al azar.]]></texto>
+		<texto id="bandeja_click_volPracticar"><![CDATA[Realizar un volante para practicar.]]></texto>
+		<texto id="bandeja_click_volLibre"><![CDATA[Realizar un volante libremente.]]></texto>
+		<texto id="bandeja_click_volAbandonar"><![CDATA[No elegir volante.]]></texto>
+		<texto id="feed_bandeja_over_estado2"><![CDATA[Ya he elegido un volante y tengo que terminarlo.]]></texto>
+		<!-- *** FIN DIALOGO BANDEJA*** -->
+		<!-- *** DIALOGO BATA*** -->
+		<texto id="feed_bata_tomar"><![CDATA[Ponerte la bata.]]></texto>
+		<texto id="feed_bata_no_tomar"><![CDATA[No ponerte la bata.]]></texto>
+		<!-- *** DIALOGO CAFETERA *** -->
+		<texto id="stringOpciones"><![CDATA[Opciones:]]></texto>
+		<texto id="stringTuDices"><![CDATA[Tú dices:]]></texto>
+		<texto id="stringTuDecides"><![CDATA[Tú decides:]]></texto>
+		<texto id="string_cafe_tomar"><![CDATA[Tomar café.]]></texto>
+		<texto id="string_cafe_no_tomar"><![CDATA[No tomar café.]]></texto>
+		<!-- *** OPCIONES DE LIBROS*** -->
+		<texto id="string_ver_libros"><![CDATA[Consultar libros.]]></texto>
+		<texto id="string_no_ver_libros"><![CDATA[No consultar libros.]]></texto>
+		<!-- *** OPCIONES DE CONFIGURACIÓN*** -->
+		<texto id="string_fotos_con_dardos_click"><![CDATA[ Mmmm... un momento. ¿Tú no serás el jefe?]]></texto>
+		<texto id="string_soy_jefe"><![CDATA[Configurar el simulador.]]></texto>
+		<texto id="string_no_soy_jefe"><![CDATA[No configurar el simulador.]]></texto>
+		<texto id="string_Partida"><![CDATA[Cargar/Guardar partidas.]]></texto>
+		<texto id="string_cargar_estado"><![CDATA[Cargar estado.]]></texto>
+		<texto id="string_guardar_estado"><![CDATA[Guardar estado.]]></texto>
+		<texto id="string_no_guardar_estado"><![CDATA[Salir]]></texto>
+
+		<!-- *** OPCIONES DE INTERCOMUNICADOR SALA TAC*** -->
+		<texto id="string_intercomunicador_escenario2_llamar_celador"><![CDATA[Llamar al celador para que traiga al paciente.]]></texto>
+		<texto id="string_celador_llevar_paciente"><![CDATA[Llamar al celador para que se lleve al paciente.]]></texto>
+		<texto id="string_intercomunicador_escenario2_llamar_enfermera"><![CDATA[Llamar a Carmen para que venga a ver al paciente.]]></texto>
+		<texto id="string_intercomunicador_escenario2_no_llamar"><![CDATA[Seguir interactuando con la sala.]]></texto>
+		<texto id="string_llamas_Enfermera"><![CDATA[Llamas a Carmen.]]></texto>
+		<texto id="string_carmen_podrias_vernir"><![CDATA[Pedir a Carmen que venga.]]></texto>
+		<texto id="string_carmen_no_avisarle_aun"><![CDATA[No avisarle aún.]]></texto>
+		<!--
+			<![CDATA[¿Has mandado traer al paciente?]]>-->
+		-->
+		<texto id="string_carmen_trajiste_paciente">
+			<![CDATA[Primero tienes que llamar al paciente, y luego me avisas para que te ayude.]]>
+		</texto>
+		<texto id="string_no_traje_paciente"><![CDATA[Mmmm... no.]]></texto>
+		<texto id="string1a_avisame_cuando_este_paciente"><![CDATA[Avísame cuando esté el paciente, y recuerda que hay que revisar los equipos antes de llamarle.]]></texto>
+
+
+		<texto id="string_quiere_lleve_paciente"><![CDATA[¿Quiere que lleve al paciente?]]></texto>
+		<texto id="string_celador_traer_paciente"><![CDATA[Sí por favor.]]></texto>
+		<texto id="string_celador_no_traer_paciente"><![CDATA[Emmm… no. Aún no.]]></texto>
+		<texto id="string_celador_trae_paciente_rta"><![CDATA[Ahora mismo...]]></texto>
+		<texto id="string_celador_no_trae_paciente_rta"><![CDATA[Avíseme cuando necesite que lo lleve.]]></texto>
+
+		<texto id="texto_personaje_final_simulacion">
+			<![CDATA[Creo que he hecho un buen trabajo. Repasemos el informe del supervisor.]]>
+		</texto>
+
+		<!-- ****************************************FIN DIALOGOS******************************************* -->
+
+		<texto id="fin_tac_paciente_over">
+			<![CDATA[Puedes hablar con el paciente.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion1">
+			<![CDATA[Ya hemos terminado. Todo ha salido correctamente. El doctor le explicará los resultados de las pruebas.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion1_01">
+			<![CDATA[Gracias. Ha sido más sencillo de lo que pensaba.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion1_01_01">
+			<![CDATA[Ahora avisaré al celador para que le acompañe a la salida.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion2">
+			<![CDATA[¿Qué tal se encuentra? ¿Necesita alguna cosa? ]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion2_01">
+			<![CDATA[Me encuentro muy bien, gracias.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion2_01_01">
+			<![CDATA[Ahora avisaré al celador para que le acompañe a la salida.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion3">
+			<![CDATA[El TAC ha salido correctamente. El médico se encargará de interpretarlo y le comentará los resultados. La enfermera llamará al celador y le acompañarán a la salida.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion3_01">
+			<![CDATA[Gracias por todo.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion4">
+			<![CDATA[Puede usted abandonar la sala, ya hemos terminado.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion4_01">
+			<![CDATA[...]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion4_01_01">
+			<![CDATA[Llamaré al celador.]]>
+		</texto>
+		<texto id="fin_tac_paciente_opcion5">
+			<![CDATA[Hablamos luego.]]>
+		</texto>
+
+		<texto id="fin_tac_intercomunicador_over">
+			<![CDATA[Puedes utilizar el intercomunicador.]]>
+		</texto>
+		<texto id="fin_tac_intercomunicador_click">
+			<![CDATA[Si llamo al celador, se llevará al paciente.]]>
+		</texto>
+		<texto id="fin_tac_intercomunicador_opcion1">
+			<![CDATA[Hola, ¿podría retirar al paciente?]]>
+		</texto>
+		<texto id="fin_tac_intercomunicador_opcion1_01">
+			<![CDATA[¿Ya han terminado?]]>
+		</texto>
+		<texto id="fin_tac_intercomunicador_opcion1_01_01">
+			<![CDATA[Sí, ya está.]]>
+		</texto>
+		<texto id="fin_tac_intercomunicador_opcion1_01_01b">
+			<![CDATA[Debería haberme despedido del paciente. No debería comportarme de un modo tan frío. Estoy aquí para ayudarles.]]>
+		</texto>
+		<texto id="fin_tac_intercomunicador_opcion2">
+			<![CDATA[Lo siento, me equivoqué.]]>
+		</texto>
+
+		<texto id="fin_tac_enfermera_over">
+			<![CDATA[Puedes hablar con la enfermera.]]>
+		</texto>
+		<texto id="fin_tac_enfermera_opcion1">
+			<![CDATA[¿Podrías despedir al paciente y encargarte de llamar al celador?]]>
+		</texto>
+		<texto id="fin_tac_enfermera_opcion1_01">
+			<![CDATA[Por supuesto, pero siempre es bueno que les dediques unas palabras.]]>
+		</texto>
+		<texto id="fin_tac_enfermera_opcion2">
+			<![CDATA[Quería agradecerte toda la ayuda que me has prestado, Carmen.]]>
+		</texto>
+		<texto id="fin_tac_enfermera_opcion2_01">
+			<![CDATA[Sólo hago mi trabajo, pero gracias. ]]>
+		</texto>
+		<texto id="fin_tac_enfermera_opcion3">
+			<![CDATA[Hablamos luego.]]>
+		</texto>
+		<texto id="fin_tac_enfermera_opcion3_01">
+			<![CDATA[No te preocupes.]]>
+		</texto>
+		<texto id="string_alert_mesa_revisada">
+			<![CDATA[Realizado. La mesa de tomografía ya ha sido revisada.]]>
+		</texto>
+		<texto id="string_alert_bomba_revisada">
+			<![CDATA[Ya esta revisada y preparada.]]>
+		</texto>
+		<texto id="string_alert_soft_revisado">
+			<![CDATA[Realizado. El quipo de software ha sido verificado.]]>
+		</texto>
+		<texto id="string_contraste_ya_aplicado">
+			<![CDATA[No necesito volver a aplicar el contraste.]]>
+		</texto>
+		<texto id="stringVolantes">
+			<![CDATA[<font color='#666666'>Protocolo: </font><font color='#0066FF' ><b>$PROTOCOLO</b></font><br /><font color='#666666' >Especificaciones del protocolo: </font><br/><font color='#0066FF' ><b>$ESPECIFICACIONES</b></font><br/><font color='#666666' >Reconstrucciones óseas: </font><br/><font color='#0066FF' ><b>$RECONS</b></font><br/><font color='#666666' >Prioridad: </font><font color='#0066FF' ><b>$URGENTE</b></font><br /><font color='#666666' >Región: </font><font color='#0066FF' ><b>$REGION</b></font><br /><font color='#666666' >Contraste: </font><font color='#0066FF' ><b>$CONTRASTE</b></font><br /><br /><font size='16' color='#666666' >$TITULO2</font></h2><br/><br/><font color='#666666' >DNI: </font><font color='#0066FF' ><b>$DNI</b></font><br /><font color='#666666' >Nombre: </font><font color='#0066FF' ><b>$NOMBRE</b></font><br /><font color='#666666' >Sexo: </font><font color='#0066FF' ><b>$SEXO</b></font><br />]]>
+		</texto>
+
+		<!-- Mensaje de control en objetos de metal -->
+		<texto id="str_dialogo_preg_control_01_op1"><![CDATA[¿Podría usted responder a unas preguntas de control?]]></texto>
+		<texto id="str_dialogo_preg_control_01_rta"><![CDATA[Sí.]]></texto>
+		<texto id="str_dialogo_preg_control_02_op1"><![CDATA[¿Lleva alguna joya de metal?]]></texto>
+		<texto id="str_dialogo_preg_control_02_op1_caso9"><![CDATA[¿Lleva su hijo algún colgante de metal?]]></texto>
+		<texto id="str_dialogo_preg_control_02_rta"><![CDATA[No.]]></texto>
+		<texto id="str_dialogo_preg_control_03_op1"><![CDATA[¿Utiliza dentadura postiza?]]></texto>
+		<texto id="str_dialogo_preg_control_03_op1_caso9"><![CDATA[¿Utiliza aparato de ortodoncia?]]></texto>
+
+		<texto id="str_dialogo_preg_control_03_rta"><![CDATA[No.]]></texto>
+		<texto id="str_dialogo_preg_control_04_op1"><![CDATA[¿Lleva usted un audífono?]]></texto>
+		<texto id="str_dialogo_preg_control_04_op1_caso9"><![CDATA[¿Lleva su hijo audífono?]]></texto>
+
+		<texto id="str_dialogo_preg_control_04_rta"><![CDATA[No.]]></texto>
+		<texto id="str_dialogo_preg_control_05_op1"><![CDATA[¿Usa aparato de ortodoncia?]]></texto>
+		<texto id="str_dialogo_preg_control_05_rta"><![CDATA[No.]]></texto>
+		<texto id="str_dialogo_preg_control_06_op1"><![CDATA[¿Puede indicarme si utiliza algún complemento que incorpore metal?]]></texto>
+		<texto id="str_dialogo_preg_control_06_op1_caso9"><![CDATA[¿Lleva su hijo algún complemento que tenga metal?]]></texto>
+
+		<texto id="str_dialogo_preg_control_06_rta"><![CDATA[Ahora mismo no llevo ninguno.]]></texto>
+		<texto id="str_dialogo_preg_control_06_rta_caso9"><![CDATA[Ahora mismo no lleva ninguno.]]></texto>
+
+		<texto id="str_dialogo_preg_control_07_op1"><![CDATA[Gracias por colaborar.]]></texto>
+		<texto id="str_pre_software"><![CDATA[Antes de continuar tengo que salir de la sala para evitar la radiación. Cuando termines el proceso volveré para despedir al paciente.]]></texto>
+
+		<!-- Dialogos Aleatorios -->
+		<texto id="str_parece_hiperventilado"><![CDATA[Parece que el paciente está hiperventilado.]]></texto>
+		<texto id="str_random_msg_1_dialogo_1"><![CDATA[Vamos a intentar que su respiración vuelva ser regular. Inhale y exhale suavemente en forma pausada... ¿Cómo se siente ahora?]]></texto>
+		<texto id="str_random_msg_1_dialogo_1_rta"><![CDATA[Mucho mejor, gracias. Me ha afectado un poco el ruido de la máquina.]]></texto>
+		<texto id="str_random_msg_1_dialogo_2"><![CDATA[No se preocupe. Voy a continuar con el estudio. Cualquier inconveniente no dude en avisarme.]]></texto>
+		<texto id="str_movimiento_excesivo"><![CDATA[El paciente está nervioso. Se mueve demasiado.]]></texto>
+		<texto id="str_random_msg_2_dialogo_1"><![CDATA[Intente permanecer inmóvil para así evitar que las imágenes resulten defectuosas. No se preocupe por el sonido.]]></texto>
+		<texto id="str_random_msg_2_dialogo_1_rta"><![CDATA[Gracias, me encuentro muy bien ahora.]]></texto>
+		<texto id="str_random_msg_2_dialogo_2"><![CDATA[Perfecto, continuaré con el estudio.]]></texto>
+
+		<texto id="string_no_utilizar_intercom"><![CDATA[No utilizar el intercomunicador.]]></texto>
+
+		<texto id="string_prueba">
+			<![CDATA[Esto es una prueba y no debe verse....]]>
+		</texto>
+		<texto id="string_agus_juego1"><![CDATA[Juego 1]]></texto>
+		<texto id="string_agus_juego2"><![CDATA[Juego 2]]></texto>
+
+		<texto id="no_hay_volantes_texto"><![CDATA[Parece que no hay volantes en la bandeja... Es un buen momento para llamar a Luisa y repasar juntos el proceso.]]></texto>
+
+		<texto id="advertencia_no_reviso_maquina_tac">
+			Olvidé revisar el imán. Por suerte no ha fallado, pero debo tenerlo
+			presente luego.
+		</texto>
+		<texto id="error_no_reviso_maquina_tac">
+			No revisaste la máquina de TC.
+		</texto>
+		<texto id="str_"><![CDATA[]]></texto>
+
+		<!-- Cartel anatomico -->
+		<texto id="feed_cartel_anatomico_over"><![CDATA[Aquí puedo revisar los conceptos.]]></texto>
+		<texto id="str_mirar_cartel"><![CDATA[Mirar el cartel anatómico.]]></texto>
+		<texto id="str_no_mirar_cartel"><![CDATA[No mirar el cartel anatómico.]]></texto>
+		<texto id="str_alerta_revisemos_protocolos"><![CDATA[Revisemos algunos conceptos.]]></texto>
+		<texto id="str_entre_sala_tac_opt"><![CDATA[La puerta ha quedado bien cerrada y además la luz externa está encendida para que nadie entre.]]></texto>
+
+		<!-- SIM 66 EXPANSION: ROE  -->
+		<texto id="str_vamos_a_saludar_expansion_1"><![CDATA[Buenos días. Soy el técnico encargado de realizar el TAC. Me encargaré de que todo salga lo mejor posible ocasionándoles las mínimas molestias posibles.]]></texto>
+		<texto id="str_vamos_a_saludar_expansion_2"><![CDATA[La exploración por TAC se utiliza para el diagnóstico y control de muchas enfermedades como son el cáncer, infecciones, dolores abdominales, dolores de cabeza o cambios relacionados con lesiones.]]></texto>
+		<texto id="str_vamos_a_saludar_expansion_3"><![CDATA[Lo cierto es que la mayoría de los exámenes por TAC son rápidos sencillos y sin dolor. Con los dispositivos de exploración por TAC modernos, su hijo sólo oirá suaves zumbidos y chasquidos mientras el dispositivo de exploración gira a su alrededor.]]></texto>
+		<texto id="str_vamos_a_saludar_expansion_4"><![CDATA[Lo más importante son las medidas de seguridad que deben aplicarse durante el proceso. Usted deberá permanecer durante el proceso junto a su hijo.]]></texto>
+		<texto id="str_vamos_a_saludar_expansion_5"><![CDATA[A su vez, tendrá que utilizar guantes y delantal plomado y mantenerse durante el proceso alejado del haz.]]></texto>
+		<texto id="str_caso_sin_contraste_menu_opcion_02_caso9"><![CDATA[Comprobemos los datos de su hijo con los que hay en el volante para asegurarnos de que está todo correcto.]]></texto>
+		<texto id="str_caso_sin_contraste_menu_opcion_03_caso9"><![CDATA[Comprobemos que no lleva objetos de metal.]]></texto>
+		<texto id="str_dialog_extra_objmetal"><![CDATA[Es imprescindible retirar todos los objetos de metal, para que luego no se produzca ningún problema.]]></texto>
+		<texto id="str_caso_sin_contraste_menu_opcion_04_caso9"><![CDATA[Gracias por tranquilizarnos. La verdad es que estamos muy preocupados.]]></texto>
+
+		<!-- FIN SIM 66 EXPANSION: ROE  -->
+	</textos>
+	<alertas>
+		<alerta
+			id="feed_tomar_bata_optomar"
+			textid="feed_tomar_bata_optomar_text"
+			avatar="Personaje" />
+		<alerta
+			id="alerta_revisemos_protocolos"
+			goto="mapa_conceptual"
+			textid="str_alerta_revisemos_protocolos"
+			avatar="Personaje" />
+
+		<alerta
+			id="alert_no_reviso_maquina_tac"
+			textid="advertencia_no_reviso_maquina_tac"
+			avatar="Personaje"
+			dispatchs="eval_mensaje_siguiente" />
+		<!-- Correccion Natalia Caso enfermera y mensaje de retirada -->
+		<alerta
+			id="alert_no_reviso_maquina_tac_contraste"
+			textid="advertencia_no_reviso_maquina_tac"
+			avatar="Personaje"
+			goto="pre_software" />
+
+		<alerta
+			id="feed_simulacion_mas_50min_1_alert"
+			textid="feed_simulacion_mas_50min_1"
+			avatar="Personaje" />
+
+		<alerta
+			id="feed_simulacion_mas_50min_2_alert"
+			textid="feed_simulacion_mas_50min_2"
+			avatar="Personaje" />
+
+		<alerta
+			id="feed_simulacion_mas_50min_3_alert"
+			textid="feed_simulacion_mas_50min_3"
+			avatar="Personaje" />
+
+		<alerta
+			id="alert_guardar_sesion_sinvolante"
+			textid="guardar_sesion_sinvolante"
+			avatar="Personaje" />
+
+		<alerta
+			id="alert_no_hay_volantes"
+			textid="no_hay_volantes_texto"
+			avatar="Personaje" />
+
+		<!-- Tomar Cafe -->
+
+		<alerta
+			id="alert_maquina_cafe_op1_1"
+			textid="feed_maquina_cafe_op1_1"
+			avatar="Personaje" />
+
+		<alerta
+			id="feed_bandeja_opazar"
+			textid="string_bandeja_opazar"
+			avatar="Personaje" />
+		<alerta
+			id="feed_bandeja_oppracticar"
+			textid="string_bandeja_oppracticar"
+			avatar="Personaje" />
+		<alerta
+			id="feed_bandeja_opllibre"
+			textid="string_bandeja_opllibre"
+			avatar="Personaje" />
+		<alerta
+			id="feed_bandeja_opnoelegir"
+			textid="string_bandeja_opnoelegir"
+			avatar="Personaje" />
+
+		<!-- Estado 1 :: Bombas -->
+		<alerta
+			id="feed_revisar_bombas_alert"
+			textid="feed_revisar_bombas_click_estado1"
+			avatar="Personaje" />
+		<alerta
+			id="feed_revisar_bombas_oprevisar_alert"
+			textid="feed_revisar_bombas_oprevisar"
+			avatar="Personaje" />
+		<alerta
+			id="feed_revisar_bombas_oprevisar_estado5_alert"
+			textid="feed_revisar_bombas_oprevisar_estado5"
+			avatar="Personaje" />
+		<alerta
+			id="feed_revisar_bombas_opnorevisar_alert"
+			textid="feed_revisar_bombas_opnorevisar"
+			avatar="Personaje" />
+
+		<!-- Estado 1 :: Mesa Tac -->
+		<alerta
+			id="feed_revisar_mesa_tac_estado1_alert"
+			textid="feed_revisar_mesa_tac_click"
+			avatar="Personaje" />
+		<!-- Estado 3 :: Mesa Tac -->
+		<alerta
+			id="feed_revisar_mesa_tac_opcion1_estado3_alert"
+			textid="feed_revisar_mesa_tac_oprevisar"
+			avatar="Personaje" />
+		<alerta
+			id="feed_revisar_mesa_tac_opcion2_estado3_alert"
+			textid="feed_revisar_mesa_tac_opnorevisar"
+			avatar="Personaje" />
+		<!-- Estado 5 :: Mesa Tac -->
+		<alerta
+			id="feed_revisar_mesa_tac_opcion1_estado5_alert"
+			textid="feed_revisar_mesa_tac_oprevisar_estado5"
+			avatar="Personaje" />
+		<alerta
+			id="feed_revisar_mesa_tac_opcion2_estado5_alert"
+			textid="feed_revisar_mesa_tac_opnorevisar_estado5"
+			avatar="Personaje" />
+
+
+		<!-- Estado 1 :: Sala Software :: Pc -->
+		<alerta
+			id="feed_revisar_equipo_software_over"
+			textid="feed_revisar_equipo_software_over_string"
+			avatar="Personaje" />
+		<alerta
+			id="feed_utilizar_equipo_software_over"
+			textid="feed_utilizar_equipo_software_over_string"
+			avatar="Personaje" />
+
+		<!-- Estado 3 :: Sala Software :: Pc -->
+		<alerta
+			id="feed_revisar_equipo_software_over_estado3"
+			textid="feed_revisar_equipo_software_over_estado3_string"
+			avatar="Personaje" />
+		<alerta
+			id="feed_utilizar_equipo_software_over_estado3"
+			textid="feed_utilizar_equipo_software_over_estado3_string"
+			avatar="Personaje" />
+
+		<alerta
+			id="feed_utilizar_equipo_software_over_estado5"
+			textid="feed_utilizar_equipo_software_over_estado5_string"
+			avatar="Personaje" />
+
+		<!-- Estado 5 :: Paciente -->
+		<alerta
+			id="feed_paciente_no_hablar_alert"
+			textid="feed_paciente_estado5_opcion1_respuesta"
+			avatar="Personaje" />
+
+		<alerta
+			id="feeed_crisis_no_profesional_op1_alert"
+			textid="crisis_bata_opcion1_respuesta"
+			avatar="Personaje" />
+		<alerta
+			id="feeed_crisis_no_profesional_op2_alert"
+			textid="crisis_bata_opcion2_respuesta"
+			avatar="Personaje" />
+		<alerta
+			id="feeed_crisis_no_profesional_op3_alert"
+			textid="crisis_bata_opcion3_respuesta"
+			avatar="Personaje" />
+
+		<!-- el paciente nos da el consentimiento -->
+		<!-- 
+			<alerta id="feed_con_contraste_paciente_con_consentimiento_alert"
+			textid="feed_paciente_estado5_hablando_opcion1_respuesta" avatar="Paciente" />
+		-->
+		<!-- hemos terminando el minijuego del volante -->
+		<alerta
+			id="feed_fin_juego_volante_alert"
+			textid="feed_paciente_estado5_hablando_opcion2"
+			avatar="Personaje" />
+
+		<!-- Comprobar que no lleve objetos metálicos -->
+		<alerta
+			id="feed_nada_de_metal"
+			textid="feed_paciente_estado5_hablando_opcion3_sub1_respuesta"
+			avatar="Personaje"
+			dispatchs="paciente_hablar" />
+
+		<!-- Comprobar su grado de movilidad -->
+		<alerta
+			id="feed_grado_de_movilidad"
+			textid="feed_paciente_estado5_hablando_opcion3_sub3_respuesta"
+			avatar="Paciente"
+			goto="caso_sin_contraste_menu_opcion_03_ops" />
+
+		<!-- Mensajes Alerta de NERVIOSISMO -->
+		<alerta
+			id="feed_calmado_alert"
+			textid="feed_nerviosismo_calmado"
+			avatar="Personaje"
+			goto="caso_sin_contraste_menu_opcion_03_ops" />
+		<alerta
+			id="feed_nervioso_alert"
+			textid="feed_nerviosismo_nervioso"
+			avatar="Personaje"
+			goto="caso_sin_contraste_menu_opcion_03_ops" />
+		<alerta
+			id="feed_histerico_alert"
+			textid="feed_nerviosismo_histerico"
+			avatar="Personaje"
+			goto="caso_sin_contraste_menu_opcion_03_ops" />
+		<!-- 
+			
+			<alerta id="feed_tranquilizar_con_sonrisa_alert"
+			textid="feed_paciente_estado5_hablando_opcion4_respuesta" avatar="Paciente" />
+		-->
+		<!-- 
+			<alerta id="feed_tranquilizar_gesto_seguro_alert"
+			textid="feed_paciente_estado5_hablando_opcion5_respuesta" avatar="Paciente" />
+		-->
+
+		<!-- Escenario 2 :: Crisis bombas -->
+		<alerta
+			id="feed_carmen_escenario2_crisis_bombas_opcion1_alert"
+			textid="feed_carmen_escenario2_problema_bombas_opcion1_respuesta"
+			avatar="Personaje" />
+		<alerta
+			id="feed_carmen_escenario2_crisis_bombas_opcion2_alert"
+			textid="feed_carmen_escenario2_problema_bombas_opcion2_respuesta"
+			avatar="Personaje" />
+		<alerta
+			id="feed_carmen_escenario2_crisis_bombas_opcion3_alert"
+			textid="feed_carmen_escenario2_problema_bombas_opcion3_respuesta"
+			avatar="Personaje" />
+		<alerta
+			id="feed_carmen_escenario2_crisis_bombas_opcion4_alert"
+			textid="feed_carmen_escenario2_problema_bombas_opcion4_respuesta"
+			avatar="Personaje" />
+
+		<!-- Escenario 2 :: Crisis contraste falla, paciente nervioso -->
+		<alerta
+			id="feed_carmen_escenario2_crisis_contraste_opcion1_alert"
+			textid="feed_carmen_escenario2_crisis_bombas_falla_opcion1_respuesta"
+			avatar="Personaje" />
+		<alerta
+			id="feed_carmen_escenario2_crisis_contraste_opcion2_alert"
+			textid="feed_carmen_escenario2_crisis_bombas_falla_opcion2_respuesta"
+			avatar="Personaje" />
+		<alerta
+			id="feed_carmen_escenario2_crisis_contraste_opcion3_alert"
+			textid="feed_carmen_escenario2_crisis_bombas_falla_opcion3_respuesta"
+			avatar="Personaje" />
+		<alerta
+			id="feed_carmen_escenario2_crisis_contraste_opcion4_alert"
+			textid="feed_carmen_escenario2_crisis_bombas_falla_opcion4_respuesta"
+			avatar="Personaje" />
+
+
+		<!-- Crisis :: Paciente muy nervioso para colocarlo-->
+		<!-- Se reemplazan estos 2 por paneles de dialogo 
+			<alerta id="paciente_muy_nervioso_para_colocarlo_opcion1_alert"
+			textid="paciente_muy_nervioso_para_colocarlo_opcion1_respuesta"
+			avatar="Personaje"
+			goto=""
+			dispatchs="hablar_afablemente" />
+			<alerta id="paciente_muy_nervioso_para_colocarlo_opcion2_alert"
+			textid="paciente_muy_nervioso_para_colocarlo_opcion2_respuesta"
+			avatar="Personaje"
+			goto=""
+			dispatchs="ofrecer_argumentos_logicos" />
+		-->
+		<alerta
+			id="paciente_muy_nervioso_para_colocarlo_opcion3_alert"
+			textid="paciente_muy_nervioso_para_colocarlo_opcion3_respuesta"
+			avatar="Personaje" />
+
+		<!--  Tú: Ya está colocado -->
+		<alerta
+			id="paciente_esta_colocado_alert"
+			textid="paciente_esta_colocado"
+			avatar="Personaje" />
+
+
+		<!-- borrar desde -->
+		<alerta
+			id="alerta_nuevo_estado"
+			textid="cambiaste_estado"
+			avatar="Personaje" />
+		<!-- borrar hasta aqui -->
+
+		<!-- Alert mesa revisada de la sala TAC-->
+		<alerta
+			id="alert_mesa_revisada"
+			textid="string_alert_mesa_revisada"
+			avatar="Personaje" />
+		<!-- Alert bombas revisadas de la sala TAC-->
+		<alerta
+			id="alert_bomba_revisada"
+			textid="string_alert_bomba_revisada"
+			avatar="Personaje" />
+		<!-- Alert equipo revisado de la sala software-->
+		<alerta
+			id="alert_soft_revisado"
+			textid="string_alert_soft_revisado"
+			avatar="Personaje" />
+		<alerta
+			id="alerta_contraste_ya_aplicado"
+			textid="string_contraste_ya_aplicado"
+			avatar="Personaje" />
+
+		<alerta
+			id="prueba"
+			textid="string_prueba"
+			avatar="Personaje" />
+
+		<alerta
+			id="alert_generico_no_necesario"
+			textid="generico_no_necesario"
+			avatar="Personaje"
+			dispatchs="paciente_hablar" />
+
+		<alerta
+			id="alert_generico_no_necesario2"
+			textid="generico_no_necesario"
+			avatar="Personaje"
+			goto="caso_sin_contraste_menu_opcion_03_ops" />
+	</alertas>
+	<dialogos>
+
+		<dialogo
+			id="feed_cartel_anatomico_click"
+			textid="stringTuDecides"
+			showclose="true"
+			showback="false"
+			avatar="Anatomico">
+			<option
+				id="mirar_cartel"
+				textid="str_mirar_cartel"
+				goto="alerta_revisemos_protocolos" />
+			<option
+				id="no_mirar_cartel"
+				textid="str_no_mirar_cartel" />
+			<option
+				id="feed_cartel_anatomico_click_cerrar"
+				textid="str_no_mirar_cartel" />
+		</dialogo>
+
+		<dialogo
+			id="feed_enfermera_dialogo"
+			textid="stringTuDices"
+			interaccion="interaccion_generico_carmen"
+			interaccion_off="false"
+			avatar="Personaje"
+			showback="false"
+			showclose="true">
+			<option
+				id="feed_enfermera_dialogo_a"
+				textid="string0a"
+				goto="interaccion_escena1_carmen" />
+			<option
+				id="feed_enfermera_dialogo_b"
+				textid="string0b"
+				goto="feed_enfermera_dialogo_como_llamarte" />
+			<option
+				id="feed_enfermera_dialogo_c"
+				textid="string0c"
+				goto="feed_enfermera_dialogo_sobrepacientes" />
+			<option
+				id="feed_enfermera_dialogo_d"
+				textid="string0d"
+				goto="feed_enfermera_dialogo_gracias" />
+			<option
+				id="feed_enfermera_dialogo_cerrar"
+				textid="string0e" />
+		</dialogo>
+		<!-- ADVERTENCIAS VOLANTES -->
+		<dialogo
+			id="feed_enfermera_dialogo_volantes"
+			textid="stringTuDices"
+			avatar="Personaje"
+			interaccion="interaccion_generico_carmen"
+			interaccion_off="false"
+			showclose="true">
+			<option
+				id="feed_enfermera_dialogo_volantes_a"
+				textid="string1a"
+				goto="feed_enfermera_dialogo_donde_volantes" />
+			<option
+				id="feed_enfermera_dialogo_volantes_b"
+				textid="string1b"
+				goto="feed_enfermera_dialogo_sala_tomografia" />
+			<option
+				id="feed_enfermera_dialogo_volantes_c"
+				textid="string1c"
+				goto="feed_enfermera_dialogo_como_empezar" />
+			<option
+				id="feed_enfermera_dialogo_volantes_d"
+				textid="string1d"
+				goto="feed_enfermera_dialogo_contraste" />
+		</dialogo>
+		<!-- 
+			<dialogo id="feed_enfermera_dialogo_sala_tomografia"
+			textid="Carmensays" avatar="Enfermera" showback="false">
+			<option id="feed_enfermera_dialogo_donde_volantes_b"
+			textid="string1b_rta" goto="feed_enfermera_dialogo" />
+			</dialogo>
+			
+			<dialogo id="feed_enfermera_dialogo_como_empezar"
+			textid="Carmensays" avatar="Enfermera" showback="false">
+			<option id="feed_enfermera_dialogo_donde_volantes_c"
+			textid="string1c_rta" goto="feed_enfermera_dialogo" />
+			</dialogo>
+			
+			<dialogo id="feed_enfermera_dialogo_contraste"
+			textid="Carmensays" avatar="Enfermera">
+			<option id="feed_enfermera_dialogo_donde_volantes_d"
+			textid="string1d_rta" goto="feed_enfermera_dialogo" />
+			</dialogo>
+		-->
+		<!-- ADVERTENCIAS VOLANTES -->
+		<!-- COMO LLAMARTE -->
+		<!-- 
+			<dialogo id="feed_enfermera_dialogo_como_llamarte"
+			textid="Carmensays" avatar="Enfermera" showback="false">
+			<option id="feed_enfermera_dialogo_como_llamarte_a"
+			textid="string2" goto="feed_enfermera_dialogo_ayudar" />
+			</dialogo>
+		-->
+		<dialogo
+			id="feed_enfermera_dialogo_ayudar"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showback="false"
+			showclose="true">
+			<option
+				id="feed_enfermera_dialogo_ayudar_a"
+				textid="string2a"
+				goto="feed_enfermera_dialogo_mas_info" />
+			<option
+				id="feed_enfermera_dialogo_ayudar_b"
+				textid="string2b"
+				goto="feed_enfermera_dialogo" />
+		</dialogo>
+		<!-- 
+			<dialogo id="feed_enfermera_dialogo_mas_info"
+			textid="Carmensays" avatar="Enfermera">
+			<option id="feed_enfermera_dialogo_mas_info_a"
+			textid="string2c" goto="feed_enfermera_dialogo_quehago" />
+			</dialogo>
+		-->
+		<!-- existe otra verios en interaccion
+			<dialogo id="feed_enfermera_dialogo_quehago" textid="string2d"
+			avatar="Personaje">
+			<option id="feed_enfermera_dialogo_quehago_a"
+			textid="string2e" goto="feed_enfermera_dialogo" />
+			</dialogo>
+		-->
+		<!-- COMO LLAMARTE -->
+		<!-- ALGO SOBRE LOS PACIENTES -->
+		<!-- 
+			<dialogo id="feed_enfermera_dialogo_sobrepacientes"
+			textid="Carmensays" avatar="Enfermera" showback="false" >
+			<option id="feed_enfermera_dialogo_sobrepacientes_a"
+			textid="string3" goto="feed_enfermera_dialogo" />
+			</dialogo>
+		-->
+		<!-- ALGO SOBRE LOS PACIENTES -->
+		<!-- Gracias -->
+		<!-- 
+			<dialogo id="feed_enfermera_dialogo_gracias" textid="Carmensays"
+			avatar="Enfermera" showback="false">
+			<option id="feed_enfermera_dialogo_gracias_a"
+			textid="string4" />
+			</dialogo>
+		-->
+		<!-- Gracias -->
+		<!-- *** DIALOGO BANDEJA*** -->
+		<dialogo
+			id="feed_bandeja_click"
+			textid="stringTuDecides"
+			avatar="Volante"
+			showclose="true">
+			<option
+				id="volante_azar"
+				textid="bandeja_click_volAzar" />
+			<option
+				id="volante_practicar"
+				textid="bandeja_click_volPracticar" />
+			<option
+				id="volante_libre"
+				textid="bandeja_click_volLibre" />
+			<option
+				id="feed_bandeja_click_cerrar"
+				textid="bandeja_click_volAbandonar" />
+		</dialogo>
+		<!-- *** DIALOGO RADIO*** -->
+		<dialogo
+			id="feed_radio_click"
+			textid="stringTuDecides"
+			avatar="Radio"
+			showclose="true">
+			<option
+				id="radio_encender"
+				textid="feed_radio_op2" />
+			<option
+				id="radio_no_encender"
+				textid="feed_radio_op1" />
+			<option
+				id="feed_radio_click_cerrar"
+				textid="feed_radio_op1" />
+		</dialogo>
+		<!-- *** DIALOGO BATA*** -->
+		<dialogo
+			id="feed_bata_click"
+			textid="stringTuDecides"
+			avatar="Bata"
+			showback="false"
+			showclose="true">
+			<option
+				id="bata_tomar"
+				textid="feed_bata_tomar"
+				goto="animacion_poner_bata" />
+			<option
+				id="bata_no_tomar"
+				textid="feed_bata_no_tomar" />
+		</dialogo>
+		<!-- *** DIALOGO MAQUINA DE CAFE*** -->
+		<dialogo
+			id="feed_cafe_click"
+			textid="stringTuDecides"
+			showclose="true"
+			avatar="Cafe"
+			showback="false">
+			<option
+				id="cafe_tomar"
+				textid="string_cafe_tomar" />
+			<option
+				id="cafe_no_tomar"
+				textid="string_cafe_no_tomar" />
+		</dialogo>
+		<!-- *** DIALOGO LIBROS*** -->
+		<dialogo
+			id="animacion_libros_click"
+			textid="stringTuDecides"
+			showclose="true"
+			avatar="Libro"
+			showback="false">
+			<option
+				id="ver_libros"
+				textid="string_ver_libros"
+				goto="animacion_libros_click_si" />
+			<option
+				id="no_ver_libros"
+				textid="string_no_ver_libros" />
+			<!-- 
+				<option id="agus_juego1" textid="string_agus_juego1"  dispatchs="agus_juego1"/>
+				<option id="agus_juego2" textid="string_agus_juego2"  dispatchs="agus_juego2"/>
+			-->
+		</dialogo>
+		<!-- *** OPCIONES DE CONFIGURACIÓN*** -->
+		<dialogo
+			id="feed_fotos_con_dardos_click"
+			textid="stringTuDecides"
+			avatar="Dianas"
+			showback="false"
+			showclose="true">
+			<option
+				id="soy_jefe"
+				textid="string_soy_jefe" />
+			<option
+				id="no_soy_jefe_anulada"
+				textid="string_no_soy_jefe" />
+			<option
+				id="feed_fotos_con_dardos_click_cerrar"
+				textid="string_no_soy_jefe" />
+		</dialogo>
+		<!-- *** OPCIONES DE ORLA  - GUARDADO DE CONFIGURACION*** -->
+		<dialogo
+			id="feed_orla_click"
+			textid="stringTuDecides"
+			avatar="Orla"
+			showback="false"
+			showclose="true">
+			<option
+				id="cargar_estado"
+				textid="string_cargar_estado" />
+			<option
+				id="guardar_estado"
+				textid="string_guardar_estado" />
+			<option
+				id="feed_orla_click_cerrar"
+				textid="string_no_guardar_estado" />
+		</dialogo>
+		<!-- *** OPCIONES DE INTERCOMUNICADOR SALA TAC*** -->
+		<dialogo
+			id="feed_intercomunicador_escenario2"
+			showback="false"
+			textid="stringTuDecides"
+			avatar="Comunicador"
+			showclose="true">
+			<option
+				id="feed_intercomunicador_escenario2_celador"
+				textid="string_intercomunicador_escenario2_llamar_celador"
+				goto="pre_feed_intercomunicador_escenario2_celador_estado_1" />
+			<option
+				id="feed_intercomunicador_escenario2_enfermera"
+				textid="string_intercomunicador_escenario2_llamar_enfermera"
+				goto="feed_intercomunicador_escenario2_enfermera_estado_1" />
+			<option
+				id="intercomunicador_escenario2_no_utilizar"
+				textid="string_no_utilizar_intercom"
+				goto="" />
+			<option
+				id="feed_intercomunicador_escenario2_cerrar"
+				textid="string_intercomunicador_escenario2_no_llamar" />
+		</dialogo>
+		<!--  LE 22012009 1022
+			<dialogo id="feed_intercomunicador_escenario2_celador_estado_1"
+			textid="feed_intercomunicador_escenario2_llamar_celador"
+			avatar="Celador">
+			<option id="intercomunicador_escenario2_celador_rta"
+			textid="feed_intercomunicador_escenario2_llamar_celador_rta" />
+			</dialogo>
+		-->
+
+		<dialogo
+			id="feed_intercomunicador_escenario2_celador_estado_1"
+			interaccion="interaccion_generico_celador"
+			textid="stringTuDices"
+			showclose="false"
+			avatar="Personaje">
+			<option
+				id="intercomunicador_escenario2_celador_rta"
+				textid="feed_intercomunicador_escenario2_llamar_celador"
+				goto="sin_volante_no_hay_paciente" />
+		</dialogo>
+
+		<dialogo
+			id="feed_intercomunicador_escenario2_enfermera_estado_1_pos"
+			interaccion="interaccion_generico_carmen_esc2"
+			textid="stringTuDecides"
+			avatar="Personaje">
+			<option
+				id="carmen_podrias_vernir"
+				textid="string_carmen_podrias_vernir"
+				goto="feed_trajiste_paciente" />
+			<option
+				id="carmen_no_avisarle_aun"
+				interaccion_off="true"
+				textid="string_carmen_no_avisarle_aun"
+				goto="" />
+		</dialogo>
+		<!-- LE
+			<dialogo id="feed_trajiste_paciente"
+			textid="string_carmen_trajiste_paciente" avatar="Enfermera">
+			<option id="no_traje_paciente"
+			textid="string_no_traje_paciente"
+			goto="feed_enfermera_dialogo_fin_interaccion" />
+			</dialogo>
+		-->
+		<dialogo
+			id="dialogo_no_traje_paciente"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="no_traje_paciente"
+				textid="string_no_traje_paciente"
+				goto="feed_enfermera_dialogo_fin_interaccion" />
+		</dialogo>
+		<!-- LE
+			<dialogo id="feed_enfermera_dialogo_fin_interaccion"
+			textid="Carmensays" avatar="Enfermera">
+			<option id="avisame_cuando_este_paciente"
+			textid="string1a_avisame_cuando_este_paciente" />
+			</dialogo>
+		-->
+
+		<!-- *** OPCIONES DE INTERCOMUNICADOR SALA TAC ESTADO 3 (CON VOLANTE) *** -->
+		<dialogo
+			id="feed_intercomunicador_escenario2_estado3"
+			textid="stringTuDecides"
+			avatar="Personaje"
+			showclose="true">
+			<option
+				id="feed_intercomunicador_escenario2_llamar_celador_estado3"
+				textid="string_intercomunicador_escenario2_llamar_celador"
+				goto="feed_intercomunicador_esc2_celador_estado3" />
+			<option
+				id="intercomunicador_esc2_llamar_enfermera"
+				textid="string_intercomunicador_escenario2_llamar_enfermera"
+				goto="feed_intercomunicador_escenario2_enfermera_estado_1" />
+			<option
+				id="feed_intercomunicador_escenario2_estado3_cerrar"
+				textid="string_intercomunicador_escenario2_no_llamar" />
+		</dialogo>
+		<!-- LE 20/01/2009 1231 -->
+		<dialogo
+			id="feed_intercomunicador_esc2_celador_estado3_rta"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="celador_traer_paciente"
+				textid="string_celador_traer_paciente"
+				goto="celador_trae_paciente_rta" />
+			<option
+				id="celador_no_traer_paciente"
+				textid="string_celador_no_traer_paciente"
+				goto="celador_no_trae_paciente_rta" />
+		</dialogo>
+
+		<!-- 
+			<dialogo id="celador_trae_paciente_rta" textid="celadorsays" avatar="Celador" showback="false">                      
+			<option id="opc_celador_trae_paciente_rta" textid="string_celador_trae_paciente_rta" goto="animacion_traer_paciente"/>
+			</dialogo>
+		-->
+		<!-- 
+			<dialogo id="celador_no_trae_paciente_rta" textid="celadorsays"
+			avatar="Celador">
+			<option id="opc_celador_no_trae_paciente_rta"
+			textid="string_celador_no_trae_paciente_rta" />
+			</dialogo>
+		-->
+
+		<!-- *** OPCIONES DE INTERCOMUNICADOR SALA TAC ESTADO 5 (CON PACIENTE) *** -->
+		<dialogo
+			id="feed_intercomunicador_escenario2_estado5"
+			textid="stringTuDecides"
+			avatar="Comunicador"
+			showback="false"
+			showclose="true">
+			<option
+				id="feed_intercomunicador_escenario2_llamar_celador_estado5"
+				textid="string_celador_llevar_paciente"
+				goto="feed_intercomunicador_esc2_celador_estado5" />
+			<option
+				id="intercomunicador_esc2_llamar_enfermera_estado5"
+				textid="string_intercomunicador_escenario2_llamar_enfermera"
+				goto="feed_intercomunicador_escenario2_enfermera_estado_5" />
+			<option
+				id="intercomunicador_escenario2_no_utilizar"
+				textid="string_no_utilizar_intercom"
+				goto="" />
+			<option
+				id="feed_intercomunicador_escenario2_estado5_cerrar"
+				textid="string_intercomunicador_escenario2_no_llamar"
+				dispatchs="" />
+		</dialogo>
+		<dialogo
+			id="feed_intercomunicador_escenario2_estado5_sincontraste"
+			textid="stringTuDecides"
+			avatar="Comunicador"
+			showback="false"
+			showclose="true">
+			<option
+				id="feed_intercomunicador_escenario2_llamar_celador_estado5"
+				textid="string_celador_llevar_paciente"
+				goto="feed_intercomunicador_esc2_celador_estado5" />
+			<option
+				id="intercomunicador_escenario2_no_utilizar"
+				textid="string_no_utilizar_intercom"
+				goto="" />
+			<option
+				id="feed_intercomunicador_escenario2_estado5_sincontraste_cerrar"
+				textid="string_intercomunicador_escenario2_no_llamar"
+				dispatchs="" />
+		</dialogo>
+		<!-- celador op 
+			<dialogo id="feed_intercomunicador_esc2_celador_estado5"
+			textid="feed_intercomunicador_escenario2_llamar_celador_estado5_titulo"
+			avatar="Celador">
+			<option id="respuesta_negativa_personaje"
+			textid="feed_intercomunicador_escenario2_llamar_celador_estado5_respuesta1"
+			goto="feed_celador_aviseme_cuando_termine" />
+			</dialogo>
+		-->
+		<dialogo
+			id="dialogo_intercomunicador_esc2_celador_estado5"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="respuesta_negativa_personaje"
+				textid="feed_intercomunicador_escenario2_llamar_celador_estado5_respuesta1"
+				goto="feed_celador_aviseme_cuando_termine" />
+		</dialogo>
+		<!-- enfermera op -->
+		<dialogo
+			id="feed_intercomunicador_escenario2_enfermera_estado_5_pos"
+			interaccion="interaccion_generico_carmen_esc2"
+			textid="stringTuDecides"
+			avatar="Personaje">
+			<option
+				id="saludar_a_carmen"
+				textid="string_carmen_podrias_vernir"
+				goto="feed_intercomunicador_esc2_enfermera_estado5_dialogo3" />
+			<option
+				id="no_hablar_con_carmen"
+				interaccion_off="true"
+				textid="feed_intercomunicador_escenario2_llamar_enfermera_nohablar_dialogo1_op2" />
+		</dialogo>
+		<!-- 
+			<dialogo
+			id="feed_intercomunicador_esc2_enfermera_estado5_dialogo2"
+			textid="feed_intercomunicador_escenario2_llamar_enfermera_nohablar_dialogo2_titulo"
+			avatar="Enfermera">
+			<option id="llamar_a_carmen"
+			textid="feed_intercomunicador_escenario2_llamar_enfermera_nohablar_dialogo2_respuesta"
+			goto="feed_intercomunicador_esc2_enfermera_estado5_dialogo3" />
+			</dialogo>
+			
+			<dialogo id="feed_intercomunicador_esc2_enfermera_estado5_dialogo3" textid="Carmensays" avatar="Enfermera" showback="false">
+			<option id="carmen_viene_a_sala_tac" textid="feed_intercomunicador_escenario2_llamar_enfermera_nohablar_dialogo3_respuesta"  goto="animacion_entra_carmen" />
+			</dialogo>
+		-->
+		<!-- Estado 3 :: Bombas -->
+		<dialogo
+			id="feed_revisar_bombas_dialogo_estado3"
+			textid="stringTuDecides"
+			avatar="Bombas"
+			showback="false"
+			showclose="true">
+			<!-- <option id="revisar_bombas" textid="feed_revisar_bombas_opcion1_estado3" dispatchs="revisar_bombas_oprevisar" />  -->
+			<option
+				id="revisar_bombas"
+				textid="feed_revisar_bombas_opcion1_estado3"
+				goto="animacion_escena2_bombas" />
+			<!-- No se despacha el evento -->
+			<option
+				id="no_revisar_bombas"
+				textid="feed_revisar_bombas_opcion2_estado3"
+				dispatchs="" />
+		</dialogo>
+		<!-- Estado 5 :: Bombas -->
+		<dialogo
+			id="feed_revisar_bombas_dialogo_estado5"
+			textid="stringTuDecides"
+			avatar="Bombas"
+			showback="false"
+			showclose="true">
+			<option
+				id="revisar_bombas"
+				textid="feed_revisar_bombas_opcion1_estado3"
+				goto="animacion_escena2_bombas" />
+			<!-- No se despacha el evento -->
+			<option
+				id="no_revisar_bombas"
+				textid="feed_revisar_bombas_opcion2_estado3"
+				dispatchs="" />
+		</dialogo>
+
+
+
+
+		<!-- Estado 3 :: Mesa TAC -->
+		<dialogo
+			id="feed_revisar_mesa_tac_estado3_dialogo"
+			textid="stringTuDecides"
+			avatar="Mesa"
+			showback="false"
+			showclose="true">
+			<option
+				id="revisar_mesa_tac"
+				textid="feed_revisar_mesa_tac_opcion1"
+				goto="animacion_escena2_tac" />
+			<option
+				id="no_revisar_mesa_tac"
+				textid="feed_revisar_mesa_tac_opcion2"
+				dispatchs="" />
+		</dialogo>
+		<!-- Estado 5 :: Mesa TAC-->
+		<dialogo
+			id="feed_revisar_mesa_tac_estado5_dialogo"
+			textid="stringTuDecides"
+			avatar="Mesa"
+			showback="false"
+			showclose="true">
+			<option
+				id="revisar_mesa_tac"
+				textid="feed_revisar_mesa_tac_opcion1"
+				dispatchs="revisar_mesa_tac_oprevisar" />
+			<option
+				id="no_revisar_mesa_tac"
+				textid="feed_revisar_mesa_tac_opcion2"
+				dispatchs="" />
+		</dialogo>
+
+		<!-- Estado 5 :: Paciente -->
+		<dialogo
+			id="feed_paciente_hablar_dialogo"
+			interaccion="interaccion_generico_paciente"
+			textid="feed_paciente_estado5_click"
+			showback="false"
+			showclose="true"
+			avatar="Paciente">
+			<option
+				id="hablar_con_paciente"
+				textid="feed_paciente_estado5_opcion2"
+				dispatchs="pre_paciente_pablar" />
+			<!-- goto="feed_paciente_hablar_dialogo_opcion2" />  -->
+
+			<option
+				id="no_hablar_con_paciente"
+				interaccion_off="true"
+				textid="feed_paciente_estado5_opcion1"
+				dispatchs="paciente_no_hablar" />
+
+		</dialogo>
+
+		<dialogo
+			id="feed_paciente_hablar_dialogo_noprimero"
+			textid="feed_paciente_estado5_click"
+			showback="false"
+			avatar="Paciente"
+			showclose="true">
+			<option
+				id="hablar_con_paciente"
+				textid="feed_paciente_estado5_opcion2"
+				dispatchs="paciente_hablar" />
+			<option
+				id="feed_paciente_hablar_dialogo_noprimero_cerrar"
+				textid="feed_paciente_estado5_opcion1" />
+		</dialogo>
+
+
+		<dialogo
+			id="feed_paciente_hablar_dialogo_opcion2"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showclose="true">
+			<option
+				id="hablar_con_paciente2"
+				textid="feed_paciente_estado5_opcion2_respuesta_mensaje"
+				dispatchs="paciente_hablar" />
+			<option
+				id="hablar_con_paciente2a"
+				textid="feed_paciente_estado5_opcion2_respuesta_mensaje"
+				goto="paciente_hablar">
+				<clausula>
+					<variable
+						id="idCaso"
+						type="IGUAL"
+						valor="9" />
+				</clausula>
+			</option>
+		</dialogo>
+
+		<dialogo
+			id="pc_click_dialogo"
+			textid="stringTuDecides"
+			avatar="Pc"
+			showclose="true">
+			<option
+				id="pc_click_dialogo_op1"
+				textid="feed_pc_op1"
+				dispatchs="revisar_equipo_software_over" />
+			<option
+				id="pc_click_dialogo_op2"
+				textid="feed_pc_op2"
+				dispatchs="utilizar_equipo_software" />
+		</dialogo>
+
+
+		<dialogo
+			id="feed_paciente_crisis_bata_dialogo_b"
+			interaccion="interaccion_generico_paciente_crisis"
+			textid="stringTuDecides"
+			avatar="Paciente"
+			rojo="true">
+			<option
+				id="crisis_bata_dialogo_desicion_01"
+				textid="crisis_bata_opcion1"
+				interaccion_off="true"
+				goto="feeed_crisis_no_profesional_op1_alert"
+				dispatchs="ponerse_bata_hablar_paciente" />
+			<option
+				id="crisis_bata_dialogo_desicion_02"
+				textid="crisis_bata_opcion2"
+				interaccion_off="true"
+				goto="feeed_crisis_no_profesional_op2_alert"
+				dispatchs="ponerse_bata_calmar_paciente" />
+			<option
+				id="crisis_bata_dialogo_desicion_03"
+				textid="crisis_bata_opcion3"
+				goto="interaccion_escena2_continuar_sin_bata">
+				<clausula>
+					<variable
+						id="sin_puntos"
+						type="ISFALSE" />
+				</clausula>
+			</option>
+		</dialogo>
+
+		<dialogo
+			id="dialog_extra_objmetal"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="dialog_extra_objmetal_option"
+				interaccion_off="true"
+				dispatchs="metales_comprobados"
+				textid="str_dialog_extra_objmetal" />
+		</dialogo>
+		<!-- goto="dialogo_preg_control_01" -->
+
+		<!-- Menu opciones Con/Sin contraste -->
+
+		<dialogo
+			id="ATENDER_CASO_SIN_CONTRASTE_menu_opciones"
+			interaccion="interaccion_generico_paciente"
+			fijo="true"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showclose="true">
+			<option
+				id="caso_sin_contraste_menu_opcion_02"
+				interaccion_off="true"
+				textid="feed_paciente_estado5_hablando_opcion2"
+				dispatchs="minijuego_volante_show">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="DISTINTO"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="caso_sin_contraste_menu_opcion_02_caso9"
+				interaccion_off="true"
+				textid="str_caso_sin_contraste_menu_opcion_02_caso9"
+				dispatchs="minijuego_volante_show">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="IGUAL"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="caso_sin_contraste_menu_opcion_03"
+				textid="feed_paciente_estado5_hablando_opcion3_sub1"
+				dispatchs="comprobar_objetos_de_metall">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="DISTINTO"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="caso_sin_contraste_menu_opcion_03_caso9"
+				textid="str_caso_sin_contraste_menu_opcion_03_caso9"
+				dispatchs="comprobar_objetos_de_metall">
+				<!--goto="dialog_extra_objmetal"  -->
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="IGUAL"
+						valor="9" />
+					<tarea
+						id="comprobar_objetos_de_metal"
+						value="false" />
+
+				</clausula>
+			</option>
+			<option
+				id="caso_sin_contraste_menu_opcion_04"
+				textid="feed_paciente_estado5_hablando_opcion4"
+				dispatchs="mostrar_menu_opciones_tranquilizar_con_sonrisa">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="DISTINTO"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="caso_sin_contraste_menu_opcion_04_caso9"
+				textid="feed_paciente_estado5_hablando_opcion4"
+				dispatchs="mostrar_menu_opciones_tranquilizar_con_sonrisa_caso9">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="IGUAL"
+						valor="9" />
+				</clausula>
+			</option>
+
+			<option
+				id="ATENDER_CASO_SIN_CONTRASTE_menu_opciones_cerrar"
+				textid="feed_paciente_estado5_hablando_opcion6" />
+			<option
+				id="caso_sin_contraste_menu_opcion_07"
+				interaccion_off="true"
+				textid="feed_paciente_estado5_hablando_opcion7"
+				dispatchs="colocar_paciente_mesa_tac" />
+		</dialogo>
+
+		<dialogo
+			id="ATENDER_CASO_CONTRASTE_menu_opciones"
+			interaccion="interaccion_generico_paciente"
+			fijo="true"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showclose="true">
+			<option
+				id="caso_sin_contraste_menu_opcion_01"
+				textid="feed_paciente_estado5_hablando_opcion1"
+				dispatchs="pedir_consentimiento_contraste" />
+			<option
+				id="caso_sin_contraste_menu_opcion_02"
+				interaccion_off="true"
+				textid="feed_paciente_estado5_hablando_opcion2"
+				dispatchs="minijuego_volante_show" />
+			<option
+				id="caso_sin_contraste_menu_opcion_03"
+				textid="feed_paciente_estado5_hablando_opcion3_sub1"
+				dispatchs="comprobar_objetos_de_metall" />
+			<option
+				id="caso_sin_contraste_menu_opcion_04"
+				textid="feed_paciente_estado5_hablando_opcion4"
+				dispatchs="mostrar_menu_opciones_tranquilizar_con_sonrisa" />
+
+			<option
+				id="ATENDER_CASO_CONTRASTE_menu_opciones_cerrar"
+				textid="feed_paciente_estado5_hablando_opcion6" />
+			<option
+				id="caso_sin_contraste_menu_opcion_07"
+				textid="feed_paciente_estado5_hablando_opcion7"
+				interaccion_off="true"
+				dispatchs="colocar_paciente_mesa_tac" />
+		</dialogo>
+
+		<dialogo
+			id="caso_sin_contraste_menu_opcion_03_ops"
+			interaccion="interaccion_generico_paciente"
+			textid="stringTuDecides"
+			avatar="Personaje"
+			showback="false"
+			showclose="true">
+			<option
+				id="paciente_menu_opcion_03_01"
+				textid="feed_paciente_estado5_hablando_opcion3_sub1"
+				dispatchs="comprobar_objetos_de_metall" />
+			<!-- goto="animacion_comprobar_objetos_de_metal" />  -->
+			<option
+				id="paciente_menu_opcion_03_02"
+				textid="feed_paciente_estado5_hablando_opcion3_sub2"
+				dispatchs="comprobar_nerviosismo" />
+			<option
+				id="paciente_menu_opcion_03_03"
+				textid="feed_paciente_estado5_hablando_opcion3_sub3"
+				dispatchs="comprobar_movilidad" />
+			<option
+				id="caso_sin_contraste_menu_opcion_03_ops_cerrar"
+				textid="stringTuDices" />
+		</dialogo>
+
+		<!-- Tu dices: Carmen aplicale el contraste al paciente... -->
+		<dialogo
+			id="carmen_escenario2_aplica_contraste"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showback="false"
+			showclose="true">
+			<option
+				id="carmen_escenario2_aplicalo"
+				textid="feed_carmen_escenario2_click"
+				dispatchs="carmen_coloca_contraste" />
+			<option
+				id="carmen_escenario2_aplica_contraste_cerrar"
+				textid="string_no_guardar_estado"
+				dispatchs="" />
+		</dialogo>
+
+		<!-- Carmen dice: Primero le pedimos consentimiento... -->
+		<!-- 
+			<dialogo id="carmen_escenario2_pide_consentimiento" textid="Carmensays" avatar="Enfermera">
+			<option id="carmen_escenario2_pide_consentimiento" textid="feed_carmen_escenario2_problema_consentimiento" dispatchs="enfermera_pide_consentimiento_goto" />
+			</dialogo>
+		-->
+		<!-- ¡Maldición! crisis bombas  -->
+
+		<dialogo
+			id="carmen_escenario2_crisis_bombas_b"
+			interaccion="interaccion_generico_carmen_crisis"
+			textid="stringTuDecides"
+			avatar="Personaje"
+			rojo="true">
+			<option
+				id="carmen_escenario2_crisis_bombas_opcion1"
+				interaccion_off="true"
+				textid="feed_carmen_escenario2_problema_bombas_opcion1"
+				dispatchs="revisar_bombas_crisis_opcion1" />
+			<option
+				id="carmen_escenario2_crisis_bombas_opcion2"
+				interaccion_off="true"
+				textid="feed_carmen_escenario2_problema_bombas_opcion2"
+				goto="feed_carmen_escenario2_crisis_bombas_opcion2_alert"
+				dispatchs="revisar_bombas_crisis_opcion2" />
+			<option
+				id="carmen_escenario2_crisis_bombas_opcion3"
+				interaccion_off="true"
+				textid="feed_carmen_escenario2_problema_bombas_opcion3"
+				goto="feed_carmen_escenario2_crisis_bombas_opcion3_alert"
+				dispatchs="revisar_bombas_crisis_opcion3" />
+			<option
+				id="carmen_escenario2_crisis_bombas_opcion4"
+				textid="feed_carmen_escenario2_problema_bombas_opcion4"
+				goto="interaccion_escena2_colocacion_forzada">
+				<clausula>
+					<variable
+						id="sin_puntos"
+						type="ISFALSE" />
+				</clausula>
+			</option>
+		</dialogo>
+
+		<!-- ¡Maldición! crisis contraste, paciente muy nervioso  -->
+		<dialogo
+			id="carmen_escenario2_crisis_contraste_falla_b"
+			interaccion="interaccion_generico_carmen_crisis"
+			textid="stringTuDecides"
+			avatar="Personaje"
+			rojo="true">
+			<option
+				id="carmen_escenario2_crisis_contraste_falla_opcion1"
+				interaccion_off="true"
+				textid="feed_carmen_escenario2_crisis_bombas_falla_opcion1"
+				dispatchs="atender_paciente_personalmente_calmarlo" />
+			<option
+				id="carmen_escenario2_crisis_contraste_falla_opcion2"
+				interaccion_off="true"
+				textid="feed_carmen_escenario2_crisis_bombas_falla_opcion2"
+				dispatchs="atender_paciente_personalmente_enfermera_lo_calma" />
+			<option
+				id="carmen_escenario2_crisis_contraste_falla_opcion3"
+				interaccion_off="true"
+				textid="feed_carmen_escenario2_crisis_bombas_falla_opcion3"
+				dispatchs="enfermera_calma_paciente" />
+			<option
+				id="carmen_escenario2_crisis_contraste_falla_opcion4"
+				textid="feed_carmen_escenario2_crisis_bombas_falla_opcion4"
+				goto="interaccion_escena2_colocacion_forzada">
+				<clausula>
+					<variable
+						id="sin_puntos"
+						type="ISFALSE" />
+				</clausula>
+			</option>
+		</dialogo>
+
+		<!--  Ya está aplicado el contraste.  -->
+		<!-- 
+			<dialogo id="carmen_escenario2_contraste_aplicado_dialogo" textid="feed_carmen_escenario2_contraste_exito_carmen" avatar="Personaje">
+			<option id="carmen_escenario2_contraste_aplicado_res" textid="feed_carmen_escenario2_contraste_exito_personaje"  />
+			</dialogo>	
+		-->
+		<!-- Paciente muy nervioso para colocarlo en la mesa TAC -->
+		<!-- 
+			<dialogo
+			id="paciente_muy_nervioso_para_colocarlo_menu_dialogo_b"
+			textid="paciente_muy_nervioso_para_colocarlo_titulo" interaccion="interaccion_generico_paciente_crisis"
+			avatar="Paciente" rojo="true">
+		-->
+		<dialogo
+			id="paciente_muy_nervioso_para_colocarlo_menu_dialogo_b"
+			textid="stringTuDecides"
+			interaccion="interaccion_generico_paciente_crisis"
+			avatar="Paciente"
+			rojo="true">
+			<option
+				id="paciente_muy_nervioso_para_colocarlo_menu_op1"
+				interaccion_off="true"
+				textid="paciente_muy_nervioso_para_colocarlo_opcion1"
+				dispatchs="hablar_afablemente_pre" />
+			<option
+				id="paciente_muy_nervioso_para_colocarlo_menu_op2"
+				interaccion_off="true"
+				textid="paciente_muy_nervioso_para_colocarlo_opcion2"
+				dispatchs="ofrecer_argumentos_logicos_pre" />
+			<option
+				id="paciente_muy_nervioso_para_colocarlo_menu_op3"
+				textid="paciente_muy_nervioso_para_colocarlo_opcion3"
+				goto="interaccion_paciente_muy_nervioso_para_colocarlo">
+				<clausula>
+					<variable
+						id="sin_puntos"
+						type="ISFALSE" />
+				</clausula>
+			</option>
+		</dialogo>
+
+		<!-- Debo revisar el equipo de software antes de empezar a manejarlo -->
+		<dialogo
+			id="estado5_revisar_software_dialogo_pos"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="estado5_revisar_software_option1"
+				textid="feed_revisar_equipo_software_oprevisar" />
+		</dialogo>
+
+		<!-- Intercom sala soft, con paciente -->
+		<!--  
+			<dialogo id="intercom_sala_soft_con_paciente_dialogo" textid="intercom_sala_soft_con_paciente_01" avatar="Paciente">
+			<option id="intercom_sala_soft_con_paciente_res" textid="intercom_sala_soft_con_paciente_02" />
+			</dialogo>	
+		-->
+		<!-- Final por puntos de Trabajo -->
+		<dialogo
+			id="final_por_pt_dialogo"
+			textid="Jefasays"
+			avatar="Jefa"
+			rojo="true">
+			<option
+				id="final_por_pt_dialogo_a"
+				textid="final_por_puntos_de_trabajo_01"
+				goto="final_por_pt_dialogo_02" />
+		</dialogo>
+		<dialogo
+			id="final_por_pt_dialogo_02"
+			textid="Personajesays"
+			avatar="Personaje">
+			<option
+				id="final_por_pt_dialogo_b"
+				textid="final_por_puntos_de_trabajo_02" />
+		</dialogo>
+
+
+		<!-- Final por puntos de Relación -->
+		<dialogo
+			id="final_por_pr_dialogo"
+			textid="Jefasays"
+			avatar="Jefa"
+			rojo="true">
+			<option
+				id="final_por_pr_dialogo_a"
+				textid="final_por_puntos_de_relacion_01"
+				goto="final_por_pr_dialogo_02" />
+		</dialogo>
+		<dialogo
+			id="final_por_pr_dialogo_02"
+			textid="Personajesays"
+			avatar="Personaje">
+			<option
+				id="final_por_pr_dialogo_b"
+				textid="final_por_puntos_de_relacion_02" />
+		</dialogo>
+
+
+		<!-- Final TAC Paciente-->
+		<dialogo
+			id="fin_tac_paciente_dialog"
+			textid="stringTuDices"
+			avatar="Personaje"
+			interaccion="interaccion_paciente_espera_escena2"
+			showclose="true">
+			<option
+				id="fin_tac_paciente_01"
+				textid="fin_tac_paciente_opcion1"
+				goto="fin_tac_paciente_dialog_01" />
+			<option
+				id="fin_tac_paciente_02"
+				textid="fin_tac_paciente_opcion2"
+				goto="fin_tac_paciente_dialog_02" >
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="DISTINTO"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="fin_tac_paciente_02_nene"
+				textid="fin_tac_paciente_opcion2"
+				goto="fin_tac_paciente_dialog_02_nene" >
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="IGUAL"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="fin_tac_paciente_03"
+				textid="fin_tac_paciente_opcion3"
+				goto="fin_tac_paciente_dialog_03" />
+			<option
+				id="fin_tac_paciente_04"
+				textid="fin_tac_paciente_opcion4"
+				goto="fin_tac_paciente_dialog_04" />
+			<option
+				id="fin_tac_paciente_05"
+				textid="fin_tac_paciente_opcion5"
+				interaccion_off="true" />
+		</dialogo>
+		<!-- 
+			<dialogo id="fin_tac_paciente_dialog_01" textid="Pacientesays" avatar="Paciente" >
+			<option id="fin_tac_paciente_01_01" textid="fin_tac_paciente_opcion1_01" goto="fin_tac_paciente_dialog_01_01" />
+			</dialogo>
+		-->
+		<dialogo
+			id="fin_tac_paciente_dialog_01_01"
+			textid="Personajesays"
+			avatar="Personaje"
+			interaccion_off="true">
+			<option
+				id="fin_tac_paciente_01_01_01"
+				textid="fin_tac_paciente_opcion1_01_01"
+				interaccion_off="true"
+				goto="anim_personaje_despide_al_paciente" />
+		</dialogo>
+		<!-- 
+			<dialogo id="fin_tac_paciente_dialog_02" textid="Pacientesays" avatar="Paciente" >
+			<option id="fin_tac_paciente_02_01" textid="fin_tac_paciente_opcion2_01" goto="fin_tac_paciente_dialog_02_01" />
+			</dialogo>
+		-->
+		<dialogo
+			id="fin_tac_paciente_dialog_02_01"
+			textid="Personajesays"
+			avatar="Personaje"
+			interaccion_off="true">
+			<option
+				id="fin_tac_paciente_02_01_01"
+				textid="fin_tac_paciente_opcion1_01_01"
+				interaccion_off="true"
+				goto="anim_personaje_despide_al_paciente" />
+		</dialogo>
+		<!-- 
+			<dialogo id="fin_tac_paciente_dialog_03" textid="Pacientesays" avatar="Paciente" >
+			<option id="fin_tac_paciente_03_01" textid="fin_tac_paciente_opcion3_01" dispatchs="personaje_despide_al_paciente" />
+			</dialogo>
+			
+			<dialogo id="fin_tac_paciente_dialog_04" textid="Pacientesays" avatar="Paciente" >
+			<option id="fin_tac_paciente_04_01" textid="fin_tac_paciente_opcion4_01" goto="fin_tac_paciente_dialog_04_01" />
+			</dialogo>
+			
+			<dialogo id="fin_tac_paciente_dialog_04_01" textid="Carmensays" avatar="Enfermera" >
+			<option id="fin_tac_paciente_04_01_01" textid="fin_tac_paciente_opcion4_01_01" dispatchs="puede_usted_abandonar_la_sala"/>
+			</dialogo>
+		-->
+
+		<dialogo
+			id="fin_tac_paciente_dialog_05"
+			textid="Personajesays"
+			avatar="Paciente">
+			<option
+				id="fin_tac_paciente_05_01"
+				textid="fin_tac_paciente_opcion5" />
+		</dialogo>
+
+		<!-- Final TAC Intercomunicador -->
+		<dialogo
+			id="fin_tac_intercomunicador_dialog_01"
+			textid="Personajesays"
+			avatar="Personaje"
+			showclose="true">
+			<option
+				id="fin_tac_intercomunicador_01"
+				textid="fin_tac_intercomunicador_click"
+				goto="fin_tac_intercomunicador_dialog_01_01" />
+		</dialogo>
+
+		<dialogo
+			id="fin_tac_intercomunicador_dialog_01_01"
+			textid="Personajesays"
+			avatar="Personaje"
+			interaccion="interaccion_generico_celador">
+			<option
+				id="fin_tac_intercomunicador_01_a"
+				textid="fin_tac_intercomunicador_opcion1"
+				goto="fin_tac_intercomunicador_dialog_01_01_1aa" />
+			<option
+				id="fin_tac_intercomunicador_02_b"
+				textid="fin_tac_intercomunicador_opcion2"
+				interaccion_off="true" />
+		</dialogo>
+		<!-- 
+			<dialogo id="fin_tac_intercomunicador_dialog_01_01_1aa"
+			textid="celadorsays" avatar="Celador">
+			<option id="fin_tac_intercomunicador_01_01aa"
+			textid="fin_tac_intercomunicador_opcion1_01"
+			goto="fin_tac_intercomunicador_dialog_01_01_2" />
+			</dialogo>
+		-->
+		<dialogo
+			id="fin_tac_intercomunicador_dialog_01_01_2"
+			textid="Personajesays"
+			avatar="Personaje">
+			<option
+				id="fin_tac_intercomunicador_01_01_01"
+				textid="fin_tac_intercomunicador_opcion1_01_01"
+				goto="fin_tac_intercomunicador_dialog_01_01_2b"
+				interaccion_off="true" />
+		</dialogo>
+
+		<dialogo
+			id="fin_tac_intercomunicador_dialog_01_01_2b"
+			textid="Personajesays"
+			avatar="Personaje">
+			<option
+				id="fin_tac_intercomunicador_01_01_01b"
+				textid="fin_tac_intercomunicador_opcion1_01_01b"
+				goto="animacion_llevar_paciente_intercom" />
+		</dialogo>
+
+		<!-- Final TAC Enfermera -->
+		<dialogo
+			id="fin_tac_enfermera_dialog_01"
+			textid="Personajesays"
+			avatar="Personaje"
+			interaccion="interaccion_generico_carmen_escena2"
+			showclose="true">
+			<option
+				id="fin_tac_enfermera_01"
+				textid="fin_tac_enfermera_opcion1"
+				goto="fin_tac_enfermera_dialog_01_1" />
+			<option
+				id="fin_tac_enfermera_02"
+				textid="fin_tac_enfermera_opcion2"
+				goto="fin_tac_enfermera_dialog_01_2" />
+			<option
+				id="fin_tac_enfermera_03"
+				textid="fin_tac_enfermera_opcion3"
+				goto="fin_tac_enfermera_dialog_01_3" />
+		</dialogo>
+		<!--
+			<dialogo id="fin_tac_enfermera_dialog_01_1" textid="Carmensays" avatar="Enfermera" >
+			<option id="fin_tac_enfermera_01_01" textid="fin_tac_enfermera_opcion1_01" dispatchs="carmen_despide_al_paciente" />
+			</dialogo>
+			
+			<dialogo id="fin_tac_enfermera_dialog_01_2" textid="Carmensays" avatar="Enfermera" >
+			<option id="fin_tac_enfermera_02_01" textid="fin_tac_enfermera_opcion2_01" />
+			</dialogo>
+			
+			<dialogo id="fin_tac_enfermera_dialog_01_3" textid="Carmensays" avatar="Enfermera" >
+			<option id="fin_tac_enfermera_03_01" textid="fin_tac_enfermera_opcion3_01" />
+			</dialogo>
+		-->
+		<!-- Dialogos intercomunicador sala TAC-->
+		<dialogo
+			id="menu_intercom_tac_contraste"
+			textid="stringTuDecides"
+			avatar="Comunicador"
+			showback="false"
+			showclose="true">
+			<option
+				id="feed_intercomunicador_escenario2_llamar_celador_estado3"
+				textid="string_intercomunicador_escenario2_llamar_celador"
+				goto="feed_intercomunicador_esc2_celador_estado3" />
+			<option
+				id="intercomunicador_esc2_llamar_enfermera"
+				textid="string_intercomunicador_escenario2_llamar_enfermera"
+				goto="feed_intercomunicador_escenario2_enfermera_estado_1" />
+			<option
+				id="intercomunicador_escenario2_no_utilizar"
+				textid="string_no_utilizar_intercom"
+				goto="" />
+			<option
+				id="menu_intercom_tac_contraste_cerrar"
+				textid="string_intercomunicador_escenario2_no_llamar" />
+		</dialogo>
+		<dialogo
+			id="menu_intercom_tac_sin_contraste"
+			textid="stringTuDecides"
+			avatar="Comunicador"
+			showback="false"
+			showclose="true">
+			<option
+				id="feed_intercomunicador_escenario2_llamar_celador_estado3"
+				textid="string_intercomunicador_escenario2_llamar_celador"
+				goto="feed_intercomunicador_esc2_celador_estado3" />
+			<option
+				id="intercomunicador_escenario2_no_utilizar"
+				textid="string_no_utilizar_intercom"
+				goto="" />
+			<option
+				id="menu_intercom_tac_sin_contraste_cerrar"
+				textid="string_intercomunicador_escenario2_no_llamar" />
+		</dialogo>
+		<!-- Dialogos de control -->
+		<dialogo
+			id="dialogo_preg_control_01"
+			textid="stringTuDices"
+			avatar="Personaje"
+			interaccion="interaccion_generico_paciente"
+			showclose="true">
+			<option
+				id="dialogo_preg_control_01_op1"
+				textid="str_dialogo_preg_control_01_op1"
+				goto="dialogo_preg_control_01_rta" />
+		</dialogo>
+		<dialogo
+			id="dialogo_preg_control_02"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="dialogo_preg_control_02_op1"
+				textid="str_dialogo_preg_control_02_op1"
+				goto="dialogo_preg_control_02_rta">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="DISTINTO"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="dialogo_preg_control_02_op1_caso9"
+				textid="str_dialogo_preg_control_02_op1_caso9"
+				goto="dialogo_preg_control_02_rta">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="IGUAL"
+						valor="9" />
+				</clausula>
+			</option>
+		</dialogo>
+		<dialogo
+			id="dialogo_preg_control_03"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="dialogo_preg_control_03_op1"
+				textid="str_dialogo_preg_control_03_op1"
+				goto="dialogo_preg_control_03_rta">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="DISTINTO"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="dialogo_preg_control_03_op1_caso9"
+				textid="str_dialogo_preg_control_03_op1_caso9"
+				goto="dialogo_preg_control_03_rta">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="IGUAL"
+						valor="9" />
+				</clausula>
+			</option>
+		</dialogo>
+		<dialogo
+			id="dialogo_preg_control_04"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="dialogo_preg_control_04_op1"
+				textid="str_dialogo_preg_control_04_op1"
+				goto="dialogo_preg_control_04_rta">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="DISTINTO"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="dialogo_preg_control_04_op1_caso9"
+				textid="str_dialogo_preg_control_04_op1_caso9"
+				goto="dialogo_preg_control_05_rta">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="IGUAL"
+						valor="9" />
+				</clausula>
+			</option>
+		</dialogo>
+		<dialogo
+			id="dialogo_preg_control_05"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="dialogo_preg_control_05_op1"
+				textid="str_dialogo_preg_control_05_op1"
+				goto="dialogo_preg_control_05_rta" />
+		</dialogo>
+		<dialogo
+			id="dialogo_preg_control_06"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="dialogo_preg_control_06_op1"
+				textid="str_dialogo_preg_control_06_op1"
+				goto="dialogo_preg_control_06_rta">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="DISTINTO"
+						valor="9" />
+				</clausula>
+			</option>
+			<option
+				id="dialogo_preg_control_06_op1_caso9"
+				textid="str_dialogo_preg_control_06_op1_caso9"
+				goto="dialogo_preg_control_06_rta_caso9">
+				<clausula>
+					<variable
+						id="caso_elegido"
+						type="IGUAL"
+						valor="9" />
+				</clausula>
+			</option>
+		</dialogo>
+		<dialogo
+			id="dialogo_preg_control_07"
+			textid="stringTuDices"
+			avatar="Personaje">
+			<option
+				id="dialogo_preg_control_07_op1"
+				textid="str_dialogo_preg_control_07_op1"
+				interaccion_off="true"
+				goto="animacion_comprobar_objetos_de_metal" />
+		</dialogo>
+		<!-- Dialogos aleatorios -->
+		<dialogo
+			id="random_msg_1_dialogo_1"
+			interaccion="interaccion_generico_paciente_mesa"
+			textid="stringTuDices"
+			showback="false"
+			avatar="Personaje">
+			<option
+				id="random_msg_1_dialogo_1_op1"
+				textid="str_random_msg_1_dialogo_1"
+				dispatchs=""
+				goto="random_msg_1_dialogo_1_rta" />
+		</dialogo>
+		<dialogo
+			id="random_msg_1_dialogo_2"
+			interaccion="interaccion_generico_paciente_mesa"
+			textid="stringTuDices"
+			showback="false"
+			avatar="Personaje">
+			<option
+				id="random_msg_1_dialogo_2_op1"
+				textid="str_random_msg_1_dialogo_2"
+				interaccion_off="true"
+				dispatchs="" />
+		</dialogo>
+		<dialogo
+			id="random_msg_2_dialogo_1"
+			interaccion="interaccion_generico_paciente_mesa_2"
+			textid="stringTuDices"
+			showback="false"
+			avatar="Personaje">
+			<option
+				id="random_msg_2_dialogo_1_op1"
+				textid="str_random_msg_2_dialogo_1"
+				dispatchs=""
+				goto="random_msg_2_dialogo_1_rta" />
+		</dialogo>
+		<dialogo
+			id="random_msg_2_dialogo_2"
+			interaccion="interaccion_generico_paciente_mesa"
+			textid="stringTuDices"
+			showback="false"
+			avatar="Personaje">
+			<option
+				id="random_msg_2_dialogo_2_op1"
+				textid="str_random_msg_2_dialogo_2"
+				interaccion_off="true"
+				dispatchs="" />
+		</dialogo>
+		<!-- Dialogos que reemplazan alerts -->
+		<dialogo
+			id="paciente_muy_nervioso_para_colocarlo_opcion1_alert"
+			textid="str_"
+			avatar="Personaje">
+			<option
+				id="paciente_muy_nervioso_para_colocarlo_opcion1_alert_opt"
+				textid="paciente_muy_nervioso_para_colocarlo_opcion1_respuesta"
+				dispatchs="hablar_afablemente" />
+		</dialogo>
+		<dialogo
+			id="paciente_muy_nervioso_para_colocarlo_opcion2_alert"
+			textid="str_"
+			avatar="Personaje">
+			<option
+				id="paciente_muy_nervioso_para_colocarlo_opcion2_alert_opt"
+				textid="paciente_muy_nervioso_para_colocarlo_opcion2_respuesta"
+				dispatchs="ofrecer_argumentos_logicos" />
+		</dialogo>
+
+		<dialogo
+			id="entre_sala_tac"
+			textid="str_"
+			avatar="Personaje">
+			<option
+				id="entre_sala_tac_opt"
+				textid="str_entre_sala_tac_opt"
+				interaccion_off="true" />
+		</dialogo>
+
+		<!-- SIM 66 EXPANSION: ROE  -->
+		<dialogo
+			id="vamos_a_saludar_expansion_1"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showclose="false"
+			showback="false">
+			<option
+				id="vamos_a_saludar_expansion_1_opt"
+				textid="str_vamos_a_saludar_expansion_1"
+				goto="vamos_a_saludar_expansion_2" />
+		</dialogo>
+		<dialogo
+			id="vamos_a_saludar_expansion_2"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showclose="false"
+			showback="false">
+			<option
+				id="vamos_a_saludar_expansion_2_opt"
+				textid="str_vamos_a_saludar_expansion_2"
+				goto="vamos_a_saludar_expansion_3" />
+		</dialogo>
+		<dialogo
+			id="vamos_a_saludar_expansion_3"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showclose="false"
+			showback="false">
+			<option
+				id="vamos_a_saludar_expansion_3_opt"
+				textid="str_vamos_a_saludar_expansion_3"
+				goto="vamos_a_saludar_expansion_4" />
+		</dialogo>
+		<dialogo
+			id="vamos_a_saludar_expansion_4"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showclose="false"
+			showback="false">
+			<option
+				id="vamos_a_saludar_expansion_4_opt"
+				textid="str_vamos_a_saludar_expansion_4"
+				goto="vamos_a_saludar_expansion_5" />
+		</dialogo>
+		<dialogo
+			id="vamos_a_saludar_expansion_5"
+			textid="stringTuDices"
+			avatar="Personaje"
+			showclose="false"
+			showback="false">
+			<option
+				id="vamos_a_saludar_expansion_5_opt"
+				textid="str_vamos_a_saludar_expansion_5"
+				dispatchs="colocar_bata_plomada"
+				goto="anim_bata_plomada" />
+		</dialogo>
+		<!-- FIN SIM 66 EXPANSION: ROE  -->
+
+
+	</dialogos>
+	<!-- Feedbacks que se muestran en PanelAnimacion -->
+	<animaciones>
+
+		<!-- Animaciones intercomunicador -->
+		<animacion
+			id="pre_feed_intercomunicador_escenario2_celador_estado_1"
+			url="assets/animaciones/interlocutor.swf"
+			goto="feed_intercomunicador_escenario2_celador_estado_1" />
+
+		<animacion
+			id="feed_intercomunicador_escenario2_enfermera_estado_1"
+			url="assets/animaciones/interlocutor.swf"
+			goto="feed_intercomunicador_escenario2_enfermera_estado_1_pos" />
+
+		<animacion
+			id="feed_intercomunicador_op1"
+			url="assets/animaciones/interlocutor.swf"
+			goto="feed_intercomunicador_op1_pos" />
+
+		<animacion
+			id="feed_intercomunicador_esc2_celador_estado3"
+			url="assets/animaciones/interlocutor.swf"
+			goto="feed_intercomunicador_esc2_celador_estado3_pos" />
+
+		<animacion
+			id="feed_intercomunicador_esc2_celador_estado5"
+			url="assets/animaciones/interlocutor.swf"
+			goto="feed_intercomunicador_esc2_celador_estado5_pos" />
+
+		<animacion
+			id="intercom_sala_soft_con_paciente_dialogo"
+			url="assets/animaciones/interlocutor.swf"
+			goto="intercom_sala_soft_con_paciente_dialogo_pos" />
+
+		<animacion
+			id="feed_intercomunicador_escenario2_enfermera_estado_5"
+			url="assets/animaciones/interlocutor.swf"
+			goto="feed_intercomunicador_escenario2_enfermera_estado_5_pos" />
+
+		<!-- Fin Animaciones intercomunicador -->
+		<animacion
+			id="intercom_soft_v1"
+			showclose="true"
+			url="assets/animaciones/interlocutor.swf"
+			goto="random_msg_1_dialogo_1" />
+		<animacion
+			id="intercom_soft_v2"
+			showclose="true"
+			url="assets/animaciones/interlocutor.swf"
+			goto="random_msg_2_dialogo_1" />
+
+		<animacion
+			id="estado5_revisar_software_dialogo"
+			showclose="true"
+			url="assets/animaciones/18_revisarpc.swf"
+			goto="estado5_revisar_software_dialogo_pos" />
+
+		<animacion
+			id="carmen_escenario2_contraste_aplicado"
+			url="assets/animaciones/escena2_aplicar_contraste.swf"
+			goto="carmen_escenario2_contraste_aplicado_dialogo" />
+		<!-- Se quito esta animacion por una pelicula con el mismo id
+			<animacion id="animacion_escena2_bombas"
+			url="assets/animaciones/06_maquinacontraste_juego.swf" showclose="false" 
+			dispatchs="revisar_bombas_oprevisar" />
+		-->
+		<!-- Se quito esta animacion por una pelicula con el mismo id
+			<animacion id="animacion_escena2_tac" showclose="false"
+			url="assets/animaciones/08_revisartac_juego.swf"
+			dispatchs="revisar_mesa_tac_oprevisar" />
+		-->
+		<animacion
+			id="animacion_escena1_puerta"
+			url="assets/animaciones/escena1_puerta.flv" />
+		<animacion
+			id="animacion_escena2_puerta_sala_soft"
+			url="assets/animaciones/escena2_puerta_sala_soft.flv" />
+		<animacion
+			id="animacion_escena2_puerta_sala_descanso"
+			url="assets/animaciones/escena2_puerta_sala_descanso.flv" />
+		<animacion
+			id="animacion_escena3_puerta"
+			url="assets/animaciones/escena3_puerta.flv" />
+		<animacion
+			id="animacion_escena1_configuracion"
+			url="assets/animaciones/escena1_configuracion.swf" />
+
+		<!-- No me convence -->
+		<animacion
+			id="animacion_poner_bata"
+			url="assets/animaciones/01_bata.swf"
+			goto="feed_tomar_bata_optomar" />
+
+		<animacion
+			id="animacion_comprobar_objetos_de_metal"
+			url="assets/animaciones/12_revisarmetal.swf"
+			dispatchs=""
+			goto="feed_nada_de_metal" />
+
+		<animacion
+			id="animacion_traer_paciente"
+			url="assets/animaciones/09_traepaciente.swf"
+			dispatchs="intercomunicador_escenario2_opcelador_traerpaciente" />
+
+		<!-- Micheloud :: new -->
+		<animacion
+			id="animacion_llevar_paciente_intercom"
+			url="assets/animaciones/11_llevapaciente.swf"
+			dispatchs="celador_se_lleva_al_paciente" />
+
+		<animacion
+			id="anim_carmen_despide_al_paciente"
+			url="assets/animaciones/11_llevapaciente.swf"
+			dispatchs="carmen_despide_al_paciente" />
+
+		<animacion
+			id="anim_personaje_despide_al_paciente"
+			url="assets/animaciones/11_llevapaciente.swf"
+			dispatchs="personaje_despide_al_paciente" />
+
+
+		<animacion
+			id="animacion_entra_carmen"
+			url="assets/animaciones/10_enfermeraentra.swf"
+			dispatchs="intercomunicador_escenario2_llamar_enfermera_hablar" />
+		<!--  
+			<animacion id="animacion_pedir_consentimiento"
+			url="assets/animaciones/13_pedirconsentimiento.swf"
+			dispatchs="pedir_consentimiento_contraste" />
+		-->
+		<animacion
+			id="feed_con_contraste_paciente_con_consentimiento_alert"
+			goto="animacion_pedir_consentimiento"
+			url="assets/animaciones/13_pedirconsentimiento.swf" />
+
+		<animacion
+			id="animacion_tomar_cafe"
+			url="assets/animaciones/escena1_cafe.swf"
+			goto="alert_maquina_cafe_op1_1" />
+		<animacion
+			id="animacion_libros_click_si"
+			url="assets/animaciones/04_libro.swf"
+			goto="teoriaguiada" />
+
+		<animacion
+			id="juegocolocarpaciente"
+			url="assets/animaciones/15_colocacion_paciente.swf"
+			goto="juegocolocarpaciente_do" />
+		<!-- EXPANSION SIM 66 ROE -->
+		<animacion
+			id="anim_bata_plomada"
+			url="assets/animaciones/anim_bata_plomada.swf"
+			dispatchs="paciente_hablar" />
+		<animacion
+			id="check_metal"
+			url="assets/animaciones/12_revisarmetal.swf"
+			dispatchs="metales_comprobados" />
+
+
+		<!-- FIN EXPANSION SIM 66 ROE -->
+
+
+		<!--  
+			<animacion id="feed_intercomunicador_op1"
+			url="assets/animaciones/14_entraluisa.swf"
+			goto="feed_intercomunicador_op1_pelicula" />
+		-->
+	</animaciones>
+	<interacciones>
+		<!-- interacciones finales -->
+		<interaccion
+			id="fin_tac_intercomunicador_dialog_01_01_1aa"
+			texto="fin_tac_intercomunicador_opcion1_01"
+			avatar="celador"
+			emocion="espera"
+			escenario="escena2"
+			crisis="false"
+			goto="fin_tac_intercomunicador_dialog_01_01_2"
+			dispatchs=""
+			fijo="true" />
+
+		<!-- paciente espera escena2 -->
+		<interaccion
+			id="interaccion_paciente_espera_escena2"
+			texto=""
+			avatar="paciente"
+			emocion="espera"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+
+		<!-- Generico Carmen -->
+		<interaccion
+			id="interaccion_generico_carmen"
+			texto=""
+			avatar="carmen"
+			emocion="espera"
+			escenario="escena1"
+			crisis="false"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+		<!-- Generico Carmen escena 2 -->
+		<interaccion
+			id="interaccion_generico_carmen_esc2"
+			texto=""
+			avatar="carmen"
+			emocion="espera"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+		<!-- Generico Carmen Escena2 -->
+		<interaccion
+			id="interaccion_generico_carmen_escena2"
+			texto=""
+			avatar="carmen"
+			emocion="espera"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+		<!-- Generico Carmen crisis -->
+		<interaccion
+			id="interaccion_generico_carmen_crisis"
+			texto=""
+			avatar="carmen"
+			emocion="enojado"
+			escenario="escena2"
+			crisis="true"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+		<!-- Generico Celador -->
+		<interaccion
+			id="interaccion_generico_celador"
+			texto=""
+			avatar="celador"
+			emocion="espera"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+		<!-- Generico Paciente -->
+		<interaccion
+			id="interaccion_generico_paciente"
+			texto=""
+			avatar="paciente"
+			emocion="espera"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+
+		<interaccion
+			id="interaccion_generico_paciente_mesa"
+			texto=""
+			avatar="pacienteacostado"
+			emocion="espera"
+			escenario="mesa"
+			crisis="false"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+
+		<interaccion
+			id="interaccion_generico_paciente_mesa_2"
+			texto=""
+			avatar="pacienteacostado"
+			emocion="triste"
+			escenario="mesa"
+			crisis="false"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+
+		<!-- Generico Paciente en crisis -->
+		<interaccion
+			id="interaccion_generico_paciente_crisis"
+			texto=""
+			avatar="paciente"
+			emocion="enfado"
+			escenario="escena2"
+			crisis="true"
+			goto=""
+			dispatchs=""
+			fijo="true" />
+
+		<interaccion
+			id="interaccion_escena1_carmen"
+			texto="string1"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto="feed_enfermera_dialogo_volantes"
+			dispatchs=""
+			fijo="true" />
+
+		<!-- Luis Epifanio -->
+		<!-- Carmen Escenario 1 -->
+
+		<interaccion
+			id="feed_enfermera_dialogo_como_empezar"
+			texto="string1c_rta"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto="feed_enfermera_dialogo"
+			dispatchs=""
+			fijo="true" />
+
+		<interaccion
+			id="feed_enfermera_dialogo_contraste"
+			texto="string1d_rta"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto="feed_enfermera_dialogo"
+			dispatchs=""
+			fijo="true" />
+
+		<interaccion
+			id="feed_enfermera_dialogo_sobrepacientes"
+			texto="string3"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto="feed_enfermera_dialogo"
+			dispatchs=""
+			fijo="true" />
+
+		<interaccion
+			id="feed_enfermera_dialogo_como_llamarte"
+			texto="string2"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto="feed_enfermera_dialogo_ayudar"
+			dispatchs=""
+			fijo="true" />
+		<!-- Otros de Carmen -->
+
+		<interaccion
+			id="feed_enfermera_dialogo_donde_volantes"
+			texto="string1a_rta"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto="feed_enfermera_dialogo"
+			dispatchs=""
+			fijo="true" />
+
+
+		<interaccion
+			id="feed_enfermera_dialogo_sala_tomografia"
+			texto="string1b_rta"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto="feed_enfermera_dialogo"
+			dispatchs=""
+			fijo="true" />
+
+		<interaccion
+			id="feed_enfermera_dialogo_gracias"
+			texto="string4"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto=""
+			dispatchs="" />
+
+		<interaccion
+			id="feed_enfermera_dialogo_mas_info"
+			texto="string2c"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto="feed_enfermera_dialogo_quehago"
+			dispatchs=""
+			fijo="true" />
+		<!-- -->
+		<interaccion
+			id="feed_enfermera_dialogo_quehago"
+			texto="string2e"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena1"
+			crisis="false"
+			goto="feed_enfermera_dialogo"
+			dispatchs=""
+			fijo="true" />
+		<!-- -->
+
+
+		<!-- 6. Llamar al celador o a Carmen  por el intercomunicador -->
+		<interaccion
+			id="celador_trae_paciente_rta"
+			texto="string_celador_trae_paciente_rta"
+			avatar="celador"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="animacion_traer_paciente"
+			dispatchs="" />
+
+		<interaccion
+			id="feed_intercomunicador_esc2_enfermera_estado5_dialogo3"
+			texto="feed_intercomunicador_escenario2_llamar_enfermera_nohablar_dialogo3_respuesta"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="animacion_entra_carmen"
+			dispatchs="" />
+		<!-- 7. Intercomunicador cabina de software con paciente en la sala -->
+		<interaccion
+			id="intercom_sala_soft_con_paciente_dialogo_pos"
+			texto="intercom_sala_soft_con_paciente_02"
+			avatar="paciente"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs="" />
+
+		<!-- Fin Cambios Luis Epifanio -->
+		<!-- Crisis intentar contraste sin consentimiento -->
+		<interaccion
+			id="carmen_escenario2_pide_consentimiento"
+			texto="feed_carmen_escenario2_problema_consentimiento"
+			avatar="carmen"
+			emocion="enojado"
+			escenario="escena2"
+			crisis="true"
+			goto=""
+			dispatchs="enfermera_pide_consentimiento_goto" />
+
+		<!-- Ya está aplicado el contraste -->
+		<interaccion
+			id="carmen_escenario2_contraste_aplicado_dialogo"
+			texto="feed_carmen_escenario2_contraste_exito_carmen"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs="" />
+
+		<!-- Ya está aplicado el contraste -->
+		<interaccion
+			id="carmen_escenario2_crisis_contraste_falla"
+			texto="feed_carmen_escenario2_crisis_bombas_falla"
+			avatar="carmen"
+			emocion="enojado"
+			escenario="escena2"
+			crisis="true"
+			goto="carmen_escenario2_crisis_contraste_falla_b"
+			dispatchs="" />
+
+		<!-- Desenlace colocación forzada del paciente -->
+		<interaccion
+			id="interaccion_escena2_colocacion_forzada"
+			texto="feed_carmen_escenario2_crisis_bombas_falla_opcion4_respuestafinal"
+			avatar="carmen"
+			emocion="enojado"
+			escenario="escena2"
+			crisis="true"
+			goto=""
+			dispatchs="volver_a_intentarlo" />
+
+		<!-- Bombas no revisadas al intentar contraste -->
+		<interaccion
+			id="carmen_escenario2_crisis_bombas"
+			fijo="true"
+			texto="feed_carmen_escenario2_problema_bombas"
+			avatar="carmen"
+			emocion="enojado"
+			escenario="escena2"
+			crisis="true"
+			goto="carmen_escenario2_crisis_bombas_b"
+			dispatchs="" />
+
+		<!-- crisis bata -->
+		<interaccion
+			id="feed_paciente_crisis_bata_dialogo"
+			fijo="true"
+			texto="crisis_bata_titulo"
+			avatar="paciente"
+			emocion="enfado"
+			escenario="escena2"
+			crisis="true"
+			goto="feed_paciente_crisis_bata_dialogo_b"
+			dispatchs="" />
+
+		<!-- crisis continuar sin bata -->
+		<interaccion
+			id="interaccion_escena2_continuar_sin_bata"
+			texto="crisis_bata_opcion3_respuesta"
+			avatar="paciente"
+			emocion="enfado"
+			escenario="escena2"
+			crisis="true"
+			goto=""
+			dispatchs="continuar_sin_bata" />
+
+		<!-- tranquilizar con sonrisa -->
+		<interaccion
+			id="feed_tranquilizar_con_sonrisa_alert"
+			fijo="true"
+			texto="feed_paciente_estado5_hablando_opcion4_respuesta"
+			avatar="paciente"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs="paciente_hablar" />
+		<interaccion
+			id="feed_tranquilizar_con_sonrisa_alert_caso9"
+			fijo="true"
+			texto="str_caso_sin_contraste_menu_opcion_04_caso9"
+			avatar="paciente"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs="paciente_hablar" />
+
+
+		<!-- tranquilizar gesto seguro -->
+		<interaccion
+			id="feed_tranquilizar_gesto_seguro_alert"
+			fijo="true"
+			texto="feed_paciente_estado5_hablando_opcion5_respuesta"
+			avatar="paciente"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs="paciente_hablar" />
+
+		<!-- el paciente nos da el consentimiento
+			<interaccion
+			id="feed_con_contraste_paciente_con_consentimiento_alert"
+			texto="feed_paciente_estado5_hablando_opcion1_respuesta"
+			avatar="paciente" emocion="contento" escenario="escena2"
+			crisis="false" goto="" dispatchs="" />
+		-->
+		<interaccion
+			id="animacion_pedir_consentimiento"
+			texto="feed_paciente_estado5_hablando_opcion1_respuesta"
+			avatar="paciente"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="" />
+
+		<!-- paciente_muy_nervioso_para_colocarlo_ -->
+		<interaccion
+			id="paciente_muy_nervioso_para_colocarlo_menu_dialogo"
+			texto="paciente_muy_nervioso_para_colocarlo_titulo"
+			avatar="paciente"
+			emocion="enfado"
+			escenario="escena2"
+			crisis="true"
+			goto="paciente_muy_nervioso_para_colocarlo_menu_dialogo_b"
+			dispatchs="" />
+
+		<!-- muy nervioso para colocarlo, fin -->
+		<interaccion
+			id="interaccion_paciente_muy_nervioso_para_colocarlo"
+			texto="paciente_muy_nervioso_para_colocarlo_titulo_final"
+			avatar="paciente"
+			emocion="enfado"
+			escenario="escena2"
+			crisis="true"
+			goto=""
+			dispatchs="intentar_colocarlo_de_todas_formas" />
+
+
+
+		<!--  -->
+		<interaccion
+			id="fin_tac_paciente_dialog_01"
+			texto="fin_tac_paciente_opcion1_01"
+			avatar="paciente"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="fin_tac_paciente_dialog_01_01"
+			dispatchs=""
+			fijo="true" />
+
+		<!--  -->
+		<interaccion
+			id="fin_tac_paciente_dialog_02"
+			texto="fin_tac_paciente_opcion2_01"
+			avatar="paciente"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="fin_tac_paciente_dialog_02_01"
+			dispatchs=""
+			fijo="true" />
+		<interaccion
+			id="fin_tac_paciente_dialog_02_nene"
+			texto="fin_tac_paciente_opcion2_01"
+			avatar="nene"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="fin_tac_paciente_dialog_02_01"
+			dispatchs=""
+			fijo="true" />
+
+		<!-- 222 -->
+		<interaccion
+			id="fin_tac_paciente_dialog_03"
+			texto="fin_tac_paciente_opcion3_01"
+			avatar="paciente"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="anim_personaje_despide_al_paciente" />
+
+		<!--  -->
+		<interaccion
+			id="fin_tac_paciente_dialog_04"
+			texto="fin_tac_paciente_opcion4_01"
+			avatar="paciente"
+			emocion="enfado"
+			escenario="escena2"
+			crisis="false"
+			goto="fin_tac_paciente_dialog_04_01"
+			dispatchs=""
+			fijo="true" />
+
+		<!--  -->
+		<interaccion
+			id="fin_tac_paciente_dialog_04_01"
+			texto="fin_tac_paciente_opcion4_01_01"
+			avatar="carmen"
+			emocion="enojado"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs="puede_usted_abandonar_la_sala" />
+
+		<!-- solo hago mi trabajo -->
+		<interaccion
+			id="fin_tac_enfermera_dialog_01_2"
+			texto="fin_tac_enfermera_opcion2_01"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs="" />
+
+		<interaccion
+			id="fin_tac_enfermera_dialog_01_1"
+			texto="fin_tac_enfermera_opcion1_01"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="anim_carmen_despide_al_paciente" />
+
+		<interaccion
+			id="fin_tac_enfermera_dialog_01_3"
+			texto="fin_tac_enfermera_opcion3_01"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs="" />
+
+		<!-- goto="dialogo_no_traje_paciente" -->
+		<interaccion
+			id="feed_trajiste_paciente"
+			texto="string_carmen_trajiste_paciente"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			dispatchs="" />
+
+		<interaccion
+			id="feed_enfermera_dialogo_fin_interaccion"
+			texto="string1a_avisame_cuando_este_paciente"
+			avatar="carmen"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto=""
+			dispatchs="" />
+
+		<interaccion
+			id="feed_intercomunicador_esc2_celador_estado3_pos"
+			texto="string_quiere_lleve_paciente"
+			avatar="celador"
+			fijo="true"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="feed_intercomunicador_esc2_celador_estado3_rta"
+			dispatchs="" />
+
+		<interaccion
+			id="sin_volante_no_hay_paciente"
+			texto="feed_intercomunicador_escenario2_llamar_celador_rta"
+			avatar="celador"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false" />
+
+		<interaccion
+			id="celador_no_trae_paciente_rta"
+			texto="string_celador_no_trae_paciente_rta"
+			avatar="celador"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false" />
+
+
+		<interaccion
+			id="feed_intercomunicador_esc2_celador_estado5_pos"
+			fijo="true"
+			texto="feed_intercomunicador_escenario2_llamar_celador_estado5_titulo"
+			avatar="celador"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false"
+			goto="dialogo_intercomunicador_esc2_celador_estado5" />
+		<!-- 
+			<dialogo id="feed_celador_aviseme_cuando_termine"
+			textid="celadorsays" avatar="Celador">
+			<option id="respuesta_final_celador"
+			textid="feed_intercomunicador_escenario2_llamar_celador_estado5_respuesta2" />
+			</dialogo>
+		-->
+
+		<interaccion
+			id="feed_celador_aviseme_cuando_termine"
+			texto="feed_intercomunicador_escenario2_llamar_celador_estado5_respuesta2"
+			avatar="celador"
+			emocion="contento"
+			escenario="escena2"
+			crisis="false" />
+
+
+		<!-- Dialogos de control -->
+		<interaccion
+			id="dialogo_preg_control_01_rta"
+			texto="str_dialogo_preg_control_01_rta"
+			avatar="paciente"
+			emocion="habla"
+			escenario="escena2"
+			goto="dialogo_preg_control_02"
+			fijo="true"
+			dispatchs="" />
+
+		<interaccion
+			id="dialogo_preg_control_02_rta"
+			texto="str_dialogo_preg_control_02_rta"
+			avatar="paciente"
+			emocion="habla"
+			escenario="escena2"
+			goto="dialogo_preg_control_03"
+			fijo="true"
+			dispatchs="" />
+
+		<interaccion
+			id="dialogo_preg_control_03_rta"
+			texto="str_dialogo_preg_control_03_rta"
+			avatar="paciente"
+			emocion="habla"
+			escenario="escena2"
+			goto="dialogo_preg_control_04"
+			fijo="true"
+			dispatchs="" />
+
+		<interaccion
+			id="dialogo_preg_control_04_rta"
+			texto="str_dialogo_preg_control_04_rta"
+			avatar="paciente"
+			emocion="habla"
+			escenario="escena2"
+			goto="dialogo_preg_control_05"
+			fijo="true"
+			dispatchs="" />
+
+		<interaccion
+			id="dialogo_preg_control_05_rta"
+			texto="str_dialogo_preg_control_05_rta"
+			avatar="paciente"
+			emocion="habla"
+			escenario="escena2"
+			goto="dialogo_preg_control_06"
+			fijo="true"
+			dispatchs="" />
+
+
+		<interaccion
+			id="dialogo_preg_control_06_rta"
+			texto="str_dialogo_preg_control_06_rta"
+			avatar="paciente"
+			emocion="habla"
+			escenario="escena2"
+			goto="dialogo_preg_control_07"
+			fijo="true"
+			dispatchs="" />
+		<interaccion
+			id="dialogo_preg_control_06_rta_caso9"
+			texto="str_dialogo_preg_control_06_rta_caso9"
+			avatar="paciente"
+			emocion="habla"
+			escenario="escena2"
+			goto="dialogo_preg_control_07"
+			fijo="true"
+			dispatchs="" />
+
+
+
+		<!-- Antes del soft -->
+		<interaccion
+			id="pre_software"
+			texto="str_pre_software"
+			avatar="carmen"
+			emocion="espera"
+			escenario="escena2"
+			crisis="false"
+			goto="software"
+			dispatchs=""
+			fijo="false" />
+
+		<!-- Dialogos Aleatorios -->
+		<interaccion
+			id="random_msg_1"
+			texto="str_parece_hiperventilado"
+			avatar="carmen"
+			emocion="espera"
+			escenario="escena2"
+			crisis="false"
+			goto="intercom_soft_v1"
+			dispatchs=""
+			fijo="false" />
+		<interaccion
+			id="random_msg_1_dialogo_1_rta"
+			texto="str_random_msg_1_dialogo_1_rta"
+			avatar="pacienteacostado"
+			emocion="espera"
+			escenario="mesa"
+			crisis="false"
+			goto="random_msg_1_dialogo_2"
+			dispatchs=""
+			fijo="true" />
+
+
+		<interaccion
+			id="random_msg_2"
+			texto="str_movimiento_excesivo"
+			avatar="carmen"
+			emocion="espera"
+			escenario="escena2"
+			crisis="false"
+			goto="intercom_soft_v2"
+			dispatchs=""
+			fijo="false" />
+		<interaccion
+			id="random_msg_2_dialogo_1_rta"
+			texto="str_random_msg_2_dialogo_1_rta"
+			avatar="pacienteacostado"
+			emocion="espera"
+			escenario="mesa"
+			crisis="false"
+			goto="random_msg_2_dialogo_2"
+			dispatchs=""
+			fijo="true" />
+
+	</interacciones>
+	<!-- Permite lanzar feedbacks visuales alterando atributos, o llamando a métodos de movieclips -->
+	<feedbacksgraficos>
+		<reiniciar_simulador angulo="295">Escena1</reiniciar_simulador>
+
+		<feedback id="mostrar_paciente_sala_tac">
+			<objeto movieclip="paciente">
+				<metodo
+					nombre="entrar"
+					args="3" />
+			</objeto>
+		</feedback>
+		<feedback id="mostrar_paciente_colocado">
+			<objeto movieclip="PacienteAcostado">
+				<metodo
+					nombre="show"
+					args="" />
+			</objeto>
+		</feedback>
+		<feedback id="ocultar_jefa">
+			<objeto movieclip="Jefa">
+				<metodo
+					nombre="hide"
+					args="" />
+			</objeto>
+		</feedback>
+		<feedback id="mostrar_enfermera_sala_tac">
+			<objeto movieclip="enfermera">
+				<metodo
+					nombre="show"
+					args="" />
+				<!-- <atributo nombre="visible" valor="true" /> -->
+			</objeto>
+		</feedback>
+	</feedbacksgraficos>
+
+	<audios>
+
+		<audio
+			id="click_default"
+			url="assets/audios/genericos/click.mp3" />
+		<audio
+			id="click_soft"
+			url="assets/audios/genericos/clicksoft.mp3" />
+
+
+	</audios>
+	<peliculas>
+
+		<pelicula
+			id="juegoDrag1"
+			minijuego="true"
+			url="juego_tc.swf" />
+		<pelicula
+			id="juegoDrag2"
+			minijuego="true"
+			url="juego_bombas.swf" />
+
+
+		<pelicula
+			id="creditos"
+			url="creditos.swf" />
+		<pelicula
+			id="demo"
+			url="demo.swf" />
+		<pelicula
+			id="portada"
+			url="portada.swf" />
+		<pelicula
+			id="intro"
+			url="intro.swf" />
+		<pelicula
+			id="final"
+			url="final.swf" />
+		<pelicula
+			id="panelcargarsesion"
+			url="panelcargarsesion.swf" />
+		<pelicula
+			id="informes"
+			url="panelInformes.swf" />
+
+
+
+		<pelicula
+			id="feed_intercomunicador_op1_pos"
+			url="tutorial.swf" />
+		<pelicula
+			id="feed_intercomunicador_op1_pelicula"
+			url="tutorial.swf" />
+		<pelicula
+			id="tutorial"
+			url="tutorial.swf" />
+
+		<pelicula
+			id="juegocolocarpaciente_do"
+			url="juego_colocacion_paciente.swf" />
+		<pelicula
+			id="juegovolante"
+			url="juego_revisar_volante.swf" />
+
+		<pelicula
+			id="pelicula"
+			url="pelicula.swf" />
+		<pelicula
+			id="software"
+			url="soft_tc.swf" />
+
+		<!-- Micheloud::New -->
+		<pelicula
+			id="final_software"
+			minijuego="true"
+			url="final_software.swf" />
+
+		<pelicula
+			id="ayuda"
+			url="ayuda.swf" />
+		<pelicula
+			id="menu"
+			url="menu.swf" />
+		<pelicula
+			id="panelconfiguracion"
+			url="menu.swf" />
+		<pelicula
+			id="teoriaguiada"
+			url="teoria_guiada.swf" />
+		<pelicula
+			id="glosario"
+			url="glosario.swf" />
+		<pelicula
+			id="miniappCartel"
+			url="miniappcartel.swf" />
+		<pelicula
+			id="consolaConfiguracion"
+			url="consola.swf" />
+		<pelicula
+			id="accesibilidad"
+			url="accesibilidad.swf" />
+		<pelicula
+			id="mapa_conceptual"
+			url="mapa_conceptual.swf" />
+		<pelicula
+			id="area_docente"
+			url="area_docente.swf" />
+		<pelicula
+			id="ayuda_funcional"
+			url="ayuda_funcional.swf" />
+		<pelicula
+			id="version"
+			url="version.swf" />
+
+		<pelicula
+			id="animacion_escena2_bombas"
+			url="juego_maquina_contraste.swf" />
+		<pelicula
+			id="animacion_escena2_tac"
+			url="juego_revisar_tac.swf" />
+	</peliculas>
+
+	<videos>
+		<video
+			id="video1"
+			url="videos/video.flv" />
+	</videos>
+	<imagenes>
+		<!-- 
+			<imagen id="imagen1" url="imgs/imagen.jpg" />
+		-->
+	</imagenes>
+</recursos>
+

@@ -1,0 +1,29 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">¿Quieres saber más?</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,17</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Durante toda la simulación tendrás disponible un pequeño<FONT COLOR="#384858"> <B>menú en la parte superior de la pantalla</B>.</FONT> El objeto de este menú es ayudarte y hacerte la &quot;vida&quot; más sencilla. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Desde el mismo puedes acceder a varios temas desarrollados, importantes conceptos y un glosario. Todos ellos son <FONT COLOR="#384858"><B>ayudas en formato de texto</B></FONT> enriquecido, mediante los cuales puedes repasar conocimientos que te serán de máxima importancia durante la simulación. La mayoría son aspectos que ya conoces, pero  siempre es bueno tenerlos a mano, ¿no crees?.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>43,48</pos>
+      <size>392,303</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,11</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c2">
+      <ruta>teoria/ayuda_funcional/img/5_imagen.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>446,51</pos>
+      <size>335,251</size>
+    </imagen>
+  </imagenes>
+</text_layout>

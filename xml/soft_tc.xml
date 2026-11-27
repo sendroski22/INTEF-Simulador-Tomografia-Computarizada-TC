@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recursos>
+	<textos>
+		<texto id="present1"><![CDATA[<font color="#0b89a9">Bienvenido al sistema de control de la máquina de tomografía computarizada</font>]]></texto>
+		<texto id="present2"><![CDATA[<font color="#666666">Presione el botón "Iniciar" para comenzar con el proceso.</font>]]></texto>
+
+		<texto id="present3"><![CDATA[<font color="#0b89a9">Nombre: </font>]]></texto>
+		<texto id="present4"><![CDATA[<font color="#0b89a9">Apellidos: </font>]]></texto>
+		<texto id="present5"><![CDATA[<font color="#0b89a9">DNI: </font>]]></texto>
+		<texto id="present6"><![CDATA[<font color="#0b89a9">Fecha de nacimiento: </font>]]></texto>
+
+		<texto id="ini">Iniciar</texto>
+		
+		
+		<texto id="precarga">Cargando imágenes...</texto>
+		<texto id="continuar">Continuar</texto>
+
+		<!--tirulos para botones y labels -->
+		<titulos>
+			<titulo id="0">Adulto</titulo>
+			<titulo id="1">Niño</titulo>
+			<titulo id="2">Cabeza primero</titulo>
+			<titulo id="3">Pies primero</titulo>
+			<titulo id="4">Nro. de hélice</titulo>
+			<titulo id="5">Activar topograma</titulo>
+			<titulo id="6">SI</titulo>
+			<titulo id="7">NO</titulo>
+			<titulo id="8">Pos. brazos</titulo>
+			<titulo id="9">Tiempo apnea</titulo>
+			<titulo id="10">Respirar</titulo>
+			<titulo id="11">Topograma</titulo>
+			<titulo id="12">AdbFast</titulo>
+			<titulo id="13" feed="Pincha aquí cuando hayas completado los datos requeridos.">Cargar</titulo>
+			<titulo id="14" feed="Pincha aquí para comenzar con la revisión de imagenes.">Revisar</titulo>
+			<titulo id="15" feed="Este botón debo presionar si he completado la revisión de imagenes.">Guardar</titulo>
+			<titulo id="16">mA</titulo>
+			<titulo id="17">KV</titulo>
+			<titulo id="18">Duración</titulo>
+			<titulo id="19">Corte en mm.</titulo>
+			<titulo id="20">Longitud de topograma</titulo>
+			<titulo id="21">Proyección</titulo>
+			<titulo id="22">AP</titulo>
+			<titulo id="23">PA</titulo>
+			<titulo id="24">LAT</titulo>
+			<titulo id="25">Comentario</titulo>
+			<titulo id="26">Mesa</titulo>
+			<titulo id="27">Posición</titulo>
+			<titulo id="28">Altura</titulo>
+			<titulo id="29">Aceptar</titulo>
+			<titulo id="30">Cancelar</titulo>
+			<titulo id="31">Reconstrucciones</titulo>
+			<titulo id="32">Añadir</titulo>
+			<titulo id="33">Datos del TC</titulo>
+			<titulo id="34">Ángulo</titulo>
+			<titulo id="35">Zona de inicio</titulo>
+			<titulo id="36">Zona de fin</titulo>
+			<titulo id="37">Sección</titulo>
+			<titulo id="38">Ventana ósea</titulo>
+			<titulo id="39">Tipo de contraste</titulo>
+			<titulo id="40">Retardo CIV</titulo>
+			<titulo id="41">Cantidad CIV</titulo>
+			<titulo id="42">Activar CIV</titulo>
+			<titulo id="43">Intervalo de reconstrucción</titulo>
+			<titulo id="44">Tiempo</titulo>
+			<titulo id="45">Ventana parte blandas</titulo>
+			<titulo id="46">Ventana ósea</titulo>
+			<titulo id="47">Grosor de corte</titulo>
+			<titulo id="48">Datos del TC</titulo>
+			<titulo id="49">Ventana ósea</titulo>
+			<titulo id="50">Revisión de imágenes</titulo>
+			<titulo id="51" feed="Si envío el estudio habré finalizado mi trabajo.">Enviar</titulo>
+			<titulo id="52">Longitud de corte</titulo>
+			<titulo id="53">Flujo</titulo>
+			<titulo id="54">Prono</titulo>
+			<titulo id="55">Supino</titulo>
+			<titulo id="56">Variable</titulo>
+			<titulo id="57">Variable</titulo>
+			<titulo id="58">Protocolo</titulo>
+			
+		</titulos>
+		
+		<!-- Datos para la galeria de imagenes -->
+		<texto id="galeria0">Borrar imagen</texto>
+		<texto id="galeria1">¿Está seguro que desea borrar la imagen seleccionada?</texto>
+		<texto id="galeria2">Sí</texto>
+		<texto id="galeria3">No</texto>
+		
+		<banco_de_imagen>
+			<craneo>
+				<opcion desde="1" hasta="27">assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_cerebro/</opcion>
+				<opcion desde="1" hasta="28">assets/imagenes/soft_tc/craneo_tce/tc_craneo_h1/tc_craneo_tce_h1_axial_v_osea/</opcion>
+			</craneo>
+			<orbitas>
+				<opcion desde="1" hasta="34">assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_axial/</opcion>
+				<opcion desde="1" hasta="23">assets/imagenes/soft_tc/orbitas/tc_orbitas_h1/tc_orbitas_h1_coronal/</opcion>
+			</orbitas>
+			<litiasis>
+				<opcion desde="1" hasta="54">assets/imagenes/soft_tc/abd_litiasis/tc_abd_litiasis_axial_h1/</opcion>
+			</litiasis>
+			<abd>
+				<opcion desde="1" hasta="67">assets/imagenes/soft_tc/abd_total/tc_abd_total_h1/tc_abd_total_h1_axial/</opcion>
+				<opcion desde="1" hasta="67">assets/imagenes/soft_tc/abd_total/tc_abd_total_h2/tc_abd_total_h2_axial/</opcion>
+			</abd>
+			<aneurisma>
+				<opcion desde="1" hasta="9">assets/imagenes/soft_tc/aneur_aorta/tc_ane_aorta_h1pretext/</opcion>
+				<opcion desde="1" hasta="82">assets/imagenes/soft_tc/aneur_aorta/tc_aneur_aorta_h2/</opcion>
+			</aneurisma>
+			
+			<tep>
+				<opcion desde="1" hasta="19">assets/imagenes/soft_tc/tep/tc_tep_axial_h1_pretext/</opcion>
+				<opcion desde="1" hasta="38">assets/imagenes/soft_tc/tep/tc_tep_axial_h2/</opcion>
+			</tep>
+			<torax2>
+				<opcion desde="1" hasta="23">assets/imagenes/soft_tc/torax/tc_torax_pulmon/tc_torax_pulmon_h1_axial/</opcion>
+				<opcion desde="1" hasta="23">assets/imagenes/soft_tc/torax/tc_torax_mediastino/tc_torax_mediastino_h1_axial/</opcion>
+			</torax2>
+
+			<cadera>
+				<opcion desde="1" hasta="22">assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h1_hueso/tc_cadera_pelvis_h1_sagital/</opcion>
+				<opcion desde="1" hasta="20">assets/imagenes/soft_tc/cadera/tc_cadera_pelvis_h2_pblandas/tc_cadera_pelvis_h2_sagital/</opcion>
+			</cadera>
+			
+			<renal>
+				<opcion desde="1" hasta="28">assets/imagenes/soft_tc/renal/renal_axial_h1/</opcion>
+			</renal>
+		</banco_de_imagen>
+		<errores>
+			<error id="0" pts="2" err="error_soft_protocolo">El protocolo no es el correcto.</error>
+			<error id="1" pts="2" err="error_soft_posicion">La posición no es la correcta.</error>
+			<error id="2" pts="2" err="error_soft_helice">El número de hélice no es correcto.</error>
+			<error id="3" pts="2" err="error_soft_posicion_brazos">La posición de los brazos no es correcta.</error>
+			<error id="4" pts="2" err="error_soft_ma_topograma">El mA es incorrecto.</error>
+			<error id="5" pts="2" err="error_soft_kv_topograma">El KV es incorrecto.</error>
+			<error id="6" pts="2" err="error_soft_grosor">El grosor es incorrecto.</error>
+			<error id="7" pts="2" err="error_soft_requiere_contraste">Este caso lleva contraste.</error>
+			<error id="8" pts="2" err="error_soft_tipo_contraste">El tipo de contraste es incorrecto.</error>
+			<error id="9" pts="2" err="error_soft_retardo">El retardo es incorrecto.</error>
+			<error id="10" pts="2" err="error_soft_cantidad">La cantidad es incorrecta.</error>
+			<error id="11" pts="2" err="error_soft_longitud">La longitud es incorrecta.</error>
+			<error id="12" pts="2" err="error_soft_proyeccion">La proyección es incorrecta.</error>
+			<error id="13" pts="2" err="error_soft_no_contraste">El caso no requiere contraste.</error>
+			<error id="14" pts="2" err="error_soft_angulo_tc">El ángulo es incorrecto.</error>
+			<error id="15" pts="2" err="error_soft_inicio_tc">La zona de inicio es incorrecta.</error>
+			<error id="16" pts="2" err="error_soft_final_tc">La zona de fin es incorrecta.</error>
+			<error id="17" pts="2" err="error_soft_ventana_osea">La especificación no lleva ventana ósea.</error>
+			<error id="18" pts="2" err="error_soft_seccion">La sección es incorrecta</error>
+			<error id="19" pts="2" err="error_soft_intervalo_tc">El intervalo de reconstrucción es incorrecto.</error>
+			<error id="20" pts="2" err="error_soft_valor_de_mesa">La mesa es incorrecta.</error>
+			<error id="21" pts="2" err="error_soft_imagenes_mala_calidad">Revisaste incorrectamente las imágenes.</error>
+			<error id="22" pts="2" err="error_soft_eleccion_paciente">El paciente no es el correcto</error> 
+			<error id="23" pts="2" err="error_soft_colocacion_paciente">La colocación del paciente es incorrecta.</error>
+			<error id="24" pts="2" err="error_soft_ventana_osea">Esta especificación lleva ventana ósea.</error>
+			<error id="25" pts="2" err="error_soft_ritmo_contraste">El valor del ritmo de contraste es incorrecto</error>
+		</errores>
+
+		<feedbacks>
+			<feedback  id="0" pts="20" err="error_soft_imagenes_mala_calidad">¡Espera! Me pareció ver alguna que otra imagen errónea.</feedback>
+			<feedback  id="1" pts="20">Muy bien, ahora continuemos con el siguiente estudio.</feedback>
+			<feedback  id="2">Ya he finalizado el estudio. Debo pinchar en el botón "Enviar" y hablar con el paciente.</feedback>
+			<feedback  id="3" pts="10" err="error_soft_sin_revisar_imagenes">Se me ha olvidado revisar la calidad de las imágenes. Eso es un fallo bastante grave que no debo volver a cometer.</feedback>
+			<feedback  id="4" pts="3" err="error_soft_ventana_osea">Casi me olvido de las reconstrucciones óseas que me pedía el volante. Debo tener cuidado con estos despistes.</feedback>
+			<feedback  id="5">Continuemos ahora con el siguiente estudio.</feedback>
+			<feedback  id="6">Al revisar las imágenes, podrás ver algunas que se han obtenido con algún problema. Elimínalas del estudio para poder enviarlo.</feedback>
+			<feedback  id="7">La imagen presenta problemas a causa de los movimientos del paciente en el momento en que se realizaba el estudio. Esto ha producido que la imagen sea borrosa.</feedback>
+			<feedback  id="8">Recuerda que este volante tiene 2 estudios. Revisa el volante para saber cuáles son.</feedback>
+			<feedback  id="9" err="error_soft_imagenes_mala_calidad">La imagen seleccionada no tiene errores. Fíjate bien.</feedback>
+			<feedback  id="10">La imagen presentaba problemas porque al señalar las áreas a escanear o ROI en el localizador o topograma, se había marcado una región de interés menor de la normal y se dejó un espacio sin escanear.</feedback>
+			<feedback  id="11">Este volante tiene un solo estudio. Revisa el volante para saber cual es.</feedback>
+			<feedback  id="12">¡Muy bien! Haz clic en "Guardar" para continuar.</feedback>
+			<feedback  id="13">La imagen presentaba problemas que surgieron porque la máquina empezó a escanear antes de tiempo, encontrándose el contraste ya no en las arterias sino en las venas o viceversa. Esto produce que no haya suficiente realce de contraste en el órgano a estudiar.</feedback>
+			<feedback  id="14">La imagen presenta problemas derivados de una mala elección del protocolo por parte de la persona que preparó el volante. Esta circunstancia ha producido artefactos en las imágenes.</feedback>
+			<feedback  id="15">La imagen presentaba problemas derivados de un desajuste en el calibrado de la máquina, o un fallo puntual en el funcionamiento de la misma. Este tipo de errores no son habituales ya que el aparato se calibra frecuentemente y sigue unas revisiones periódicas, marcadas por la casa comercial.</feedback>
+		</feedbacks>
+	</textos>
+	<audios>
+		<audio id="s1" url="assets/audios/soft_tc/ruido.mp3"/>
+	</audios>
+	<peliculas></peliculas>
+	<videos></videos>
+	<imagenes></imagenes>
+</recursos>

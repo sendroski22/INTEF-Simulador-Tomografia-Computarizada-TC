@@ -1,0 +1,78 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">El diagnóstico de imágenes por TAC permite el estudio de la patología del SNC, tórax y abdomen con detalle anatómico. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Proporciona el <FONT COLOR="#384858"><B>examen en múltiples ejes del espacio</B></FONT>, especialmente práctico en el planteamiento preoperatorio y quirúrgico de lesiones tumorales o trastornos articulares / óseos. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Gracias a las reconstrucciones tridimensionales en las que se asocia el uso de contrastes intravenosos, orales, rectales y los más modernos softwares, se pueden <FONT COLOR="#384858"><B>configurar imágenes selectivas de órganos o estructuras específicas</B></FONT> (vasos mediante estudios angiográficos, articulaciones, etc.). </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">El conjunto de variables precisas para un estudio concreto de un órgano específico se denomina <FONT COLOR="#384858"><B>protocolo</B></FONT>. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Los equipos actuales permiten predeterminar esos protocolos para configurar las variables del aparato de modo automático al seleccionarlos. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Los principales protocolos de estudio habitual son: </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,50</pos>
+      <size>730,423</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Tórax:<FONT COLOR="#666666"> <FONT COLOR="#333333">cortes axiales fundamentalmente, con y sin contraste. Estudios angiográficos. </FONT></FONT></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>71,473</pos>
+      <size>696,45</size>
+    </texto>
+    <texto id="t4">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Abdomen:<B> </B><FONT COLOR="#333333">cortes axiales, sagitales y coronales, con y sin contraste con diferentes tiempos de retardo para resaltar la fase arterial, venosa, vía excretora urinaria, etc. Estudios angiográficos. </FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>71,518</pos>
+      <size>694,88</size>
+    </texto>
+    <texto id="t5">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Pelvis:<FONT COLOR="#333333"> cortes axiales y sagitales o coronales centrados en la cadera. </FONT></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>71,606</pos>
+      <size>695,45</size>
+    </texto>
+    <texto id="t6">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Sistema nervioso central:<FONT COLOR="#333333"> encéfalo y médula espinal, cortes axiales, coronales y sagitales, con y sin contraste. Estudios angiográficos. </FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>71,651</pos>
+      <size>694,66</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Aparato locomotor:<FONT COLOR="#333333"> cortes axiales, coronales y sagitales centrados en la articulación o lesión. Hombro, codo, brazo, antebrazo, mano, muñeca, caderas, sacroilíacas, rodilla, muslo, tobillo, pie, columna.</FONT></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>71,717</pos>
+      <size>695,66</size>
+    </texto>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Técnicas de exploración y protocolos:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>37,16</pos>
+      <size>669,32</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,479</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c2">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,524</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c3">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,611</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c4">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,656</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c5">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,722</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c0">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>11,8</pos>
+      <size>28,30</size>
+    </imagen>
+  </imagenes>
+</text_layout>

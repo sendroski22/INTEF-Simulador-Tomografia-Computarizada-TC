@@ -1,0 +1,175 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Georgia" SIZE="32" COLOR="#B1D5F8" LETTERSPACING="0" KERNING="0">Elementos de un equipo de TC</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>81,48</pos>
+      <size>440,53</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="16" COLOR="#D2FEB4" LETTERSPACING="0" KERNING="0">Un equipo de TC debe tener los siguientes elementos:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>93,95</pos>
+      <size>251,55</size>
+    </texto>
+    <texto id="t4">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Gantry o aro</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Tubo de rayos X</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Camilla o mesa</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Generador de alto voltaje</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Colimador</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Sistema informático</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="8"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>111,152</pos>
+      <size>223,159</size>
+    </texto>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="12" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="0">Teoría guiada</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>81,32</pos>
+      <size>666,19</size>
+    </texto>
+    <texto id="t5">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Gantry o aro:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,378</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t6">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Es una <FONT COLOR="#384858"><B>estructura en forma de anillo</B></FONT>, compuesto por un tubo de rayos X, asociado a un sistema de detectores, colimadores, un generador de alto voltaje y a una camilla móvil donde situar al paciente.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,409</pos>
+      <size>739,66</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Tubo de rayos X:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,515</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t8">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Están formados <FONT COLOR="#384858"><B>por un tubo de vacío, con un cátodo y un ánodo</B></FONT> en cada extremo. Mediante el calentamiento del cátodo, por el paso de una corriente eléctrica gracias a un gradiente, se generan electrones que circulan por el tubo en dirección al ánodo. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">El golpe de los electrones contra el ánodo provoca una eliminación de energía térmica y la formación de radiación X. </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,546</pos>
+      <size>739,131</size>
+    </texto>
+    <texto id="t9">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Mediante la creación de una ventana oblicua al haz incidental de electrones, se orienta al haz de radiaciones hacia un orificio concreto predeterminado. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Se emplea un tubo de plomo para evitar la salida de la radiación ionizante por cualquier otro lugar del tubo de vacío y, además, un componente dispersante para refrigerarlo entre ambos.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>400,697</pos>
+      <size>384,219</size>
+    </texto>
+    <texto id="t10">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Camilla o mesa:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,971</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t14">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Colimador:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,1381</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t15">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Mecanismo <FONT COLOR="#384858"><B>reductor de la radiación dispersa</B></FONT>, empleado para concentrar la radiación en una región concreta del área corporal a estudiar y disminuir la dosis total aplicada en el paciente.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,1412</pos>
+      <size>739,66</size>
+    </texto>
+    <texto id="t16">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Sistema informático:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,1521</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t17">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Conformado por los siguientes elementos:</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,1552</pos>
+      <size>739,45</size>
+    </texto>
+    <texto id="t18">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Computadora:<FONT COLOR="#333333"> herramienta utilizada para el proceso y almacenamiento de datos e imágenes adquiridas, mediante el control del escáner de TC.      </FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#999999" LETTERSPACING="0" KERNING="0">Software:<FONT COLOR="#333333"><B> </B>sistemas específicamente diseñados para la visualización y manipulación de imágenes para tomografía; permite entre otras acciones, la reconstrucción de la imagen en planos múltiples, tridimensionales, etc.</FONT></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,1597</pos>
+      <size>397,217</size>
+    </texto>
+    <texto id="t12">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Generador de alto voltaje:</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,1288</pos>
+      <size>551,31</size>
+    </texto>
+    <texto id="t13">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Permite generar una <FONT COLOR="#384858"><B>tensión de 120 KV</B><FONT COLOR="#333333"><B> </B>entre el ánodo y el cátodo.</FONT></FONT></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,1319</pos>
+      <size>739,38</size>
+    </texto>
+    <texto id="t11">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Estructura plana, móvil, desplazable de manera automática o manual, calibrada y coordinada con el gantry <FONT COLOR="#384858"><B>sobre el cual se sitúa al paciente</B></FONT>.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,1204</pos>
+      <size>736,59</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/teoria_guiada/img/clip_portadilla.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>15,0</pos>
+      <size>770,325</size>
+    </imagen>
+    <imagen id="c8">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>64,1603</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c9">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>64,1709</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c10">
+      <ruta>teoria/teoria_guiada/img/04_ordenador_anim.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>502,1582</pos>
+      <size>275,180</size>
+    </imagen>
+    <imagen id="c6">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,1373</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="c7">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,1513</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="c4">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,963</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="c5">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,1280</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="c3">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,507</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="c2">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,370</pos>
+      <size>32,20</size>
+    </imagen>
+    <imagen id="i2">
+      <ruta>teoria/teoria_guiada/img/03_teoria_guiada.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>46,696</pos>
+      <size>335,251</size>
+    </imagen>
+    <imagen id="i1">
+      <ruta>teoria/teoria_guiada/img/01_teoria_guiada.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>360,114</pos>
+      <size>403,205</size>
+    </imagen>
+    <imagen id="i3">
+      <ruta>teoria/teoria_guiada/img/03_camilla.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>45,1013</pos>
+      <size>657,185</size>
+    </imagen>
+  </imagenes>
+</text_layout>

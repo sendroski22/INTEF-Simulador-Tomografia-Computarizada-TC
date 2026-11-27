@@ -1,0 +1,315 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.xtec.net/~xvila12/index.htm</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,55</pos>
+      <size>695,47</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.monografias.com/cgi-bin/search.cgi?query=tac;offset=25&amp;bool=AND</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,100</pos>
+      <size>695,47</size>
+    </texto>
+    <texto id="t4">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.medicinenet.com/cat_scan/glossary.htm</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,145</pos>
+      <size>695,47</size>
+    </texto>
+    <texto id="t5">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.monografias.com/trabajos38/defectos-scan-images/defectos-scan-images.shtml?monosearch</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,190</pos>
+      <size>695,70</size>
+    </texto>
+    <texto id="t6">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://web.udl.es/usuaris/w4137451/webresp/contenidos_docentes/exploracion/pdf_pruebas/tac9.pdf</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,256</pos>
+      <size>697,66</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.monografias.com/trabajos22/inventos-siglo-xx/inventos-siglo-xx.shtml</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,322</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">Bibliografía</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>40,15</pos>
+      <size>397,32</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.eccpn.aibarra.org/temario/seccion2/capitulo31/capitulo31.htm</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,367</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.radiologyinfo.org/sp/glossary/glossary1.cfm?sTerm=D&amp;bhcp=1</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,412</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.xtec.net/~xvila12/crani/cerframea.htm</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,457</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.fisterra.com/Salud/3proceDT/tac.asp</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,502</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.CT abdomen and pelvis atlas.exe</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,547</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://campusvirtual.uma.es/rgral/ameram/01imagenmedica/Presentation_Files/index.html</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,592</pos>
+      <size>697,70</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Atlas de anatomía humana, Frank H Netter - 2 ed, Ed Icon</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,659</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Getting started in clinical radiology - from image to diagnosis, George Eastman, ED Thieme</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,704</pos>
+      <size>697,70</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Guía Tecnica SEDIA TC 2002 ISO-8859-1.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,770</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Guía Tecnica SEDIA –ESUR  contrastes TC. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,815</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Pocket atlas of sectional anatomy - ct and mri - head and neck – T Moeller, E Reif (thieme, 2007). </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,860</pos>
+      <size>697,70</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Pocket atlas of sectional anatomy – chest and abdomen, ct and mri -  T Moeller, E Reif (thieme,radiology, ct and mri, (Ed Thieme,2007).</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,927</pos>
+      <size>697,70</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Biblia de radiologia, Dähnert Wolfgang.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,993</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Neuroradiology essentials radiology clinics of na. Wolf  et al.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,1036</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Secretos de la radiología, E. Scott Pretorius, Jeffrey A. Solomon – 2006</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,1081</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Proyecciones radiológicas con correlación anatómica, K. Bontrager, Elsevier Mosby,6 ed.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,1126</pos>
+      <size>697,70</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Anatomía para el diagnóstico radiológico. R. Mc Nicholas et al. Ed Marbán.2ª ed.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,1192</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Body TC and MR volumen I  and II .Lee Sagel. Ed marbán, 4ª ed.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,1237</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Cortes anatómicos correlacionados con TC y MRI. Ed Marbán. 3ª ed.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,1282</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">Manual de radiología para técnicos. S. Bushong, 8ª ed.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>73,1327</pos>
+      <size>697,47</size>
+    </texto>
+    <texto id="t7">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0">http://www.seram.es/</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="4"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#000000" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>74,1372</pos>
+      <size>697,47</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>11,8</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="c7">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,329</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c6">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,263</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c5">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,197</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c4">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,152</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c3">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,107</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c2">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,62</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c8">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,374</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c9">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,419</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c10">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,464</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c11">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,509</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c12">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,554</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c13">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,599</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c14">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,666</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c15">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,711</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c16">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,777</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c17">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,822</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c18">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,867</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c19">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,934</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c20">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,1000</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c21">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,1043</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c22">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,1088</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c23">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,1133</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c24">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,1199</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c25">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,1244</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c26">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,1289</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c27">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>56,1334</pos>
+      <size>8,11</size>
+    </imagen>
+    <imagen id="c28">
+      <ruta>teoria/img/flechita_lista.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>57,1379</pos>
+      <size>8,11</size>
+    </imagen>
+  </imagenes>
+</text_layout>

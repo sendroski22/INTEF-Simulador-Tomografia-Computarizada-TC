@@ -1,0 +1,34 @@
+﻿<text_layout>
+  <default_directory/>
+  <textos>
+    <texto id="t1">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Trebuchet MS" SIZE="20" COLOR="#0066FF" LETTERSPACING="0" KERNING="0">¿Cómo puedo sacarle el máximo provecho al simulador con mis alumnos? </FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,17</pos>
+      <size>740,27</size>
+    </texto>
+    <texto id="t3">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"><B>El simulador les permite divertirse mientras repasan el contenido y aprenden</B><FONT COLOR="#333333"> cómo aplicarlo en la &quot;vida real&quot;.<FONT COLOR="#384858"></FONT></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#384858" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">A su vez, el simulador apoya objetivos actitudinales tan importantes como la ética profesional, y facilita el cumplimiento y la valoración de los mismos, convirtiéndose así en una herramienta de apoyo esencial. </FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Sólo tienes que decidir como quieres utilizarla.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">En el panel de configuración puedes acceder a un plan didáctico en el que vienen programadas algunas actividades con el simulador.</FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>45,227</pos>
+      <size>393,362</size>
+    </texto>
+    <texto id="t2">
+      <html_data><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">El <FONT COLOR="#384858"><B>simulador es un apoyo fundamental para tus clases.</B></FONT> Constituye un modo dinámico y divertido para que tus alumnos apliquen todo lo que les has enseñado en un entorno virtual que <FONT COLOR="#384858"><B>&quot;simula&quot; la realidad.</B></FONT></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0">Los alumnos se enfrentan de este modo a la realidad profesional y ponen a prueba todas sus habilidades, permitiéndote valorar lo que han aprendido y cómo lo aplican en situaciones figuradas.</FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="2"><P ALIGN="LEFT"><FONT FACE="Verdana" SIZE="16" COLOR="#333333" LETTERSPACING="0" KERNING="0"></FONT></P></TEXTFORMAT>]]></html_data>
+      <pos>44,53</pos>
+      <size>740,174</size>
+    </texto>
+  </textos>
+  <imagenes>
+    <imagen id="c1">
+      <ruta>teoria/img/flechita_subapartado.swf</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>19,11</pos>
+      <size>28,30</size>
+    </imagen>
+    <imagen id="i1">
+      <ruta>teoria/area_docentes/img/22_area_docentes.png</ruta>
+      <ruta_global>false</ruta_global>
+      <pos>450,227</pos>
+      <size>335,349</size>
+    </imagen>
+  </imagenes>
+</text_layout>

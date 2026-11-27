@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recursos>
+	<externalresources></externalresources>
+	<config>
+		<actores_locucion>
+			<actor id="0">narrador</actor>
+			<actor id="1">enfermera</actor>
+		</actores_locucion>
+		<emociones>
+			<emocion id="0">normal</emocion>
+			<emocion id="1">alegre</emocion>
+			<emocion id="2">triste</emocion>
+		</emociones>
+	</config>
+	<textos>
+
+		<texto id="btn">Elegir</texto>
+		<texto id="continuar">Continuar</texto>
+		<texto id="salir">Cerrar</texto>
+		<texto id="si">Sí</texto>
+		<texto id="no">No</texto>
+		<texto id="paso">Siguiente paso</texto>
+		
+
+
+		<texto id="t0">Hola, mi nombre es Luisa. Llevo trabajando como técnico desde hace mucho tiempo y si quieres puedo refrescarte un poco todo el proceso de cómo realizar un TAC.</texto>
+		<texto id="t1">Hay dos cosas que no debes olvidar nunca antes de entrar en la sala de TAC.</texto>
+		<texto id="t2">¿Ves la bata en la pared? Haz clic sobre ella.</texto>
+		<texto id="t3">Ahora debes dirigirte al escritorio y seleccionar uno de los volantes.</texto>
+		<texto id="t4">Escoge el volante que contiene el estudio de “Litiasis urinaria”. Es algo sencillo, no te preocupes.</texto>
+		<texto id="t5">Ahora tienes que entrar en la sala de TAC. Dirígete a la puerta y entra.</texto>
+		<texto id="t6">Ésta es la sala donde puedes comprobar la máquina, las bombas del contraste y donde recibiremos al paciente, pero mejor vayamos por partes.</texto>
+		<texto id="t7">Para el volante que vas a realizar lo primero que debes hacer es revisar la máquina.</texto>
+		<texto id="t8">Creo que estaría bien que vieses una máquina de un modo más realista. ¿Te apetece?</texto>
+		<texto id="t9">Si el volante te pide alguna vez contraste, acuérdate de revisar la bomba. En este caso no es necesario... pero no te olvides.</texto>
+		<texto id="t10">Lo único que nos falta es lo más importante: el paciente. Utiliza el intercomunicador para que el celador traiga al paciente a la sala.</texto>
+		<texto id="t11">Ahora tienes que interactuar con el paciente. Esta parte es la más sencilla pero puede volverse realmente difícil, dependiendo de lo que hayas hecho antes.</texto>
+		<texto id="t12">El paciente puede entrar en la sala con distintos estados: desde muy calmado a muy nervioso. Todo lo que hagas influye en ese estado.</texto>
+		<texto id="t13">Por suerte este paciente parece bastante calmado. Lo primero es comprobar sus datos.</texto>
+		<texto id="t14">A continuación se colocará al paciente en la mesa del TAC.</texto>
+		<texto id="t15">Ahora entremos en la sala de control.</texto>
+		<texto id="t16">Aquí estarás siempre solo. Tú y la máquina de software trabajando mano a mano. No te olvides que el paciente también está solo. Habla con él de vez en cuando.</texto>
+		<texto id="t17">Haz clic sobre el software para empezar a utilizarlo.</texto>
+		<texto id="t18">Hemos finalizado el estudio, despídete de tu paciente y avisa al celador para que lo acompañe a la salida.</texto>
+		<texto id="t19">Ya hemos terminado. Todo ha salido correctamente. El doctor le explicará los resultados de las pruebas.</texto>
+		<texto id="t20">Ahora avisa al celador para que se lleve al paciente.</texto>
+		<texto id="t21">¿Qué te parece? Ya hemos terminado y todo ha salido como debía.</texto>
+		<texto id="t22">Ahora te llevaré de vuelta a la sala de descanso para que elijas un volante, pero esta vez tendrás que hacerlo tú solo. ¡No te olvides de todo lo que hemos visto juntos!</texto>
+		<texto id="t23"></texto> 
+		
+		<texto id="t100">Haz clic en el icono de flecha para rotar la vista.</texto>
+		<texto id="t101">Haz clic en el botón “Continuar” y observa como deberías completar los campos.</texto>
+		
+		<texto id="gen_tudices">Tú dices:</texto>
+
+		<!-- errores -->
+		<texto id="e0">¿Tienes fobia a las batas? Es imprescindible que la lleves puesta.</texto>
+		<texto id="e1">Tienes que elegir el volante marcado. No tengo todo el día.</texto>
+		<texto id="e2">La máquina no va a morderte. Acércate a ella.</texto>
+		<texto id="e3">Por mucho que pienses no creo que encuentres una forma mejor de traer al paciente que llamando al celador.</texto>
+		<texto id="e4">Permanecer delante del paciente sin hablar con él, puede asustarle un poco, ¿no crees?</texto>
+		<texto id="e5">Pregúntale en lugar de tratar de adivinarlo. Te será más fácil.</texto>
+		<texto id="e6">No hay nada más que hacer por aquí. Vamos a la sala.</texto>
+		<texto id="e7">Aunque las vistas desde aquí te parezcan geniales, hay un trabajo que hacer. Ponte con ello, por favor.</texto>
+		<texto id="e8">Ahora tienes que utilizar el software. A trabajar.</texto>
+		<texto id="e9"></texto>
+		<texto id="e10"></texto>
+
+
+		<!--visor de videos -->
+		<texto id="vid0">Visor de vídeos</texto>
+		<texto id="vid1">Volumen</texto>
+		<texto id="path">assets/videos/video.flv</texto>
+
+		<!-- visor de volantes -->
+		<texto id="v0">Visor de volantes</texto>
+		<texto id="v1">Selecciona un volante </texto>
+		<texto id="v2">Volante médico</texto>
+		<texto id="v3">Prioridad: </texto>
+		<texto id="v4">Región a trabajar: </texto>
+		<texto id="v5">Tipo de contraste: </texto>
+		<texto id="v6">Reconstrucciones óseas: </texto>
+		<texto id="v7">Datos del paciente</texto>
+		<texto id="v8">DNI: </texto>
+		<texto id="v9">Nombre: </texto>
+		<texto id="v10">Apellidos: </texto>
+		<texto id="v11">Edad: </texto>
+		<texto id="v12">Sexo: </texto>
+
+		<!-- hojas -->
+		<texto id="a0">Urgente</texto>
+		<texto id="a1">CRÁNEO</texto>
+		<texto id="a2">------</texto>
+		<texto id="a3">NO</texto>
+		<texto id="a4">50206742-I</texto>
+		<texto id="a5">ERNESTO</texto>
+		<texto id="a6">ÁLVAREZ VERA</texto>
+		<texto id="a7">37</texto>
+		<texto id="a8">Masculino</texto>
+
+
+		<texto id="b0">Normal</texto>
+		<texto id="b1">ABDOMEN</texto>
+		<texto id="b2">------</texto>
+		<texto id="b3">SI</texto>
+		<texto id="b4">40266742-I</texto>
+		<texto id="b5">Carlos</texto>
+		<texto id="b7">25</texto>
+		<texto id="b8">Masculino</texto>
+
+
+
+		<texto id="c0">Urgente</texto>
+		<texto id="c1">ABDOMEN</texto>
+		<texto id="c2">Sí</texto>
+		<texto id="c3">Sí</texto>
+		<texto id="c4">20006742-D</texto>
+		<texto id="c5">María</texto>
+		<texto id="c6">Valenzuela Virna</texto>
+		<texto id="c7">35</texto>
+		<texto id="c8">Femenino</texto>
+
+
+
+		<texto id="d0">Urgente</texto>
+		<texto id="d1">CRÁNEO</texto>
+		<texto id="d2">------</texto>
+		<texto id="d3">No</texto>
+		<texto id="d4">60206742-I</texto>
+		<texto id="d5">Martín</texto>
+		<texto id="d6">Solana Vega</texto>
+		<texto id="d7">22</texto>
+		<texto id="d8">Masculino</texto>
+
+		<!-- tutorial software -->
+		<texto id="pag1">Aquí seleccionas la opción de adulto.</texto>
+		<texto id="pag2">Aquí marcas la posición de entrada.</texto>
+		<texto id="pag3">Aquí su posición general.</texto>
+		<texto id="pag4">Aquí la colocación de los brazos.</texto>
+		<texto id="pag5">Aquí seleccionas el nº de hélices</texto>
+		<texto id="pag6">Aquí se indica el área sobre el que vamos a trabajar.</texto>
+		<texto id="pag7">Eliges el protocolo.</texto>
+		<texto id="pag8">Ahora elige la opción "Activar topograma".</texto>
+		<texto id="pag9">Ponemos el valor de mA.</texto>
+		<texto id="pag10">A continuación los kV.</texto>
+		<texto id="pag11">Luego el grosor del corte.</texto>
+		<texto id="pag12">La longitud del topograma.</texto>
+		<texto id="pag13">La proyección.</texto>
+		<texto id="pag14">Si el estudio requiere CIV, activas la casilla y eliges los items.</texto>
+		<texto id="pag15">Pincha en el botón "Cargar estudio" para que la máquina obtenga todas las imágenes.</texto>
+		<texto id="pag16">Eliges la zona de inicio.</texto>
+		<texto id="pag17">Eliges la zona de fin.</texto>
+		<texto id="pag18">Eliges la sección.</texto>
+		<texto id="pag19">Activas la casilla si el estudio lo requiere.</texto>
+		<texto id="pag20">Eliges el grosor.</texto>
+		<texto id="pag21">Eliges el intervalo de reconstrucción.</texto>
+		<texto id="pag22">Eliges los KV.</texto>
+		<texto id="pag23">Eliges los mA.</texto>
+		<texto id="pag24">Eliges la mesa.</texto>
+		<texto id="pag25">Pincha en el botón "Cargar estudio" para que la máquina obtenga todas las imágenes.</texto>
+		<texto id="pag26">Luego pinchas en "Revisar imágenes".</texto>
+		<texto id="pag27">Eliges las imágenes defectuosas.</texto>
+		<texto id="pag28">Debes pinchar aquí para descartar las imágenes defectuosas.</texto>
+		<texto id="pag29">Cuando descubras todas las imágenes defectuosas pinchas aquí.</texto>
+		<texto id="pag30">Si el caso tiene un solo estudio pinchas aquí para completar el estudio.</texto>
+
+
+		<!-- tutorial volantes-->
+		<texto id="paso0">Marta</texto>
+		<texto id="paso1">Estos son los datos reales del paciente.</texto>
+		<texto id="paso2">Aquí debes marcar si los datos son correctos o incorrectos.</texto>
+		<texto id="paso3">Una vez comprobados tienes que hacer clic en validar los datos.</texto>
+		<texto id="paso4">Pincha en continuar para salir de la revisión de volantes.</texto>
+
+		<texto id="dato1">Comprobar datos del volante.</texto>
+		<texto id="dato2">DNI: 34546782-D</texto>
+		<texto id="dato3">Nombre: María</texto>
+		<texto id="dato4">Apellidos: Lope Magnano</texto>
+		<texto id="dato5">Fecha de nac: 13-11-1980</texto>
+		<texto id="dato6">Sexo: Femenino</texto>
+		<texto id="dato7">Correcto</texto>
+		<texto id="dato8">Incorrecto</texto>
+		<texto id="dato9">Validar datos</texto>
+
+
+        <!-- Colocar paciente -->
+		<texto id="te1">Posición del paciente</texto>
+		<texto id="te2">Indica la posición que debes colocar al paciente.</texto>
+		<texto id="te3">Supino</texto>
+		<texto id="te4">Cabeza primero</texto>
+		<texto id="te5">Pies primero</texto>
+
+		<texto id="te6">Eliges aquí la posición del paciente</texto>
+		<texto id="te7">Aquí eliges el modo de posición</texto>
+		<texto id="te8">Pincha en "Continuar" para salir de la colocación de pacientes.</texto>
+		
+
+	</textos>
+	<audios>
+	</audios>
+	<peliculas></peliculas>
+	<videos></videos>
+	<imagenes></imagenes>
+</recursos>
