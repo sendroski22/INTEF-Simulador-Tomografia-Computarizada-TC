@@ -128,9 +128,21 @@ No necesita instalación ni dependencias. Solo hay que servirlo desde un servido
 
 ## Limitaciones
 
+### Técnicas
+
 - El simulador funciona dentro de un emulador. Puede haber diferencias menores respecto a Flash. Por ejemplo, no aparece el brillo que rodeaba a los objetos al pasar el ratón, pero el cursor y los textos de ayuda funcionan.
 - Está pensado para ordenador, con ratón. En móviles y tabletas puede ir lento o resultar difícil de manejar.
-- Los contenidos clínicos son los del original y reflejan los protocolos de cuando se creó.
+
+### De contenido
+
+El simulador se creó entre 2009 y 2010 para el antiguo Técnico Superior en Imagen para el Diagnóstico, y sus contenidos clínicos son los de entonces. El flujo de trabajo del técnico, el trato con el paciente, la revisión de la calidad de imagen y la anatomía siguen siendo válidos, pero conviene matizar en clase lo siguiente:
+
+- **Ayuno antes del contraste:** recomienda "ayuno absoluto de 4-6 horas". Las guías actuales de contrastes (ESUR europea y ACR estadounidense) ya no lo consideran necesario de forma general.
+- **Función renal:** no menciona comprobar la función renal (creatinina o filtrado glomerular) antes del contraste yodado.
+- **Tecnología y terminología de la época:** volantes en papel en lugar de RIS y PACS, y el término "TAC" en lugar de "TC".
+- **Enlaces externos:** el glosario remite a webs de 2009 que probablemente ya no funcionen.
+
+Esta lista sale de revisar los textos del simulador, no de jugar todos los casos clínicos, así que puede haber más detalles desfasados.
 
 ## Agradecimientos
 
